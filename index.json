@@ -654,5 +654,12 @@
     "name": "Model Injection",
     "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+  },
+  {
+    "id": "SillyTavernAceMusic",
+    "type": "extension",
+    "name": "Ace Scene Media",
+    "description": "Play existing soundtracks and display temporary still or animated backdrops in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernAceMusic"
   }
 ]

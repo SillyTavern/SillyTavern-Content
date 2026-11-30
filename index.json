@@ -654,5 +654,89 @@
     "name": "Model Injection",
     "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+  },
+  {
+    "id": "SillyTavernACEMusicTasks",
+    "type": "extension",
+    "name": "ACE Music Scene Tasks",
+    "description": "Play audio from an existing ACE Music task as a soundtrack in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernACEMusicTasks"
+  },
+  {
+    "id": "SillyTavernFluxTasks",
+    "type": "extension",
+    "name": "Flux Scene Tasks",
+    "description": "Display media from an existing Flux task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernFluxTasks"
+  },
+  {
+    "id": "SillyTavernGPTImageTasks",
+    "type": "extension",
+    "name": "GPT Image Scene Tasks",
+    "description": "Display media from an existing GPT Image task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernGPTImageTasks"
+  },
+  {
+    "id": "SillyTavernHailuoTasks",
+    "type": "extension",
+    "name": "Hailuo Scene Tasks",
+    "description": "Display media from an existing Hailuo task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernHailuoTasks"
+  },
+  {
+    "id": "SillyTavernHappyHorseTasks",
+    "type": "extension",
+    "name": "HappyHorse Scene Tasks",
+    "description": "Display media from an existing HappyHorse task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernHappyHorseTasks"
+  },
+  {
+    "id": "SillyTavernKlingTasks",
+    "type": "extension",
+    "name": "Kling Scene Tasks",
+    "description": "Display media from an existing Kling task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernKlingTasks"
+  },
+  {
+    "id": "SillyTavernNanoBananaTasks",
+    "type": "extension",
+    "name": "Nano Banana Scene Tasks",
+    "description": "Display media from an existing Nano Banana task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernNanoBananaTasks"
+  },
+  {
+    "id": "SillyTavernSeedanceTasks",
+    "type": "extension",
+    "name": "Seedance Scene Tasks",
+    "description": "Display media from an existing Seedance task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernSeedanceTasks"
+  },
+  {
+    "id": "SillyTavernSeedreamTasks",
+    "type": "extension",
+    "name": "Seedream Scene Tasks",
+    "description": "Display media from an existing Seedream task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernSeedreamTasks"
+  },
+  {
+    "id": "SillyTavernSunoTasks",
+    "type": "extension",
+    "name": "Suno Scene Tasks",
+    "description": "Play audio from an existing Suno task as a soundtrack in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernSunoTasks"
+  },
+  {
+    "id": "SillyTavernVeoTasks",
+    "type": "extension",
+    "name": "Veo Scene Tasks",
+    "description": "Display media from an existing Veo task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernVeoTasks"
+  },
+  {
+    "id": "SillyTavernWanTasks",
+    "type": "extension",
+    "name": "Wan Scene Tasks",
+    "description": "Display media from an existing Wan task as a temporary background in the current chat.",
+    "url": "https://github.com/AceDataCloud/SillyTavernWanTasks"
   }
 ]

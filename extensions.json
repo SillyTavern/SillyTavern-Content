@@ -466,5 +466,12 @@
         "name": "Model Injection",
         "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+    },
+    {
+        "id": "stillme-relay",
+        "type": "extension",
+        "name": "STILL ME — Journal & Wake Bridge",
+        "description": "Connects a SillyTavern character to its STILL ME continuity home: wake package, hash-chained journal, layered memory and scored search. Works directly from the browser by default (no server plugin required); an optional relay server plugin is included as a fallback.",
+        "url": "https://github.com/stillme-house/stillme-sillytavern-relay"
     }
 ]

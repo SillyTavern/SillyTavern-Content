@@ -466,5 +466,12 @@
         "name": "Model Injection",
         "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+    },
+    {
+        "id": "bf16-sillytavern-extension",
+        "type": "extension",
+        "name": "bf16.ai",
+        "description": "Adds bf16.ai as a Chat Completion Custom Provider (1.20.0+) with a backward-compatible preset drawer (1.19.x) for 1M-context open-weight models, smart routers, live /v1/models discovery, and strict zero data retention.",
+        "url": "https://github.com/BF16-AI/bf16-sillytavern-extension"
     }
 ]

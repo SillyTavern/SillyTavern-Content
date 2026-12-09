@@ -466,5 +466,12 @@
         "name": "Model Injection",
         "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+    },
+    {
+        "id": "sillytavern-trueopen",
+        "type": "extension",
+        "name": "TrueOpen.AI Provider",
+        "description": "Adds TrueOpen.AI as a Chat Completion Custom Provider (1.20.0+) for bare-metal Zero Data Retention open-weight models with live /v1/models discovery, thinking mode toggle, and preserved open-weight samplers.",
+        "url": "https://github.com/TrueOpen/sillytavern-trueopen"
     }
 ]

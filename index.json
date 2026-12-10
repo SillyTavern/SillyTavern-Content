@@ -654,5 +654,12 @@
     "name": "Model Injection",
     "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+  },
+  {
+    "id": "vuto-sillytavern",
+    "type": "extension",
+    "name": "Vuto 2 Provider",
+    "description": "Adds Vuto 2 as a Chat Completion Custom Provider (1.20.0+) with 524,288 context, 16,384 max output, vision, reasoning_effort control, and zero prompt logging.",
+    "url": "https://github.com/vuto-ai/vuto-sillytavern"
   }
 ]

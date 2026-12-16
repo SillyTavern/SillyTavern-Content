@@ -654,5 +654,12 @@
     "name": "Model Injection",
     "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+  },
+  {
+    "id": "sillytavern-malibu",
+    "type": "extension",
+    "name": "Malibu",
+    "description": "Adds Malibu as a Chat Completion source with pre-configured API endpoint, model discovery, and uncensored and TEE models.",
+    "url": "https://github.com/malibu-integrations/sillytavern-malibu"
   }
 ]

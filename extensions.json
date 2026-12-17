@@ -466,5 +466,12 @@
         "name": "Model Injection",
         "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
+    },
+    {
+        "id": "SillyTavern-CloudWiseMaaS",
+        "type": "extension",
+        "name": "CloudWise MaaS",
+        "description": "Adds CloudWise MaaS (GLM, DeepSeek, Kimi, Qwen) as a named Chat Completion source. Requires SillyTavern 1.20.0+.",
+        "url": "https://github.com/nico-wangchao/SillyTavern-CloudWiseMaaS"
     }
 ]

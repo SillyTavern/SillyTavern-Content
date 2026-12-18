@@ -10,13 +10,13 @@ The rules are in [README.md](README.md#extension-submissions). Go through them o
 
 These are easy to miss:
 
-- `id` is the exact name of the repository, including upper and lower case.
+- `id` is the exact name of the repository, including upper and lower case, and no entry in `extensions.json` uses it yet. If it is taken, the repository needs another name.
 - The README explains the installation through **Extensions > Install extension** with the repository link. No ZIP files, no copying of folders.
 - Search the code for API keys in `extensionSettings`, for `eval`, for scripts loaded from other servers, and for replaced functions such as `window.fetch`.
 - Search for every address it contacts. Each one that receives user data is named in the README.
 - Someone has installed this version in the latest release of SillyTavern and used it. Reading the code is not a test.
 
-Is it an extension for one API provider? Read [Provider extensions](README.md#provider-extensions) first. Most of them do not need to be listed.
+Does the extension connect to one online service? Read [Provider extensions](README.md#provider-extensions) first. Most of them do not need to be listed.
 
 How to write an extension is explained in [Writing Extensions](https://docs.sillytavern.app/for-contributors/writing-extensions/) and in the [SillyTavern guide for agents](https://github.com/SillyTavern/SillyTavern/blob/release/AGENTS.md).
 
@@ -31,12 +31,7 @@ One pull request, one extension. Do not change the script, the README, or entrie
 
 ## The pull request
 
-Write it short, in your own words:
-
-- what the extension does and who it is for
-- what makes it different from built-in features and listed extensions
-- the SillyTavern version and APIs it was tested with, by whom
-- which services it contacts, and whether the author is connected to them
+Include everything from step 5 of [How to add an extension](README.md#how-to-add-an-extension). Keep it short and in your own words.
 
 Do not claim a test that nobody did. Maintainers look at the code and install the extension, and they can decline it even if it follows every rule. Open the pull request only when the author of the extension agrees.
 

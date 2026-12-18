@@ -40,10 +40,9 @@ An extension does not need to be listed to be shared. Anyone can install it with
 
 ### Provider extensions
 
-Extensions that mainly connect SillyTavern to one API service have to meet two more rules:
+Some extensions mainly connect SillyTavern to one online service, for chat, images, voice or anything else. The service has to be publicly available for at least three months, and people who are not connected to it use it with SillyTavern.
 
-1. They use the [provider API](https://docs.sillytavern.app/for-contributors/provider-integrations/), and do more than **Custom (OpenAI-compatible)** with a URL can do.
-2. The service has been publicly available for at least three months, and people who are not connected to it use it with SillyTavern.
+Extensions for a **chat provider** also use the [provider API](https://docs.sillytavern.app/for-contributors/provider-integrations/) of SillyTavern 1.20.0 or newer, and do more than **Custom (OpenAI-compatible)** with a URL can do.
 
 A listing is not a recommendation of the service. Most provider extensions are better shared by the provider itself, with a link to the repository.
 
@@ -51,7 +50,7 @@ A listing is not a recommendation of the service. Most provider extensions are b
 
 1. Check the rules above.
 2. Add one entry at the end of `extensions.json`:
-   - `id`: the exact name of the repository. SillyTavern uses it to see whether the extension is installed.
+   - `id`: the exact name of the repository. No other entry may use it, even from another author. SillyTavern uses it as the folder name, and to see whether the extension is installed.
    - `type`: always `"extension"`
    - `name`: a readable name
    - `description`: one sentence about what it does. No advertising.
@@ -71,7 +70,11 @@ A listing is not a recommendation of the service. Most provider extensions are b
 
 3. Run `python generate_index_json.py`. If other entries move in the diff, restore them.
 4. Open a pull request to `main` with **one extension**. Change only `extensions.json` and `index.json`.
-5. Say in the pull request what it does, with which SillyTavern version and which APIs you tested it, and whether you are connected to a service it uses.
+5. Write in the pull request:
+   - what the extension does, and how it differs from what exists
+   - who tested it, what they tried, and with which extension version or commit, SillyTavern version and APIs
+   - which services it contacts, and whether you are connected to one of them
+   - for a provider extension: since when the service is public, and a link that shows other people using it with SillyTavern
 
 ## Artist credits
 

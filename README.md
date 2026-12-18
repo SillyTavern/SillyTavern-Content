@@ -28,7 +28,7 @@ An extension does not need to be listed to be shared. Anyone can install it with
 
 **Safe and honest**
 
-9. It does not store API keys or passwords in extension settings. Other extensions can read those.
+9. It does not store API keys or passwords in extension settings. Other extensions can read those. Use [`providerRequests`](https://docs.sillytavern.app/for-contributors/provider-integrations/#call-the-api) from SillyTavern 1.20.0 or newer, which keeps the key on the server. If that does not fit, for example for file uploads or WebSocket, ask for the key in each session and do not save it.
 10. It does not load or run code from other servers, and does not use `eval` on text from outside.
 11. If it sends chats, characters or other data to a service, the README says what is sent, where, and when. It sends nothing before the user has set it up. No hidden tracking.
 12. Costs, accounts, and the author's connection to a paid service are stated in the README. Referral links are marked as such.

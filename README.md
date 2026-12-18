@@ -6,37 +6,72 @@ All rights to copyrighted works are reserved by their respective owners. You sho
 
 ## Extension submissions
 
-This repository provides access to the list of endorsed third-party SillyTavern UI extensions. Want to contribute your extensions to the list? Please [get in contact](https://github.com/SillyTavern/SillyTavern#questions-or-suggestions) with our team!
+This repository holds the list of endorsed third-party UI extensions. People install them from inside SillyTavern with **Download Extensions & Assets**.
 
-To ensure that all extensions are safe and easy to use, we have a few requirements:
+An extension does not need to be listed to be shared. Anyone can install it with the link to its repository. The list is a selection, so maintainers can decline an extension that meets every rule.
 
-1. Your extension must be open-source and have a libre license (see [Choose a License](https://choosealicense.com/licenses/)). If unsure, AGPLv3 is a good choice.
-2. Extensions must be compatible with the latest release version of SillyTavern. Please be ready to update your extension if something in the core changes.
-3. Extensions must be well-documented. This includes a README file with installation instructions, usage examples, and a list of features.
-4. Extensions that have a server plugin requirement to function will not be accepted.
+### What an extension needs
+
+**Useful and working**
+
+1. It does something useful for SillyTavern users, and it is finished. No demos, placeholders or plans.
+2. It does not repeat a built-in feature or a listed extension without a clear difference. The pull request names the difference.
+3. It works with the latest release of SillyTavern. `minimum_client_version` in `manifest.json` is set when it needs a certain version.
+4. It works without a server plugin. An optional plugin may add to it.
+
+**Open and readable**
+
+5. The repository is public and has a libre license (see [Choose a License](https://choosealicense.com/licenses/)). If unsure, AGPLv3 is a good choice.
+6. The source code is there in readable form. If a file is bundled or minified, its source and the build steps are in the same repository.
+7. Name, description and README are in English. Other languages are welcome in addition.
+8. The README says what the extension does, how to install it in SillyTavern with the repository link, and how to use it. If it has an interface, it shows a screenshot.
+
+**Safe and honest**
+
+9. It does not store API keys or passwords in extension settings. Other extensions can read those.
+10. It does not load or run code from other servers, and does not use `eval` on text from outside.
+11. If it sends chats, characters or other data to a service, the README says what is sent, where, and when. It sends nothing before the user has set it up. No hidden tracking.
+12. Costs, accounts, and the author's connection to a paid service are stated in the README. Referral links are marked as such.
+13. It uses its own names for settings, commands, events and CSS, and does not replace functions of SillyTavern or the browser, such as `fetch`.
+
+**Looked after**
+
+14. Someone maintains it and has an issue tracker open. Listed extensions that are broken, abandoned or no longer follow these rules can be removed.
+
+### Provider extensions
+
+Extensions that mainly connect SillyTavern to one API service have to meet two more rules:
+
+1. They use the [provider API](https://docs.sillytavern.app/for-contributors/provider-integrations/), and do more than **Custom (OpenAI-compatible)** with a URL can do.
+2. The service has been publicly available for at least three months, and people who are not connected to it use it with SillyTavern.
+
+A listing is not a recommendation of the service. Most provider extensions are better shared by the provider itself, with a link to the repository.
 
 ### How to add an extension
 
-1. Make sure that your extension follows the submission rules (see above).
-2. Add a record at the end of `extensions.json`, following the structure: provide an id (extension folder name), type (always "extension"), name (human readable), description (a short summary), repository URL, and add `"tool": true` if it provides function tools.
-3. Run a Python script `generate_index_json.py` to regenerate the content index file.
-4. Commit the changes and open a pull request to the upstream `main` branch.
+1. Check the rules above.
+2. Add one entry at the end of `extensions.json`:
+   - `id`: the exact name of the repository. SillyTavern uses it to see whether the extension is installed.
+   - `type`: always `"extension"`
+   - `name`: a readable name
+   - `description`: one sentence about what it does. No advertising.
+   - `url`: the repository
+   - `tool`: `true` if it provides function tools. Leave it out otherwise.
 
-Example:
+   ```json
+   {
+       "id": "AwesomeExtension",
+       "type": "extension",
+       "name": "An Awesome Extension",
+       "description": "Adds a button that does something awesome with your chat",
+       "url": "https://github.com/AwesomeDev/AwesomeExtension",
+       "tool": true
+   }
+   ```
 
-```js
-[
-    // Rest of the file
-    {
-        "id": "AwesomeExtension",
-        "type": "extension",
-        "name": "An Awesome Extension",
-        "description": "This extension is awesome and does some cool stuff",
-        "url": "https://github.com/AwesomeDev/AwesomeExtension",
-        "tool": true
-    }
-]
-```
+3. Run `python generate_index_json.py`. If other entries move in the diff, restore them.
+4. Open a pull request to `main` with **one extension**. Change only `extensions.json` and `index.json`.
+5. Say in the pull request what it does, with which SillyTavern version and which APIs you tested it, and whether you are connected to a service it uses.
 
 ## Artist credits
 

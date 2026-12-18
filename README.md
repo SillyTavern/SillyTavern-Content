@@ -38,6 +38,10 @@ An extension does not need to be listed to be shared. Anyone can install it with
 
 14. Someone maintains it and has an issue tracker open. Listed extensions that are broken, abandoned or no longer follow these rules can be removed.
 
+**Devices on the body**
+
+15. If it controls hardware that acts on the body, the README has a clear warning near the top: what the device does, the risks, what the model can control, and how to stop it at once.
+
 ### Provider extensions
 
 Some extensions mainly connect SillyTavern to one online service, for chat, images, voice or anything else. The service has to be publicly available for at least three months, and people who are not connected to it use it with SillyTavern.

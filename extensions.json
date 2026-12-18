@@ -480,5 +480,12 @@
         "name": "SceneCast Portrait Stage",
         "description": "Shows dynamic character portraits on stage as they're mentioned in the chat.",
         "url": "https://github.com/DWage/ST-SceneCast"
+    },
+    {
+        "id": "SillyTavern-ChatFolders",
+        "type": "extension",
+        "name": "Chat Folders",
+        "description": "Turns the welcome screen's Recent Chats into folders per character, with nested branches, pins, sorting and lorebook controls.",
+        "url": "https://github.com/fyne4247/SillyTavern-ChatFolders"
     }
 ]

@@ -682,5 +682,12 @@
     "name": "Nicknames",
     "description": "Set nicknames for characters and personas, to be used in the character list, chat messages, and prompts.",
     "url": "https://github.com/SillyTavern/SillyTavern-Nicknames"
+  },
+  {
+    "id": "Intiface_Central-Sillytavern-plugin",
+    "type": "extension",
+    "name": "Intiface Central for SillyTavern",
+    "description": "Connects SillyTavern to Intiface Central for manual and chat-driven control of compatible devices.",
+    "url": "https://github.com/Enclave0775/Intiface_Central-Sillytavern-plugin"
   }
 ]

@@ -1,0 +1,2989 @@
+{
+  "name": "SillyTavern",
+  "signals": "../signals/signals.json",
+  "tags": {
+    "memory": {
+      "name": "Memory",
+      "description": "Long-term memory and summaries",
+      "group": "purpose",
+      "color": "#285183",
+      "color2": "#ffffff",
+      "words": [
+        "summary",
+        "summarize",
+        "context",
+        "recall",
+        "lorebook",
+        "rag",
+        "vector"
+      ]
+    },
+    "appearance": {
+      "name": "Appearance",
+      "description": "Themes and layout",
+      "group": "purpose",
+      "color": "#73385c",
+      "color2": "#ffffff",
+      "words": [
+        "theme",
+        "layout",
+        "style",
+        "ui"
+      ]
+    },
+    "scenes": {
+      "name": "Scenes",
+      "description": "Sprites, models and backgrounds",
+      "group": "purpose",
+      "color": "#603f76",
+      "color2": "#ffffff",
+      "words": [
+        "visual novel",
+        "sprite",
+        "background",
+        "avatar",
+        "live2d",
+        "vrm"
+      ]
+    },
+    "characters": {
+      "name": "Characters",
+      "description": "Creating and managing characters",
+      "group": "purpose",
+      "color": "#7c373a",
+      "color2": "#ffffff",
+      "words": [
+        "card",
+        "persona",
+        "group"
+      ]
+    },
+    "audio": {
+      "name": "Audio",
+      "description": "Speech, music and sounds",
+      "group": "purpose",
+      "color": "#005f60",
+      "color2": "#ffffff",
+      "words": [
+        "voice",
+        "speech",
+        "sound",
+        "music",
+        "tts",
+        "stt"
+      ]
+    },
+    "images": {
+      "name": "Images",
+      "description": "Image generation and captions",
+      "group": "purpose",
+      "color": "#165f38",
+      "color2": "#ffffff",
+      "words": [
+        "picture",
+        "photo",
+        "caption",
+        "vision"
+      ]
+    },
+    "guidance": {
+      "name": "Guidance",
+      "description": "Guiding replies and the story",
+      "group": "purpose",
+      "color": "#704500",
+      "color2": "#ffffff",
+      "words": [
+        "steer",
+        "direct",
+        "objective",
+        "plot"
+      ]
+    },
+    "prompt": {
+      "name": "Prompt",
+      "description": "Prompt, tokens and API settings",
+      "group": "purpose",
+      "color": "#005879",
+      "color2": "#ffffff",
+      "words": [
+        "token",
+        "sampler",
+        "temperature",
+        "connection",
+        "debug"
+      ]
+    },
+    "scripting": {
+      "name": "Scripting",
+      "description": "Scripts and automation",
+      "group": "purpose",
+      "color": "#49570d",
+      "color2": "#ffffff",
+      "words": [
+        "script",
+        "automation",
+        "button",
+        "stscript"
+      ]
+    },
+    "chats": {
+      "name": "Chats",
+      "description": "Chat management and translation",
+      "group": "purpose",
+      "color": "#00604d",
+      "color2": "#ffffff",
+      "words": [
+        "message",
+        "translate",
+        "history",
+        "folder"
+      ]
+    },
+    "connected": {
+      "name": "Connected",
+      "description": "Web search, notifications and devices",
+      "group": "purpose",
+      "color": "#464883",
+      "color2": "#ffffff",
+      "words": [
+        "web",
+        "search",
+        "internet",
+        "notification",
+        "device"
+      ]
+    },
+    "games": {
+      "name": "Games",
+      "description": "Games and dice",
+      "group": "purpose",
+      "color": "#793c1f",
+      "color2": "#ffffff",
+      "words": [
+        "play",
+        "dice",
+        "roll"
+      ]
+    },
+    "commands": {
+      "name": "/Commands",
+      "description": "Adds slash commands",
+      "group": "uses",
+      "words": [
+        "stscript"
+      ]
+    },
+    "macros": {
+      "name": "Macros",
+      "description": "Adds macros",
+      "group": "uses"
+    },
+    "function-tools": {
+      "name": "Function tools",
+      "description": "Adds function tools for the model",
+      "group": "uses",
+      "words": [
+        "tool calling"
+      ]
+    },
+    "wand-menu": {
+      "name": "Wand menu",
+      "description": "Adds an entry to the wand menu",
+      "group": "uses"
+    },
+    "changes-prompt": {
+      "name": "Changes prompt",
+      "description": "Reads or changes the prompt",
+      "group": "uses"
+    },
+    "own-requests": {
+      "name": "Own requests",
+      "description": "Sends additional requests to a model",
+      "group": "uses"
+    },
+    "world-info": {
+      "name": "World Info",
+      "description": "Reads or changes World Info",
+      "group": "uses",
+      "words": [
+        "lorebook"
+      ]
+    },
+    "interface-only": {
+      "name": "Interface only",
+      "description": "Affects only the interface",
+      "group": "uses"
+    }
+  },
+  "extensions": [
+    {
+      "id": "Prome-VN-Extension",
+      "type": "extension",
+      "name": "Prome Visual Novel Extension",
+      "description": "Enhances the SillyTavern Visual Novel experience with user sprites, background/character tinting, focus mode and more!",
+      "url": "https://github.com/Bronya-Rand/Prome-VN-Extension",
+      "tags": [
+        "appearance",
+        "scenes",
+        "commands",
+        "wand-menu",
+        "own-requests"
+      ],
+      "icon": "fa-masks-theater",
+      "cover": "listings/covers/Prome-VN-Extension.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "2.0.0",
+        "network": {
+          "answer": "depends",
+          "note": "Can send replies to the connected model to classify the emotion."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Classifying emotions with the model sends additional requests."
+        },
+        "data": {
+          "answer": "depends",
+          "note": "Can upload and delete character sprites."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Guinevere-UI-Extension",
+      "type": "extension",
+      "name": "Guinevere UI Extension",
+      "description": "Allows you to make the SillyTavern UI how *you* want it using direct custom HTML/CSS/JavaScript/jQuery!",
+      "url": "https://github.com/Bronya-Rand/Guinevere-UI-Extension",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-palette",
+      "cover": "listings/covers/Guinevere-UI-Extension.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "2.0.1",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": {
+          "answer": "yes",
+          "note": "Themes can contain code."
+        },
+        "plugin": {
+          "answer": "depends",
+          "note": "Required to install themes from SillyTavern."
+        }
+      }
+    },
+    {
+      "id": "SillyTavern-ProbablyTooManyTabs",
+      "type": "extension",
+      "name": "ProbablyTooManyTabs",
+      "description": "An extension that transforms the SillyTavern interface into a flexible tabbed workspace, allowing you to organize all UI elements into customizable columns.",
+      "url": "https://github.com/IceFog72/SillyTavern-ProbablyTooManyTabs",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-table-columns",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.14.1",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-GroupGreetings",
+      "type": "extension",
+      "name": "Group Greetings",
+      "description": "Add character greetings for group chats.",
+      "url": "https://github.com/SillyTavern/Extension-GroupGreetings",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-GroupGreetings"
+      ],
+      "tags": [
+        "characters"
+      ],
+      "icon": "fa-people-group",
+      "keywords": [
+        "first message",
+        "alternate",
+        "group chat"
+      ],
+      "about": "Adds greetings to characters that are used only in group chats. The greeting is selected randomly or manually when a group chat starts.",
+      "steps": [
+        "Open a character and click **Open group greetings menu** next to **Alt. Greetings**.",
+        "Add a greeting.",
+        "Set whether it is selected randomly or manually.",
+        "Start a new group chat with this character."
+      ],
+      "notes": [
+        "Greetings are saved in the character card and included when it is shared."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Saves the greetings in the character card."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-DupeFinder",
+      "type": "extension",
+      "name": "Duplicate Finder",
+      "description": "Find similar characters in the character list.",
+      "url": "https://github.com/SillyTavern/Extension-DupeFinder",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-DupeFinder"
+      ],
+      "tags": [
+        "characters"
+      ],
+      "icon": "fa-clone",
+      "keywords": [
+        "duplicate",
+        "same",
+        "clean up",
+        "similar"
+      ],
+      "about": "Compares all characters and groups similar ones.",
+      "steps": [
+        "Click **Find similar characters** next to the search bar in the character list.",
+        "Set the similarity threshold. Higher values find fewer, closer matches.",
+        "Click **Calculate**, then **View** to open a character."
+      ],
+      "notes": [
+        "Sentence similarity is faster but less accurate. Levenshtein distance is accurate but very slow."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.1",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-GroupSendAs",
+      "type": "extension",
+      "name": "Group SendAs",
+      "description": "Insert /sendas commands for group members with a button.",
+      "url": "https://github.com/SillyTavern/SillyTavern-GroupSendAs",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-GroupSendAs"
+      ],
+      "tags": [
+        "guidance",
+        "characters"
+      ],
+      "icon": "fa-paper-plane",
+      "keywords": [
+        "sendas",
+        "group chat",
+        "write as"
+      ],
+      "about": "Adds a button to each group member that inserts a `/sendas` command for this character into the message field.",
+      "steps": [
+        "Open a group chat and its member list.",
+        "Click the quote button of a character.",
+        "Enter the message after the command and send it."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Audio",
+      "type": "extension",
+      "name": "Dynamic Audio",
+      "description": "Play background music and ambient sounds in chats.",
+      "url": "https://github.com/SillyTavern/Extension-Audio",
+      "tags": [
+        "audio",
+        "scenes",
+        "commands"
+      ],
+      "icon": "fa-music",
+      "keywords": [
+        "bgm",
+        "soundtrack",
+        "ambience"
+      ],
+      "about": "Plays background music and ambient sounds in chats. Music can follow the expression of the character, and ambient sounds can follow the chat background.",
+      "steps": [
+        "Open **Download Assets** in the Extensions panel and download music and ambient sounds.",
+        "Expand **Dynamic Audio** and check **Enabled**.",
+        "Unmute the music and set the volume."
+      ],
+      "notes": [
+        "Expression-based music requires Character Expressions and music files in the `bgm` folder of the character.",
+        "The cooldown limits how often the music changes."
+      ],
+      "commands": [
+        "/music",
+        "/ambient"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/dynamic-audio/"
+    },
+    {
+      "id": "Extension-Blip",
+      "type": "extension",
+      "name": "Blip",
+      "description": "Display messages letter by letter with sounds.",
+      "url": "https://github.com/SillyTavern/Extension-Blip",
+      "tags": [
+        "audio",
+        "appearance"
+      ],
+      "icon": "fa-keyboard",
+      "keywords": [
+        "typewriter",
+        "animation",
+        "beep",
+        "game"
+      ],
+      "about": "Displays messages letter by letter and plays a sound for each one. Speed and sound can be set per character.",
+      "steps": [
+        "Expand **Blip** in the Extensions panel and check the first box to enable it.",
+        "Select a character and set the text speed.",
+        "Select a generated sound or a sound file from the assets."
+      ],
+      "notes": [
+        "Characters without settings are not animated unless a default is set.",
+        "The stop button shows the whole message."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/blip/"
+    },
+    {
+      "id": "Extension-Idle",
+      "type": "extension",
+      "name": "Idle",
+      "description": "Generate messages from the character after a period of inactivity.",
+      "url": "https://github.com/SillyTavern/Extension-Idle",
+      "tags": [
+        "guidance",
+        "commands",
+        "own-requests"
+      ],
+      "icon": "fa-hourglass-half",
+      "keywords": [
+        "afk",
+        "timer",
+        "automatic",
+        "wait"
+      ],
+      "about": "Generates a message from the character after a period of inactivity. The delay, number of messages and prompt can be configured.",
+      "steps": [
+        "Expand the Idle settings in the Extensions panel.",
+        "Set the **Idle Timer** and the **Idle Prompt Count**.",
+        "Check **Enabled**."
+      ],
+      "commands": [
+        "/idle"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "depends",
+          "note": "Sends the chat to the connected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Each idle message is an additional request to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Adds messages to the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Speech-Recognition",
+      "type": "extension",
+      "name": "Speech Recognition",
+      "description": "Convert speech to text in the message field.",
+      "url": "https://github.com/SillyTavern/Extension-Speech-Recognition",
+      "tags": [
+        "audio"
+      ],
+      "icon": "fa-microphone",
+      "keywords": [
+        "voice",
+        "microphone",
+        "stt",
+        "dictate",
+        "whisper"
+      ],
+      "about": "Converts speech to text in the message field, and can send it automatically. Spoken phrases can run commands.",
+      "steps": [
+        "Expand **Speech Recognition** in the Extensions panel and select a source. **Browser** needs no setup.",
+        "Select the language and a **Message Mode**.",
+        "Click the microphone next to the send button and speak."
+      ],
+      "notes": [
+        "The **Browser** source is not supported by all browsers.",
+        "Other sources use the key from the API settings."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.1.0",
+        "network": {
+          "answer": "depends",
+          "note": "Sends recordings to the selected source. The **Browser** source can use a service of the browser vendor. KoboldCpp can run locally."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Most services require a key. Browser and KoboldCpp do not."
+        },
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/speech-recognition/"
+    },
+    {
+      "id": "SillyTavern-Timelines",
+      "type": "extension",
+      "name": "Timelines",
+      "description": "Show the chats of a character as a timeline.",
+      "url": "https://github.com/SillyTavern/SillyTavern-Timelines",
+      "tags": [
+        "chats",
+        "commands"
+      ],
+      "icon": "fa-timeline",
+      "keywords": [
+        "tree",
+        "branch",
+        "graph",
+        "loom",
+        "map"
+      ],
+      "about": "Shows all chats with a character as a branching timeline. Chats can be searched and opened at any message.",
+      "steps": [
+        "Open a chat with a character that has several chats.",
+        "Expand **Timelines** in the Extensions panel and click **View Timeline**.",
+        "Click a point to read the message, open the chat or create a branch."
+      ],
+      "notes": [
+        "Points with a halo have swipes. Hold the mouse button on a point to show them."
+      ],
+      "commands": [
+        "/tl"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.2.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Creating a branch adds a new chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-RVC",
+      "type": "extension",
+      "name": "RVC",
+      "description": "Convert the voice of Text to Speech with RVC models. Requires a voice server.",
+      "url": "https://github.com/SillyTavern/Extension-RVC",
+      "tags": [
+        "audio"
+      ],
+      "icon": "fa-signature",
+      "keywords": [
+        "voice cloning",
+        "voice changer",
+        "rvc-python"
+      ],
+      "about": "Converts the voice of Text to Speech with an RVC model. Requires a separate voice server.",
+      "steps": [
+        "Configure Text to Speech.",
+        "Start an rvc-python server.",
+        "Expand **RVC**, select **rvc-python** and enter the server address.",
+        "Upload a voice, select it for a character and click **Apply**."
+      ],
+      "notes": [
+        "System voices of Text to Speech are not supported.",
+        "The voice server requires `ffmpeg`."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the generated speech to the configured voice server."
+        },
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/rvc/"
+    },
+    {
+      "id": "Extension-Live2d",
+      "type": "extension",
+      "name": "Live2d",
+      "description": "Show characters as animated Live2D models.",
+      "url": "https://github.com/SillyTavern/Extension-Live2d",
+      "tags": [
+        "scenes",
+        "appearance",
+        "commands"
+      ],
+      "icon": "fa-person-rays",
+      "cover": "listings/covers/Extension-Live2d.webp",
+      "keywords": [
+        "avatar",
+        "animated",
+        "model"
+      ],
+      "about": "Shows characters as animated Live2D models that change expressions and react to clicks.",
+      "steps": [
+        "Copy a model folder to `assets/live2d` in the user data folder.",
+        "Expand **Live2D** in the Extensions panel and check **Enabled**.",
+        "Select a character and a model.",
+        "Assign expressions and motions to emotions."
+      ],
+      "notes": [
+        "Models are not included.",
+        "Click the refresh button if a model is not listed."
+      ],
+      "commands": [
+        "/live2dexpression",
+        "/live2dmotion",
+        "/live2dparameter",
+        "/live2dresetparameters"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Clicking the model can send a message if configured."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/live2d/"
+    },
+    {
+      "id": "Extension-Objective",
+      "type": "extension",
+      "name": "Objective",
+      "description": "Set a goal for the character and split it into tasks.",
+      "url": "https://github.com/SillyTavern/Extension-Objective",
+      "tags": [
+        "guidance",
+        "commands",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests"
+      ],
+      "icon": "fa-bullseye",
+      "keywords": [
+        "goal",
+        "quest",
+        "task",
+        "plan"
+      ],
+      "about": "Sets a goal for the character. The model splits it into tasks, and the current task is added to the prompt until it is completed.",
+      "steps": [
+        "Open a chat and expand **Objective** in the Extensions panel.",
+        "Enter a goal and click **Auto-Generate Tasks**.",
+        "Review and edit the tasks.",
+        "Set **Task Check Frequency** to change how often progress is checked."
+      ],
+      "notes": [
+        "**Auto-Generate Tasks** replaces the existing tasks of the goal.",
+        "The current task can be checked or completed from the wand menu.",
+        "A lower **Position in Chat** gives the task more influence."
+      ],
+      "commands": [
+        "/taskcheck"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "depends",
+          "note": "Sends the chat to the connected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Creating and checking tasks sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves the goal and tasks in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/objective/"
+    },
+    {
+      "id": "Extension-Dice",
+      "type": "extension",
+      "name": "D&D Dice",
+      "description": "Roll dice with a menu, a slash command or a function tool.",
+      "url": "https://github.com/SillyTavern/Extension-Dice",
+      "tool": true,
+      "tags": [
+        "games",
+        "commands",
+        "function-tools",
+        "wand-menu"
+      ],
+      "icon": "fa-dice",
+      "keywords": [
+        "dnd",
+        "d20",
+        "random",
+        "rpg"
+      ],
+      "about": "Rolls standard dice or a custom formula, such as `2d6+3`. The model can also request rolls.",
+      "steps": [
+        "Select **Roll Dice** in the wand menu and choose a die, or send `/roll 1d20`.",
+        "To let the model roll, expand **D&D Dice** in the Extensions panel and check **Use function tool**."
+      ],
+      "notes": [
+        "Manual rolls are not sent to the model.",
+        "`/roll quiet=true 1d20` returns the result without adding a message."
+      ],
+      "commands": [
+        "/roll"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "2.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Adds the result to the chat."
+        },
+        "tools": {
+          "answer": "depends",
+          "note": "Optional tool for rolling dice."
+        },
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-HypeBot",
+      "type": "extension",
+      "name": "HypeBot",
+      "description": "Show comments and story suggestions from HypeBot. Requires a NovelAI subscription.",
+      "url": "https://github.com/SillyTavern/Extension-HypeBot",
+      "tags": [
+        "guidance",
+        "own-requests"
+      ],
+      "icon": "fa-robot",
+      "keywords": [
+        "novelai",
+        "suggestion",
+        "comment"
+      ],
+      "about": "Shows comments and story suggestions below the chat. Uses the HypeBot model of NovelAI.",
+      "steps": [
+        "Save a NovelAI key in the API settings.",
+        "Expand **HypeBot** in the Extensions panel and enable it.",
+        "Send a message. The comment appears after the reply."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends recent messages to NovelAI."
+        },
+        "cost": {
+          "answer": "yes",
+          "note": "Requires a NovelAI subscription."
+        },
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Randomizer",
+      "type": "extension",
+      "name": "Parameter Randomizer",
+      "description": "Randomize sampling parameters for each reply.",
+      "url": "https://github.com/SillyTavern/Extension-Randomizer",
+      "tags": [
+        "prompt",
+        "changes-prompt"
+      ],
+      "icon": "fa-shuffle",
+      "keywords": [
+        "sampler",
+        "temperature",
+        "random",
+        "variety"
+      ],
+      "about": "Randomizes selected sampling parameters, such as the temperature, for each reply.",
+      "steps": [
+        "Expand **Parameter Randomizer** in the Extensions panel and check **Enabled**.",
+        "Open the AI settings and click the shuffle button next to a slider.",
+        "Set the **Fluctuation**. 0 = no change, 1 = maximum."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-WebSearch",
+      "type": "extension",
+      "name": "Web Search",
+      "description": "Add web search results to the prompt.",
+      "url": "https://github.com/SillyTavern/Extension-WebSearch",
+      "tool": true,
+      "tags": [
+        "connected",
+        "commands",
+        "function-tools",
+        "changes-prompt"
+      ],
+      "icon": "fa-magnifying-glass",
+      "keywords": [
+        "internet",
+        "google",
+        "searxng",
+        "tavily",
+        "serpapi",
+        "lookup"
+      ],
+      "about": "Searches the web and adds the results to the prompt. Searches are triggered by phrases, by text in `backticks` or by the model.",
+      "steps": [
+        "Expand **Web Search** in the Extensions panel and select a source.",
+        "Enter the key or address of the source and enable the extension.",
+        "Send a message with a question in `backticks`."
+      ],
+      "notes": [
+        "Only user messages trigger a search.",
+        "Messages that start with a period do not trigger a search."
+      ],
+      "commands": [
+        "/websearch"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.2.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends search terms to the selected source. **Visit Links** also opens the found pages."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "SerpApi, Tavily, Serper and Z.AI require a key. SearXNG and KoboldCpp require an address."
+        },
+        "data": {
+          "answer": "depends",
+          "note": "Can attach found pages and images to the chat."
+        },
+        "tools": {
+          "answer": "depends",
+          "note": "Optional tools for searching and opening links."
+        },
+        "code": "no",
+        "plugin": {
+          "answer": "depends",
+          "note": "Required for the Selenium source."
+        }
+      },
+      "docs": "https://docs.sillytavern.app/extensions/websearch/"
+    },
+    {
+      "id": "SillyTavern-EmulatorJS",
+      "type": "extension",
+      "name": "EmulatorJS",
+      "description": "Play retro console games in the chat.",
+      "url": "https://github.com/SillyTavern/SillyTavern-EmulatorJS",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-EmulatorJS"
+      ],
+      "tags": [
+        "games",
+        "wand-menu",
+        "own-requests"
+      ],
+      "icon": "fa-gamepad",
+      "cover": "listings/covers/SillyTavern-EmulatorJS.webp",
+      "cover_fit": "contain",
+      "keywords": [
+        "console",
+        "retro",
+        "rom",
+        "nintendo",
+        "sega",
+        "playstation"
+      ],
+      "about": "Runs retro console games in the chat. With a vision model, the character can comment on the game.",
+      "steps": [
+        "Expand **EmulatorJS** in the Extensions panel and click **Add ROM file**.",
+        "Select a game file and enter its name and console.",
+        "Click **Play**.",
+        "For comments, set an interval before starting the game from a character chat."
+      ],
+      "notes": [
+        "Games are not included. Some consoles require a BIOS file.",
+        "Comments are paused while you type or use another window."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "4.2.2",
+        "network": {
+          "answer": "yes",
+          "note": "Checks emulatorjs.org for updates. With comments enabled, sends screenshots of the game to the model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Each comment is an additional request to the model."
+        },
+        "data": {
+          "answer": "depends",
+          "note": "Adds comments to the chat."
+        },
+        "tools": "no",
+        "code": {
+          "answer": "depends",
+          "note": "Includes the emulators. Missing ones are downloaded from emulatorjs.org."
+        },
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/emulatorjs/"
+    },
+    {
+      "id": "SillyTavern-Variable-Viewer",
+      "type": "extension",
+      "name": "Variable Viewer",
+      "description": "Easy way to view and modify variables.",
+      "url": "https://github.com/LenAnderson/SillyTavern-Variable-Viewer",
+      "tags": [
+        "scripting",
+        "commands"
+      ],
+      "icon": "fa-table-list",
+      "cover": "listings/covers/SillyTavern-Variable-Viewer.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "2.7.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Can change chat variables."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-VRM",
+      "type": "extension",
+      "name": "VRM",
+      "description": "Show characters as animated 3D models in VRM format.",
+      "url": "https://github.com/SillyTavern/Extension-VRM",
+      "tags": [
+        "scenes",
+        "appearance",
+        "commands",
+        "own-requests"
+      ],
+      "icon": "fa-cube",
+      "keywords": [
+        "3d",
+        "avatar",
+        "vroid",
+        "animated"
+      ],
+      "about": "Shows characters as animated 3D models with expressions, eye tracking and lip sync.",
+      "steps": [
+        "Copy models to `assets/vrm/model` and animations to `assets/vrm/animation` in the user data folder.",
+        "Expand **VRM** in the Extensions panel and check **Enabled**.",
+        "Select a character and a model.",
+        "Assign expressions and motions to emotions."
+      ],
+      "notes": [
+        "Models are not included.",
+        "Lip sync requires a voice that is played by SillyTavern."
+      ],
+      "commands": [
+        "/vrmmodel",
+        "/vrmexpression",
+        "/vrmmotion",
+        "/vrmmotionlist",
+        "/vrmbackground",
+        "/vrmlightcolor",
+        "/vrmlightintensity",
+        "/vrmmodelsettings"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.0",
+        "network": {
+          "answer": "depends",
+          "note": "Can send replies to the connected model to classify the emotion."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Classifying emotions with the model sends additional requests."
+        },
+        "data": {
+          "answer": "depends",
+          "note": "Clicking the model can send a message if configured."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://docs.sillytavern.app/extensions/vrm/"
+    },
+    {
+      "id": "Extension-QuickPersona",
+      "type": "extension",
+      "name": "Quick Persona",
+      "description": "Switch personas from the message field.",
+      "url": "https://github.com/SillyTavern/Extension-QuickPersona",
+      "tags": [
+        "characters",
+        "interface-only"
+      ],
+      "icon": "fa-user-tag",
+      "keywords": [
+        "persona",
+        "switch",
+        "user"
+      ],
+      "about": "Shows the current persona next to the message field and allows switching it.",
+      "steps": [
+        "Click the persona image next to the message field and select a persona."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Silence",
+      "type": "extension",
+      "name": "Silence Player",
+      "description": "Play silent audio to keep the browser tab active.",
+      "url": "https://github.com/SillyTavern/Extension-Silence",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-Silence"
+      ],
+      "tags": [
+        "audio",
+        "interface-only"
+      ],
+      "icon": "fa-volume-xmark",
+      "keywords": [
+        "background",
+        "phone",
+        "mobile",
+        "keep alive",
+        "sleep"
+      ],
+      "about": "Plays silent audio to keep the browser tab active in the background, for example during long replies.",
+      "steps": [
+        "Expand **Silence Player** in the Extensions panel and click play."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-CodeRunner",
+      "type": "extension",
+      "name": "Code Runner",
+      "description": "Run JavaScript and STscript from code blocks in chats.",
+      "url": "https://github.com/SillyTavern/Extension-CodeRunner",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-CodeRunner"
+      ],
+      "tags": [
+        "scripting"
+      ],
+      "icon": "fa-code",
+      "keywords": [
+        "javascript",
+        "execute",
+        "code block"
+      ],
+      "about": "Adds a button to code blocks in chats that runs JavaScript or STscript. The result is shown below the code.",
+      "steps": [
+        "Send a message with a `js` or `stscript` code block.",
+        "Click the run button on the code block.",
+        "JavaScript code must end with `return` to show a result."
+      ],
+      "notes": [
+        "Check the code before running it."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "STscript can run all slash commands."
+        },
+        "tools": "no",
+        "code": {
+          "answer": "depends",
+          "note": "Runs code from messages after clicking the run button. JavaScript runs in a sandbox."
+        },
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-PushNotifications",
+      "type": "extension",
+      "name": "Push Notifications",
+      "description": "Show browser notifications for new replies.",
+      "url": "https://github.com/SillyTavern/SillyTavern-PushNotifications",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-PushNotifications"
+      ],
+      "tags": [
+        "chats",
+        "connected"
+      ],
+      "icon": "fa-bell",
+      "keywords": [
+        "alert",
+        "notify",
+        "background"
+      ],
+      "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
+      "steps": [
+        "Allow notifications in the browser and the operating system.",
+        "Send a message and switch to another window."
+      ],
+      "notes": [
+        "Requires `localhost` or HTTPS."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-TopInfoBar",
+      "type": "extension",
+      "name": "Chat Top Bar",
+      "description": "Show a bar above the chat with the chat name and chat actions.",
+      "url": "https://github.com/SillyTavern/Extension-TopInfoBar",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-TopInfoBar"
+      ],
+      "tags": [
+        "chats",
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-bars",
+      "keywords": [
+        "search",
+        "rename",
+        "sidebar",
+        "switch chat"
+      ],
+      "about": "Adds a bar above the chat with the chat name and buttons to switch, search, create, rename, delete and close chats. A chat list can be shown in a sidebar.",
+      "steps": [
+        "Open a chat. The bar is shown at the top.",
+        "Click the chat name to switch to another chat."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Can rename and delete chats."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-EmojiPicker",
+      "type": "extension",
+      "name": "Emoji Picker",
+      "description": "Insert emojis into the message field.",
+      "url": "https://github.com/SillyTavern/Extension-EmojiPicker",
+      "tags": [
+        "chats",
+        "interface-only"
+      ],
+      "icon": "fa-face-smile",
+      "keywords": [
+        "emoticon",
+        "smiley"
+      ],
+      "about": "Adds a button next to the message field that opens a searchable emoji list.",
+      "steps": [
+        "Click the smiley button next to the message field and select an emoji."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Notebook",
+      "type": "extension",
+      "name": "Notebook",
+      "description": "Write formatted notes inside SillyTavern.",
+      "url": "https://github.com/SillyTavern/Extension-Notebook",
+      "tags": [
+        "memory",
+        "commands",
+        "wand-menu"
+      ],
+      "icon": "fa-note-sticky",
+      "keywords": [
+        "notes",
+        "write",
+        "remember",
+        "editor"
+      ],
+      "about": "Adds a notebook with formatted notes.",
+      "steps": [
+        "Select **Open Notebook** in the wand menu.",
+        "Create a note."
+      ],
+      "notes": [
+        "Notes are shared between all chats."
+      ],
+      "commands": [
+        "/notebook"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Chess",
+      "type": "extension",
+      "name": "Chess",
+      "description": "Play chess against the character.",
+      "url": "https://github.com/SillyTavern/SillyTavern-Chess",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-Chess"
+      ],
+      "tags": [
+        "games",
+        "wand-menu",
+        "own-requests"
+      ],
+      "icon": "fa-chess",
+      "keywords": [
+        "board game",
+        "opponent"
+      ],
+      "about": "Adds a chess game against the character. The model receives the board and selects its moves.",
+      "steps": [
+        "Open a chat and select **Play Chess** in the wand menu.",
+        "Select a color and make a move."
+      ],
+      "notes": [
+        "Models can attempt illegal moves."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "depends",
+          "note": "Sends the board to the connected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Each move of the model is a request."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Adds the game and its result to the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-ScreenShare",
+      "type": "extension",
+      "name": "Screen Share",
+      "description": "Send a screenshot of the shared screen to a vision model with each message.",
+      "url": "https://github.com/SillyTavern/Extension-ScreenShare",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ScreenShare"
+      ],
+      "tags": [
+        "images",
+        "connected",
+        "wand-menu",
+        "changes-prompt"
+      ],
+      "icon": "fa-desktop",
+      "keywords": [
+        "vision",
+        "screenshot",
+        "see"
+      ],
+      "about": "Adds a screenshot of the shared screen to each message. Requires a model with vision support.",
+      "steps": [
+        "Connect to a Chat Completion model with vision support and enable inline images.",
+        "Select **Screen Share** in the wand menu and choose what to share.",
+        "Send a message.",
+        "Select **Stop Screen Share** to stop."
+      ],
+      "notes": [
+        "Everything visible in the shared area is sent to the model.",
+        "Switching chats stops sharing."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends a screenshot to the connected model with each message."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Images can increase the cost of requests."
+        },
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-PromptInspector",
+      "type": "extension",
+      "name": "Prompt Inspector",
+      "description": "View and edit the prompt before it is sent.",
+      "url": "https://github.com/SillyTavern/Extension-PromptInspector",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-PromptInspector"
+      ],
+      "tags": [
+        "prompt",
+        "changes-prompt",
+        "wand-menu"
+      ],
+      "icon": "fa-bug",
+      "keywords": [
+        "debug",
+        "context",
+        "edit",
+        "view"
+      ],
+      "about": "Shows the final prompt before it is sent and allows editing it.",
+      "steps": [
+        "Select **Inspect Prompts** in the wand menu.",
+        "Send a message. The prompt opens in a window.",
+        "Click **OK** to send the edited prompt, or **Cancel** to send the original."
+      ],
+      "notes": [
+        "Changes apply only to the current request.",
+        "With Chat Completion, the text must be valid JSON."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-ImageMetadataViewer",
+      "type": "extension",
+      "name": "Image Metadata Viewer",
+      "description": "View the metadata of images in the chat.",
+      "url": "https://github.com/SillyTavern/Extension-ImageMetadataViewer",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ImageMetadataViewer"
+      ],
+      "tags": [
+        "images",
+        "interface-only"
+      ],
+      "icon": "fa-image",
+      "keywords": [
+        "exif",
+        "png",
+        "prompt",
+        "info"
+      ],
+      "about": "Shows the metadata of images in the chat, such as the generation prompt or camera data.",
+      "steps": [
+        "Click an image in the chat to enlarge it. The metadata is shown next to it."
+      ],
+      "notes": [
+        "Images linked in the message text are not supported."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-WebLLM",
+      "type": "extension",
+      "name": "WebLLM",
+      "description": "Run small language models in the browser for other extensions.",
+      "url": "https://github.com/SillyTavern/Extension-WebLLM",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-WebLLM"
+      ],
+      "tags": [
+        "prompt"
+      ],
+      "icon": "fa-microchip",
+      "keywords": [
+        "local",
+        "webgpu",
+        "offline",
+        "small model"
+      ],
+      "about": "Runs small language models in the browser, using the graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
+      "steps": [
+        "Expand **WebLLM** in the Extensions panel and select a model.",
+        "Click **Try it out!** and enter a text. The model is downloaded on first use.",
+        "Select WebLLM as the source in another feature."
+      ],
+      "notes": [
+        "Requires a browser with WebGPU.",
+        "Models can use several gigabytes of disk space and graphics memory."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "depends",
+          "note": "Downloads the selected model. Text is processed in the browser."
+        },
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": {
+          "answer": "yes",
+          "note": "Downloads the library that runs the model from GitHub."
+        },
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Mermaid",
+      "type": "extension",
+      "name": "Mermaid",
+      "description": "Render Mermaid diagrams in messages.",
+      "url": "https://github.com/SillyTavern/Extension-Mermaid",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-diagram-project",
+      "keywords": [
+        "diagram",
+        "flowchart",
+        "graph",
+        "chart"
+      ],
+      "about": "Renders `mermaid` code blocks in messages as diagrams, such as flowcharts and timelines.",
+      "steps": [
+        "Send a message with a `mermaid` code block, or ask the model for a Mermaid diagram."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Weather",
+      "type": "extension",
+      "name": "Weather",
+      "description": "Get the weather with a slash command or a function tool.",
+      "url": "https://github.com/SillyTavern/Extension-Weather",
+      "former_urls": [
+        "https://github.com/SillyTavern/Extension-Accuweather"
+      ],
+      "tool": true,
+      "tags": [
+        "connected",
+        "commands",
+        "function-tools"
+      ],
+      "icon": "fa-cloud-sun",
+      "keywords": [
+        "temperature",
+        "rain",
+        "forecast",
+        "accuweather"
+      ],
+      "about": "Gets the current weather or a forecast for a location. Available as a slash command and a function tool.",
+      "steps": [
+        "Expand **Weather** in the Extensions panel and select a provider. Open-Meteo, MET Norway and wttr.in need no key.",
+        "Send `/weather Berlin | /echo`.",
+        "To let the model request the weather, enable the function tool in the settings."
+      ],
+      "commands": [
+        "/weather",
+        "/forecast",
+        "/weather-provider",
+        "/weather-location",
+        "/weather-units"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the location to the selected weather service."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "AccuWeather and OpenWeatherMap require a free key."
+        },
+        "data": "no",
+        "tools": {
+          "answer": "depends",
+          "note": "Optional tool for requesting the weather."
+        },
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-RSS",
+      "type": "extension",
+      "name": "RSS",
+      "description": "Load headlines from RSS feeds with a slash command or a function tool.",
+      "url": "https://github.com/SillyTavern/Extension-RSS",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-RSS"
+      ],
+      "tool": true,
+      "tags": [
+        "connected",
+        "commands",
+        "function-tools"
+      ],
+      "icon": "fa-rss",
+      "keywords": [
+        "headlines",
+        "feed",
+        "articles"
+      ],
+      "about": "Loads headlines from RSS feeds. They can be added to prompts with a command, or requested by the model.",
+      "steps": [
+        "Set `enableCorsProxy` to `true` in `config.yaml` and restart SillyTavern.",
+        "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
+        "Send `/news count=5 | /echo`."
+      ],
+      "commands": [
+        "/news"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "yes",
+          "note": "Loads feeds through the configured proxy. The default is a public third-party server."
+        },
+        "cost": "no",
+        "data": "no",
+        "tools": {
+          "answer": "depends",
+          "note": "Optional tool for reading the news."
+        },
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-LaTeX",
+      "type": "extension",
+      "name": "LaTeX",
+      "description": "Render LaTeX and AsciiMath formulas in messages.",
+      "url": "https://github.com/SillyTavern/Extension-LaTeX",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-square-root-variable",
+      "keywords": [
+        "math",
+        "formula",
+        "equation",
+        "asciimath"
+      ],
+      "about": "Renders LaTeX and AsciiMath formulas in messages.",
+      "steps": [
+        "Send a message with a `latex` code block."
+      ],
+      "notes": [
+        "For formulas in dollar signs or brackets, import one of the included regex scripts."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-InjectManager",
+      "type": "extension",
+      "name": "Inject Manager",
+      "description": "View and edit the prompt injections created with /inject.",
+      "url": "https://github.com/SillyTavern/Extension-InjectManager",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-InjectManager"
+      ],
+      "tags": [
+        "prompt",
+        "changes-prompt"
+      ],
+      "icon": "fa-syringe",
+      "keywords": [
+        "inject",
+        "script",
+        "hidden",
+        "debug"
+      ],
+      "about": "Lists the prompt injections created with `/inject`. Injections can be viewed, edited, added and deleted.",
+      "steps": [
+        "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
+        "Click the counter above the chat."
+      ],
+      "notes": [
+        "The counter is hidden when there are no injections. Check **Show if empty** to always show it."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Saves changed injections in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-CodeMirror",
+      "type": "extension",
+      "name": "CodeMirror",
+      "description": "Replace the expanded text editor with a code editor.",
+      "url": "https://github.com/SillyTavern/Extension-CodeMirror",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-file-code",
+      "keywords": [
+        "editor",
+        "line numbers",
+        "fullscreen",
+        "syntax"
+      ],
+      "about": "Replaces the expanded text editor with a code editor that has line numbers and syntax highlighting.",
+      "steps": [
+        "Click the expand button of a large text field, for example the character description."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-SamplerCommands",
+      "type": "extension",
+      "name": "Sampler Commands",
+      "description": "Read and change sampling parameters with slash commands.",
+      "url": "https://github.com/SillyTavern/Extension-SamplerCommands",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-SamplerCommands"
+      ],
+      "tags": [
+        "scripting",
+        "prompt",
+        "commands"
+      ],
+      "icon": "fa-sliders",
+      "keywords": [
+        "temperature",
+        "top p",
+        "settings",
+        "stscript"
+      ],
+      "about": "Adds slash commands that read and change sampling parameters of the current API.",
+      "steps": [
+        "Send `/sampler-get temp | /echo` to show the temperature.",
+        "Send `/sampler-set name=temp 1.1` to change it."
+      ],
+      "commands": [
+        "/sampler-get",
+        "/sampler-set"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-MessageLimit",
+      "type": "extension",
+      "name": "Message Limit",
+      "description": "Limit the number of chat messages sent to the model.",
+      "url": "https://github.com/SillyTavern/Extension-MessageLimit",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-MessageLimit"
+      ],
+      "tags": [
+        "prompt",
+        "commands",
+        "changes-prompt"
+      ],
+      "icon": "fa-filter",
+      "keywords": [
+        "context",
+        "shorten",
+        "save tokens",
+        "cost"
+      ],
+      "about": "Limits the number of chat messages sent to the model.",
+      "steps": [
+        "Enable the message limit in the Extensions panel.",
+        "Set the number of messages. The default is 10."
+      ],
+      "notes": [
+        "The model has no access to older messages, except through extensions such as Summarize or Vector Storage.",
+        "Example messages and injected texts are not counted."
+      ],
+      "commands": [
+        "/ml-state",
+        "/ml-limit",
+        "/ml-quiet"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-LoremIpsum",
+      "type": "extension",
+      "name": "Lorem Ipsum",
+      "description": "Generate placeholder text with a slash command.",
+      "url": "https://github.com/SillyTavern/Extension-LoremIpsum",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-LoremIpsum"
+      ],
+      "tags": [
+        "scripting",
+        "commands"
+      ],
+      "icon": "fa-paragraph",
+      "keywords": [
+        "placeholder",
+        "dummy text",
+        "test"
+      ],
+      "about": "Generates placeholder text of any length.",
+      "steps": [
+        "Send `/lorem units=s count=3 | /echo` to generate three sentences."
+      ],
+      "notes": [
+        "Values for `units`: `p` = paragraphs, `s` = sentences, `w` = words."
+      ],
+      "commands": [
+        "/lorem"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-TypingIndicator",
+      "type": "extension",
+      "name": "Typing Indicator",
+      "description": "Show a typing indicator while a reply is generated.",
+      "url": "https://github.com/SillyTavern/Extension-TypingIndicator",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-TypingIndicator"
+      ],
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-ellipsis",
+      "keywords": [
+        "waiting",
+        "messenger",
+        "is typing"
+      ],
+      "about": "Shows a typing indicator while a reply is generated.",
+      "steps": [
+        "Expand **Typing Indicator** in the Extensions panel and check **Enabled**.",
+        "Check **Show if streaming** to show it during streaming."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Custom-Scenario",
+      "type": "extension",
+      "name": "Custom Scenario",
+      "description": "Create/play interactive character cards. Do you want to ask a question before starting the scenario? Like the character traits, starting location, etc. You can do it here.",
+      "url": "https://github.com/bmen25124/SillyTavern-Custom-Scenario",
+      "tags": [
+        "characters",
+        "games",
+        "world-info"
+      ],
+      "icon": "fa-scroll",
+      "cover": "listings/covers/SillyTavern-Custom-Scenario.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.4.5",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Creates characters and lorebooks."
+        },
+        "tools": "no",
+        "code": {
+          "answer": "depends",
+          "note": "Scenarios can contain scripts that run when the scenario is played."
+        },
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-ScriptEvents",
+      "type": "extension",
+      "name": "Script Events",
+      "description": "Run STscript when an event occurs.",
+      "url": "https://github.com/SillyTavern/Extension-ScriptEvents",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ScriptEvents"
+      ],
+      "tags": [
+        "scripting",
+        "commands"
+      ],
+      "icon": "fa-bolt",
+      "keywords": [
+        "trigger",
+        "automation",
+        "listener",
+        "when"
+      ],
+      "about": "Runs STscript when an event occurs, for example when a chat is opened or a reply is received.",
+      "steps": [
+        "Send `/event-on event=CHAT_CHANGED {: /var arg0 | /echo :}`.",
+        "Open another chat to show its name.",
+        "To remove the listener, use `/event-off` with the number returned by `/event-on`."
+      ],
+      "notes": [
+        "Listeners are removed when the page is reloaded. An automatic Quick Reply can add them again."
+      ],
+      "commands": [
+        "/event-on",
+        "/event-once",
+        "/event-off"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Depends on the script."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-MessageSummarize",
+      "type": "extension",
+      "name": "Message Summarize",
+      "description": "Implements automatic summarization on a per-message basis, with extensive customization and configuration profiles.",
+      "url": "https://github.com/qvink/SillyTavern-MessageSummarize",
+      "former_urls": [
+        "https://github.com/qvink/qvink_memory"
+      ],
+      "tags": [
+        "memory",
+        "commands",
+        "macros",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests"
+      ],
+      "icon": "fa-align-left",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.3.29",
+        "network": {
+          "answer": "depends",
+          "note": "Sends messages to the model selected for summaries."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves a summary with each message."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Magic-Translation",
+      "type": "extension",
+      "name": "Magic Translation",
+      "description": "Translate chat with your favorite LLM.",
+      "url": "https://github.com/bmen25124/SillyTavern-Magic-Translation",
+      "tags": [
+        "chats",
+        "commands",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-language",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.1",
+        "network": {
+          "answer": "yes",
+          "note": "Sends messages to the model selected for translation."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves translations in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Character-Creator",
+      "type": "extension",
+      "name": "Character Creator",
+      "description": "Create characters using LLMs.",
+      "url": "https://github.com/bmen25124/SillyTavern-Character-Creator",
+      "tags": [
+        "characters",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-user-plus",
+      "cover": "listings/covers/SillyTavern-Character-Creator.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.3.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the input and the selected characters and lorebooks to the selected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Creates and changes characters."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WorldInfo-Recommender",
+      "type": "extension",
+      "name": "World Info Recommender",
+      "description": "Manage your lorebook using LLMs.",
+      "url": "https://github.com/bmen25124/SillyTavern-WorldInfo-Recommender",
+      "tags": [
+        "memory",
+        "characters",
+        "commands",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-lightbulb",
+      "cover": "listings/covers/SillyTavern-WorldInfo-Recommender.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.2.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the chat and lorebooks to the selected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Adds and changes lorebook entries."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Roadway",
+      "type": "extension",
+      "name": "Roadway",
+      "description": "Make story/dialog decisions using LLMs.",
+      "url": "https://github.com/bmen25124/SillyTavern-Roadway",
+      "tags": [
+        "guidance",
+        "changes-prompt",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-road",
+      "cover": "listings/covers/SillyTavern-Roadway.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.4.0",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the chat to the selected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Adds suggestions to the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Flowchart",
+      "type": "extension",
+      "name": "Flowchart",
+      "description": "Automate things, visualize your flows.",
+      "url": "https://github.com/bmen25124/SillyTavern-Flowchart",
+      "tags": [
+        "scripting",
+        "commands",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-diagram-next",
+      "cover": "listings/covers/SillyTavern-Flowchart.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.3.0",
+        "network": {
+          "answer": "depends",
+          "note": "Flows can send requests to any address."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Flows can send requests to a model."
+        },
+        "data": {
+          "answer": "depends",
+          "note": "Flows can change chats, characters and lorebooks."
+        },
+        "code": {
+          "answer": "depends",
+          "note": "Flows can run JavaScript."
+        },
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WTracker",
+      "type": "extension",
+      "name": "WTracker",
+      "description": "Track your chat stats like location, time, etc.",
+      "url": "https://github.com/bmen25124/SillyTavern-WTracker",
+      "tags": [
+        "memory",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-location-dot",
+      "cover": "listings/covers/SillyTavern-WTracker.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "0.1.1",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the chat to the selected model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves tracked values in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-CustomSliders",
+      "type": "extension",
+      "name": "Custom Sliders",
+      "description": "Add sliders for parameters of the Custom (OpenAI-compatible) source.",
+      "url": "https://github.com/SillyTavern/Extension-CustomSliders",
+      "tags": [
+        "prompt",
+        "changes-prompt"
+      ],
+      "icon": "fa-sliders",
+      "keywords": [
+        "sampler",
+        "parameter",
+        "min p",
+        "openai-compatible"
+      ],
+      "about": "Adds custom sliders for API parameters without a built-in setting. Requires the **Custom (OpenAI-compatible)** source.",
+      "steps": [
+        "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
+        "Expand the Custom Sliders settings and add a slider.",
+        "Enter the name, the API property, such as `min_p`, and the minimum and maximum."
+      ],
+      "notes": [
+        "Slider collections can be bound to a preset and exported."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-QuickContextSize",
+      "type": "extension",
+      "name": "Quick Context Buttons",
+      "description": "Set the context size with buttons.",
+      "url": "https://github.com/SillyTavern/Extension-QuickContextSize",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-QuickContextSize"
+      ],
+      "tags": [
+        "prompt",
+        "commands"
+      ],
+      "icon": "fa-ruler-horizontal",
+      "keywords": [
+        "context length",
+        "tokens",
+        "buttons"
+      ],
+      "about": "Adds buttons for common context sizes, such as 8k and 32k.",
+      "steps": [
+        "Open the AI settings and click a size next to the context slider."
+      ],
+      "notes": [
+        "`/qcs-toggle 8192` shows or hides a size."
+      ],
+      "commands": [
+        "/qcs-toggle"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Extension-Spotify",
+      "type": "extension",
+      "name": "Spotify",
+      "description": "Add the current Spotify song to the prompt. Includes function tools for playback.",
+      "url": "https://github.com/SillyTavern/Extension-Spotify",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-Spotify"
+      ],
+      "tool": true,
+      "tags": [
+        "audio",
+        "connected",
+        "function-tools",
+        "changes-prompt"
+      ],
+      "icon": "fa-headphones",
+      "keywords": [
+        "music",
+        "song",
+        "playlist",
+        "now playing"
+      ],
+      "about": "Adds the currently playing Spotify song to the prompt. Optional function tools let the model search, play songs and read playlists.",
+      "steps": [
+        "Create an app in the Spotify developer dashboard. The README lists the required redirect address.",
+        "Enter its **Client ID** in the Spotify settings in the Extensions panel.",
+        "Click **Authenticate** and sign in to Spotify.",
+        "Play a song and send a message."
+      ],
+      "notes": [
+        "Each function tool can be enabled separately."
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": {
+          "answer": "yes",
+          "note": "Connects to your Spotify account. The current song is added to the prompt."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Requires a Spotify account and a Spotify app."
+        },
+        "data": "no",
+        "tools": {
+          "answer": "depends",
+          "note": "Optional tools for searching, playing songs and reading playlists."
+        },
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "GuidedGenerations-Extension",
+      "type": "extension",
+      "name": "Guided Generations",
+      "description": "Tell your AI what to do! Adds modular tools for guiding AI responses, managing persistent context, and refining interactions.",
+      "url": "https://github.com/Samueras/GuidedGenerations-Extension",
+      "tags": [
+        "guidance",
+        "changes-prompt",
+        "own-requests"
+      ],
+      "icon": "fa-compass",
+      "cover": "listings/covers/GuidedGenerations-Extension.webp",
+      "cover_fit": "contain",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.7.8",
+        "network": {
+          "answer": "yes",
+          "note": "Sends the chat to the model. Default prompts can be loaded from GitHub."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Sends additional requests to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Changes and adds messages, and saves guides in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WI-Bulk-Mover",
+      "type": "extension",
+      "name": "World Info Bulk Mover",
+      "description": "Copy, transfer, or delete multiple Lorebook entries at once.",
+      "url": "https://github.com/leandrojofre/SillyTavern-WI-Bulk-Mover",
+      "tags": [
+        "memory",
+        "world-info"
+      ],
+      "icon": "fa-arrows-up-down-left-right",
+      "cover": "listings/covers/SillyTavern-WI-Bulk-Mover.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.4.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Copies, moves and deletes lorebook entries."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Pronouns",
+      "type": "extension",
+      "name": "Pronouns",
+      "description": "Set pronouns for personas and use them as macros.",
+      "url": "https://github.com/SillyTavern/SillyTavern-Pronouns",
+      "former_urls": [
+        "https://github.com/Wolfsblvt/SillyTavern-Pronouns"
+      ],
+      "tags": [
+        "characters",
+        "commands",
+        "macros"
+      ],
+      "icon": "fa-venus-mars",
+      "keywords": [
+        "gender",
+        "persona",
+        "she",
+        "he",
+        "they"
+      ],
+      "about": "Saves pronouns for each persona and adds macros for them, such as `{{pronounSubjective}}`.",
+      "steps": [
+        "Open Persona Management. The pronoun fields are below the description.",
+        "Click a preset, such as **They/Them**, or enter custom pronouns.",
+        "Use the macros in character cards and prompts.",
+        "To add macros to an existing text, open the replacer in the **Pronouns** settings."
+      ],
+      "notes": [
+        "Requires the experimental macro engine.",
+        "Short macros, such as `{{they}}`, can be enabled in the settings."
+      ],
+      "commands": [
+        "/pronouns-set",
+        "/pronouns-set-preset",
+        "/pronouns-replace",
+        "/pronouns-open-replacer"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "2.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-MessageCollapser",
+      "type": "extension",
+      "name": "Message Collapser",
+      "description": "Automatically collapse long messages in chat with configurable threshold. Accessibility-friendly UI enhancement.",
+      "url": "https://github.com/Crystaria/SillyTavern-MessageCollapser",
+      "tags": [
+        "chats",
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-compress",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WI-FunctionCall",
+      "type": "extension",
+      "name": "World Info Function Call",
+      "description": "Enables your model to activate World Info / lorebook entries on-demand via function calling, during text generation.",
+      "url": "https://github.com/Culpeo/SillyTavern-WI-FunctionCall",
+      "tool": true,
+      "tags": [
+        "memory",
+        "prompt",
+        "function-tools",
+        "world-info"
+      ],
+      "icon": "fa-phone",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": {
+          "answer": "depends",
+          "note": "Each lookup by the model is an additional request."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves entry settings in the lorebook."
+        },
+        "tools": {
+          "answer": "yes",
+          "note": "Looks up lorebook entries."
+        },
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-MemoryBooks",
+      "type": "extension",
+      "name": "Memory Books",
+      "description": "Saves SillyTavern chat memories to lorebooks. Features side prompts (trackers) and consolidations.",
+      "url": "https://github.com/aikohanasaki/SillyTavern-MemoryBooks",
+      "tags": [
+        "memory",
+        "commands",
+        "macros",
+        "wand-menu",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-book-bookmark",
+      "touches": {
+        "stated_by": "list",
+        "version": "9.6.1",
+        "network": {
+          "answer": "yes",
+          "note": "Sends parts of the chat to the model selected for memories."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Each memory is an additional request to the model."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Creates lorebook entries and can hide messages that are part of a memory."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WorldInfoInfo",
+      "type": "extension",
+      "name": "World Info Info",
+      "description": "See which WorldInfo entries were active in the last generated message.",
+      "url": "https://github.com/aikohanasaki/SillyTavern-WorldInfoInfo",
+      "tags": [
+        "memory",
+        "prompt",
+        "commands",
+        "world-info"
+      ],
+      "icon": "fa-list-check",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.7.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-CharacterLocks",
+      "type": "extension",
+      "name": "Character Locks",
+      "description": "Locks presets and connection profiles to characters and groups.",
+      "url": "https://github.com/aikohanasaki/SillyTavern-CharacterLocks",
+      "tags": [
+        "characters",
+        "wand-menu"
+      ],
+      "icon": "fa-lock",
+      "touches": {
+        "stated_by": "list",
+        "version": "4.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Saves chat-specific settings in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-WorldInfoLocks",
+      "type": "extension",
+      "name": "World Info Locks",
+      "description": "Create and lock world info presets to characters, groups, and individual chats.",
+      "url": "https://github.com/aikohanasaki/SillyTavern-WorldInfoLocks",
+      "tags": [
+        "memory",
+        "commands",
+        "world-info"
+      ],
+      "icon": "fa-link",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.10.5",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Saves chat-specific settings in the chat."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-LorebookOrdering",
+      "type": "extension",
+      "name": "Lorebook Ordering",
+      "description": "Gives lorebook-level control over activation priority.",
+      "url": "https://github.com/aikohanasaki/SillyTavern-LorebookOrdering",
+      "tags": [
+        "memory",
+        "commands",
+        "changes-prompt",
+        "world-info"
+      ],
+      "icon": "fa-arrow-down-wide-short",
+      "touches": {
+        "stated_by": "list",
+        "version": "2.2.4",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Saves the order in the lorebooks."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-ModelInjection",
+      "type": "extension",
+      "name": "Model Injection",
+      "description": "Constant WI injection for /model (use with outlets for automatic model-specific prompts).",
+      "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection",
+      "tags": [
+        "prompt",
+        "changes-prompt"
+      ],
+      "icon": "fa-microchip",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Chat-Collections",
+      "type": "extension",
+      "name": "Chat Collections",
+      "description": "Organize saved solo and group chats into nested virtual collections without moving or rewriting chat files.",
+      "url": "https://github.com/starcore42/SillyTavern-Chat-Collections",
+      "tags": [
+        "chats",
+        "wand-menu"
+      ],
+      "icon": "fa-layer-group",
+      "cover": "listings/covers/SillyTavern-Chat-Collections.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.1",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "ST-SceneCast",
+      "type": "extension",
+      "name": "SceneCast Portrait Stage",
+      "description": "Shows dynamic character portraits on stage as they're mentioned in the chat.",
+      "url": "https://github.com/DWage/ST-SceneCast",
+      "tags": [
+        "scenes"
+      ],
+      "icon": "fa-clapperboard",
+      "cover": "listings/covers/ST-SceneCast.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Saves and deletes added portraits."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-ChatFolders",
+      "type": "extension",
+      "name": "Chat Folders",
+      "description": "Turns the welcome screen's Recent Chats into folders per character, with nested branches, pins, sorting and lorebook controls.",
+      "url": "https://github.com/fyne4247/SillyTavern-ChatFolders",
+      "tags": [
+        "chats",
+        "world-info"
+      ],
+      "icon": "fa-folder-tree",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.8.3",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Can rename and delete chats."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "SillyTavern-Nicknames",
+      "type": "extension",
+      "name": "Nicknames",
+      "description": "Set nicknames for characters and personas.",
+      "url": "https://github.com/SillyTavern/SillyTavern-Nicknames",
+      "former_urls": [
+        "https://github.com/Wolfsblvt/SillyTavern-Nicknames"
+      ],
+      "tags": [
+        "characters",
+        "commands",
+        "macros",
+        "changes-prompt"
+      ],
+      "icon": "fa-id-badge",
+      "keywords": [
+        "alias",
+        "short name",
+        "rename",
+        "display name"
+      ],
+      "about": "Adds nicknames for characters and personas that replace their name in the chat and the prompt. Nicknames can apply globally or to a single chat.",
+      "steps": [
+        "Expand **Nicknames** in the Extensions panel and select where nicknames are used. All options are off by default.",
+        "Open a character or persona and enter a nickname.",
+        "To set a nickname for the current chat, send `/nickname-char for=chat Bob`."
+      ],
+      "notes": [
+        "Requires the experimental macro engine.",
+        "`{{charFull}}` and `{{userFull}}` return the original name."
+      ],
+      "commands": [
+        "/nickname-user",
+        "/nickname-char"
+      ],
+      "touches": {
+        "stated_by": "list",
+        "version": "1.1.1",
+        "network": "no",
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Saves chat nicknames in the chat. With V3 compatibility enabled, nicknames are also saved in the character card."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "Intiface_Central-Sillytavern-plugin",
+      "type": "extension",
+      "name": "Intiface Central for SillyTavern",
+      "description": "Connects SillyTavern to Intiface Central for manual and chat-driven control of compatible devices.",
+      "url": "https://github.com/Enclave0775/Intiface_Central-Sillytavern-plugin",
+      "tags": [
+        "connected"
+      ],
+      "icon": "fa-plug",
+      "touches": {
+        "stated_by": "list",
+        "version": "3.0.6",
+        "network": {
+          "answer": "yes",
+          "note": "Connects to Intiface Central, which usually runs locally. Text in the chat can control devices."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "yantai-echoes",
+      "type": "extension",
+      "name": "Echoes — Swipe Manager",
+      "description": "Invisible-until-needed swipe manager: preview and reroll earlier messages non-destructively, star/note favorites chat-wide, soft-hide or purge unwanted swipes, branch from any swipe, and optionally auto-retry empty or truncated replies.",
+      "url": "https://github.com/ayan-atelier/yantai-echoes",
+      "tags": [
+        "chats",
+        "wand-menu",
+        "changes-prompt"
+      ],
+      "icon": "fa-repeat",
+      "cover": "listings/covers/yantai-echoes.webp",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.3.3",
+        "network": {
+          "answer": "depends",
+          "note": "Rerolls and automatic retries send requests to the model."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "Rerolls and retries are additional requests."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Saves stars and notes in the chat and can delete swipes."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    },
+    {
+      "id": "MYTURN",
+      "type": "extension",
+      "name": "MYTURN",
+      "description": "Turns the browser tab favicon into a generation status light: a spinner while the LLM replies, and a checkmark (that stays until you return to the tab) when it's your turn.",
+      "url": "https://github.com/Blooshoo/MYTURN",
+      "tags": [
+        "appearance",
+        "interface-only"
+      ],
+      "icon": "fa-circle-check",
+      "cover": "listings/covers/MYTURN.webp",
+      "cover_fit": "contain",
+      "touches": {
+        "stated_by": "list",
+        "version": "1.1.1",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
+    }
+  ]
+}

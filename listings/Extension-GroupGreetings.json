@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "characters"
+  ],
+  "icon": "fa-people-group",
+  "keywords": [
+    "first message",
+    "alternate",
+    "group chat"
+  ],
+  "about": "Adds greetings to characters that are used only in group chats. The greeting is selected randomly or manually when a group chat starts.",
+  "steps": [
+    "Open a character and click **Open group greetings menu** next to **Alt. Greetings**.",
+    "Add a greeting.",
+    "Set whether it is selected randomly or manually.",
+    "Start a new group chat with this character."
+  ],
+  "notes": [
+    "Greetings are saved in the character card and included when it is shared."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Saves the greetings in the character card."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

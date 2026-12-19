@@ -1,0 +1,45 @@
+{
+  "tags": [
+    "scenes",
+    "appearance",
+    "commands"
+  ],
+  "icon": "fa-person-rays",
+  "cover": "covers/Extension-Live2d.webp",
+  "keywords": [
+    "avatar",
+    "animated",
+    "model"
+  ],
+  "about": "Shows characters as animated Live2D models that change expressions and react to clicks.",
+  "steps": [
+    "Copy a model folder to `assets/live2d` in the user data folder.",
+    "Expand **Live2D** in the Extensions panel and check **Enabled**.",
+    "Select a character and a model.",
+    "Assign expressions and motions to emotions."
+  ],
+  "notes": [
+    "Models are not included.",
+    "Click the refresh button if a model is not listed."
+  ],
+  "commands": [
+    "/live2dexpression",
+    "/live2dmotion",
+    "/live2dparameter",
+    "/live2dresetparameters"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Clicking the model can send a message if configured."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/live2d/"
+}

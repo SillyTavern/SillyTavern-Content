@@ -1,0 +1,36 @@
+{
+  "tags": [
+    "audio"
+  ],
+  "icon": "fa-signature",
+  "keywords": [
+    "voice cloning",
+    "voice changer",
+    "rvc-python"
+  ],
+  "about": "Converts the voice of Text to Speech with an RVC model. Requires a separate voice server.",
+  "steps": [
+    "Configure Text to Speech.",
+    "Start an rvc-python server.",
+    "Expand **RVC**, select **rvc-python** and enter the server address.",
+    "Upload a voice, select it for a character and click **Apply**."
+  ],
+  "notes": [
+    "System voices of Text to Speech are not supported.",
+    "The voice server requires `ffmpeg`."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the generated speech to the configured voice server."
+    },
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/rvc/"
+}

@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "memory",
+    "characters",
+    "commands",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-lightbulb",
+  "cover": "covers/SillyTavern-WorldInfo-Recommender.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.2.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the chat and lorebooks to the selected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Adds and changes lorebook entries."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

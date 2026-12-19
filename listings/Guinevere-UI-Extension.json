@@ -1,0 +1,24 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-palette",
+  "cover": "covers/Guinevere-UI-Extension.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "2.0.1",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": {
+      "answer": "yes",
+      "note": "Themes can contain code."
+    },
+    "plugin": {
+      "answer": "depends",
+      "note": "Required to install themes from SillyTavern."
+    }
+  }
+}

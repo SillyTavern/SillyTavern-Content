@@ -1,0 +1,21 @@
+{
+  "tags": [
+    "scripting",
+    "commands"
+  ],
+  "icon": "fa-table-list",
+  "cover": "covers/SillyTavern-Variable-Viewer.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "2.7.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Can change chat variables."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "tags": [
+    "chats",
+    "commands"
+  ],
+  "icon": "fa-timeline",
+  "keywords": [
+    "tree",
+    "branch",
+    "graph",
+    "loom",
+    "map"
+  ],
+  "about": "Shows all chats with a character as a branching timeline. Chats can be searched and opened at any message.",
+  "steps": [
+    "Open a chat with a character that has several chats.",
+    "Expand **Timelines** in the Extensions panel and click **View Timeline**.",
+    "Click a point to read the message, open the chat or create a branch."
+  ],
+  "notes": [
+    "Points with a halo have swipes. Hold the mouse button on a point to show them."
+  ],
+  "commands": [
+    "/tl"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.2.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Creating a branch adds a new chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

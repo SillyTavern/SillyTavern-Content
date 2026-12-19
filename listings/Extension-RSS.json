@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "connected",
+    "commands",
+    "function-tools"
+  ],
+  "icon": "fa-rss",
+  "keywords": [
+    "headlines",
+    "feed",
+    "articles"
+  ],
+  "about": "Loads headlines from RSS feeds. They can be added to prompts with a command, or requested by the model.",
+  "steps": [
+    "Set `enableCorsProxy` to `true` in `config.yaml` and restart SillyTavern.",
+    "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
+    "Send `/news count=5 | /echo`."
+  ],
+  "commands": [
+    "/news"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Loads feeds through the configured proxy. The default is a public third-party server."
+    },
+    "cost": "no",
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Optional tool for reading the news."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

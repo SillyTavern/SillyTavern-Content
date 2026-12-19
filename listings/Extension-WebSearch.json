@@ -1,0 +1,56 @@
+{
+  "tags": [
+    "connected",
+    "commands",
+    "function-tools",
+    "changes-prompt"
+  ],
+  "icon": "fa-magnifying-glass",
+  "keywords": [
+    "internet",
+    "google",
+    "searxng",
+    "tavily",
+    "serpapi",
+    "lookup"
+  ],
+  "about": "Looks something up on the web and adds the result to the prompt. The search can start from a phrase in your message, from words in `backticks`, or the model can ask for it.",
+  "steps": [
+    "Expand **Web Search** in the Extensions panel and choose a source.",
+    "Enter the key or address the source needs, then turn the extension on.",
+    "Write a message with a question in `backticks` and send it."
+  ],
+  "notes": [
+    "Only your own messages start a search.",
+    "Start a message with a period to skip the search."
+  ],
+  "commands": [
+    "/websearch"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.2.0",
+    "network": {
+      "answer": "yes",
+      "note": "Your search words go to the source you choose. With Visit Links, it also opens the pages it finds."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "SerpApi, Tavily, Serper and Z.AI need a key. SearXNG and KoboldCpp need an address."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "It can attach the pages and pictures it finds to your chat."
+    },
+    "tools": {
+      "answer": "depends",
+      "note": "Searching and opening links, if you turn it on."
+    },
+    "code": "no",
+    "plugin": {
+      "answer": "depends",
+      "note": "Only for the Selenium source."
+    }
+  },
+  "docs": "https://docs.sillytavern.app/extensions/websearch/"
+}

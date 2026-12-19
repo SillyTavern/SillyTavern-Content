@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "scripting",
+    "commands"
+  ],
+  "icon": "fa-paragraph",
+  "keywords": [
+    "placeholder",
+    "dummy text",
+    "test"
+  ],
+  "about": "Makes filler text of any length with a command. This is useful when you test scripts, themes or how long a prompt may be.",
+  "steps": [
+    "Write `/lorem units=s count=3 | /echo` and send it to get three sentences."
+  ],
+  "notes": [
+    "`units` is `p` for paragraphs, `s` for sentences or `w` for words."
+  ],
+  "commands": [
+    "/lorem"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

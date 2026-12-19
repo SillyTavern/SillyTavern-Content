@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "characters",
+    "interface-only"
+  ],
+  "icon": "fa-user-tag",
+  "keywords": [
+    "persona",
+    "switch",
+    "user"
+  ],
+  "about": "Shows your current persona next to the message field. Press it to switch to another one without opening Persona Management.",
+  "steps": [
+    "Press the small picture next to the message field.",
+    "Choose a persona."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

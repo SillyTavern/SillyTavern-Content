@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "scripting",
+    "commands",
+    "wand-menu",
+    "changes-prompt",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-diagram-next",
+  "cover": "covers/SillyTavern-Flowchart.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.3.0",
+    "network": {
+      "answer": "depends",
+      "note": "A flow can contact any address you enter."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Only if a flow asks a model."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "A flow can change chats, characters and lorebooks."
+    },
+    "code": {
+      "answer": "depends",
+      "note": "A flow can run its own JavaScript. Check flows from other people first."
+    },
+    "plugin": "no"
+  }
+}

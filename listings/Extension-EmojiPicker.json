@@ -1,0 +1,26 @@
+{
+  "tags": [
+    "chats",
+    "interface-only"
+  ],
+  "icon": "fa-face-smile",
+  "keywords": [
+    "emoticon",
+    "smiley"
+  ],
+  "about": "Adds a button next to the message field that opens a list of emojis you can search.",
+  "steps": [
+    "Press the smiley next to the message field.",
+    "Search for an emoji and press it."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "tags": [
+    "connected",
+    "commands",
+    "function-tools"
+  ],
+  "icon": "fa-cloud-sun",
+  "keywords": [
+    "temperature",
+    "rain",
+    "forecast",
+    "accuweather"
+  ],
+  "about": "Gets the current weather or a forecast for any place, so your story can match the sky outside. Use a command, or let the model ask for it.",
+  "steps": [
+    "Expand **Weather** in the Extensions panel and choose a provider. Open-Meteo, MET Norway and wttr.in need no key.",
+    "Write `/weather Berlin | /echo` and send it.",
+    "To let the model ask, turn on the function tool in the settings."
+  ],
+  "commands": [
+    "/weather",
+    "/forecast",
+    "/weather-provider",
+    "/weather-location",
+    "/weather-units"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "The place goes to the weather service you choose."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "AccuWeather and OpenWeatherMap need a free key. The others do not."
+    },
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Asking for the weather, if you turn it on."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

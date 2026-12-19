@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-diagram-project",
+  "keywords": [
+    "diagram",
+    "flowchart",
+    "graph",
+    "chart"
+  ],
+  "about": "Draws diagrams from text. If a message has a `mermaid` code block, you see the finished flowchart, timeline or family tree instead.",
+  "steps": [
+    "Ask your model to draw something as a Mermaid diagram.",
+    "Or write a code block that starts with three backticks and `mermaid` yourself."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

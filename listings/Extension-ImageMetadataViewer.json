@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "images",
+    "interface-only"
+  ],
+  "icon": "fa-image",
+  "keywords": [
+    "exif",
+    "png",
+    "prompt",
+    "info"
+  ],
+  "about": "Shows the hidden data of a picture in your chat, such as the prompt it was made with, or the camera.",
+  "steps": [
+    "Press a picture in the chat to enlarge it.",
+    "Read the data next to it. Press the copy button to copy a value."
+  ],
+  "notes": [
+    "It does not work with pictures that are linked in the text of a message."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

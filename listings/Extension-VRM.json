@@ -1,0 +1,56 @@
+{
+  "tags": [
+    "scenes",
+    "appearance",
+    "commands",
+    "own-requests"
+  ],
+  "icon": "fa-cube",
+  "keywords": [
+    "3d",
+    "avatar",
+    "vroid",
+    "animated"
+  ],
+  "about": "Shows your character as a 3D model that moves, looks at you, and moves the lips while it speaks. Bring your own VRM models and animations.",
+  "steps": [
+    "Put models into `assets/vrm/model` and animations into `assets/vrm/animation` in your user data folder.",
+    "Expand **VRM** in the Extensions panel and check **Enabled**.",
+    "Choose a character, then choose the model.",
+    "Set which expression and movement belong to which emotion."
+  ],
+  "notes": [
+    "There are no models included.",
+    "Lip movement needs a voice that SillyTavern plays itself."
+  ],
+  "commands": [
+    "/vrmmodel",
+    "/vrmexpression",
+    "/vrmmotion",
+    "/vrmmotionlist",
+    "/vrmbackground",
+    "/vrmlightcolor",
+    "/vrmlightintensity",
+    "/vrmmodelsettings"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": {
+      "answer": "depends",
+      "note": "Your model can be asked for the emotion of a reply."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Only if your model is asked for the emotion."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "A click on the model can send a message, if you set it up."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/vrm/"
+}

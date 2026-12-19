@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "audio",
+    "interface-only"
+  ],
+  "icon": "fa-volume-xmark",
+  "keywords": [
+    "background",
+    "phone",
+    "mobile",
+    "keep alive",
+    "sleep"
+  ],
+  "about": "Plays a sound file that is completely silent. Many phones and browsers stop a tab in the background, but not while it plays sound. So a long reply can finish while you do something else.",
+  "steps": [
+    "Expand **Silence Player** in the Extensions panel.",
+    "Press play if it does not play yet, and leave it on."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

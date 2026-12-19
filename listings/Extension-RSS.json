@@ -1,0 +1,41 @@
+{
+  "tags": [
+    "connected",
+    "commands",
+    "function-tools"
+  ],
+  "icon": "fa-rss",
+  "keywords": [
+    "headlines",
+    "feed",
+    "articles"
+  ],
+  "about": "Gets the newest headlines from news feeds you choose. Use a command to put them into a prompt, or let the model look at the news itself.",
+  "steps": [
+    "Set `enableCorsProxy` to `true` in `config.yaml` and restart SillyTavern.",
+    "Expand **RSS** in the Extensions panel, empty the proxy field, and add your feeds, one in each line.",
+    "Write `/news count=5 | /echo` and send it."
+  ],
+  "notes": [
+    "Out of the box, feeds load through a public server of somebody else. With your own proxy, they do not."
+  ],
+  "commands": [
+    "/news"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Loads your feeds through the proxy in the settings. At first, this is a public one."
+    },
+    "cost": "no",
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Reading the news, if you turn it on."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

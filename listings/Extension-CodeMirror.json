@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-file-code",
+  "keywords": [
+    "editor",
+    "line numbers",
+    "fullscreen",
+    "syntax"
+  ],
+  "about": "Replaces the large text window with a real editor. It has line numbers, highlights what belongs together, and makes long texts easier to handle.",
+  "steps": [
+    "Press the expand button of a large text field, for example next to the description of a character.",
+    "Write in the new editor. Your text goes back into the field."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

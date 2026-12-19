@@ -1,0 +1,41 @@
+{
+  "tags": [
+    "images",
+    "connected",
+    "wand-menu",
+    "changes-prompt"
+  ],
+  "icon": "fa-desktop",
+  "keywords": [
+    "vision",
+    "screenshot",
+    "see"
+  ],
+  "about": "Adds a picture of your screen to each message, so the character can see what you do. It only works with models that can see pictures.",
+  "steps": [
+    "Connect to a Chat Completion model that can see pictures, and turn on sending inline images.",
+    "Choose **Screen Share** in the wand menu. Your browser asks what to share.",
+    "Write a message.",
+    "Choose **Stop Screen Share** when you are done."
+  ],
+  "notes": [
+    "Share one window instead of the whole screen, so private things stay private.",
+    "Changing the chat also stops it. The pictures are not saved."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "A picture of what you share goes to your model with each message."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Pictures can make a request more expensive."
+    },
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

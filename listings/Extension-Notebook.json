@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "wand-menu"
+  ],
+  "icon": "fa-note-sticky",
+  "keywords": [
+    "notes",
+    "write",
+    "remember",
+    "editor"
+  ],
+  "about": "A place for your own notes inside SillyTavern, with headings, lists and colors. Use it for plans, ideas, or things to remember about a story. The model does not see them.",
+  "steps": [
+    "Choose **Open Notebook** in the wand menu.",
+    "Create a note and start writing."
+  ],
+  "notes": [
+    "The notes are the same in all chats."
+  ],
+  "commands": [
+    "/notebook"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "no",
+      "note": "The notes are saved in your settings."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

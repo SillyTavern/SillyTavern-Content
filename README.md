@@ -1,6 +1,8 @@
 # SillyTavern-Content
 
-Official content repository. Use the "Download Extensions & Assets" extension in SillyTavern to download these files into your installation.
+Official content repository. Use the **Extension library** and **Download Assets** in the Extensions panel of SillyTavern to download these files into your installation. Older versions have both in "Download Extensions & Assets".
+
+Each listed extension can have a page in the library. See [Extension pages](listings/README.md).
 
 All rights to copyrighted works are reserved by their respective owners. You should gain their permission if you'd like to redistribute these assets outside of SillyTavern's ecosystem. Please refer to the list below.
 

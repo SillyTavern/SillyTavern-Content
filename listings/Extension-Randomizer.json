@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "prompt",
+    "changes-prompt"
+  ],
+  "icon": "fa-shuffle",
+  "keywords": [
+    "sampler",
+    "temperature",
+    "random",
+    "variety"
+  ],
+  "about": "Changes settings such as the temperature a little with every reply, so the replies vary more. You choose which settings, and how far they may move.",
+  "steps": [
+    "Expand **Parameter Randomizer** in the Extensions panel and check **Enabled**.",
+    "Open the AI settings and press the new shuffle button next to a slider.",
+    "Set the **Fluctuation**. 0 changes nothing, 1 the most."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

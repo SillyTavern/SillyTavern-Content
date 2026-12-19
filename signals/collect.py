@@ -1,4 +1,4 @@
-"""Collects public numbers about every extension on the list: stars, last change, newest release.
+"""Collects public numbers about every extension on the list: stars, last change, version, newest release.
 
 GitHub does not say how many stars a repository had last month. So the stars of each day are kept in
 history.json, and signals.json has the numbers that SillyTavern shows. Both files are written into the
@@ -22,7 +22,8 @@ TREND_DAYS = 30
 TREND_TOLERANCE = 7
 FIELDS = """databaseId stargazerCount isArchived
     defaultBranchRef { name target { oid ... on Commit { committedDate } } }
-    latestRelease { tagName publishedAt url }"""
+    latestRelease { tagName publishedAt url }
+    manifest: object(expression: "HEAD:manifest.json") { ... on Blob { text } }"""
 
 
 def load(path, default):
@@ -70,6 +71,15 @@ def get_trend(stars_by_day, today):
     return stars_by_day[today.isoformat()] - stars_by_day[max(days)] if days else None
 
 
+def get_version(manifest):
+    """Returns the version in the text of a manifest.json, or None if there is none."""
+    try:
+        version = json.loads(manifest["text"].removeprefix("\ufeff"))["version"]
+    except (TypeError, KeyError, AttributeError, ValueError):
+        return None
+    return version if isinstance(version, str) and 0 < len(version) <= 50 else None
+
+
 def update(answers, history, today, now):
     """Adds today to the history, and returns what signals.json has to contain."""
     signals = {}
@@ -87,6 +97,9 @@ def update(answers, history, today, now):
         branch, release = answer["defaultBranchRef"], answer["latestRelease"]
         if branch:
             signal |= {"branch": branch["name"], "commit": branch["target"]["oid"], "changed": branch["target"]["committedDate"]}
+        version = get_version(answer["manifest"])
+        if version:
+            signal["version"] = version
         if release:
             signal["release"] = {"tag": release["tagName"], "date": release["publishedAt"], "url": release["url"]}
         signals[f"github.com/{owner}/{name}".lower()] = signal

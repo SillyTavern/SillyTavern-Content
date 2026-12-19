@@ -2,13 +2,13 @@
 import datetime
 import unittest
 
-from collect import get_repository, get_trend, update
+from collect import get_repository, get_trend, get_version, update
 
 TODAY = datetime.date(2027, 3, 31)
 
 
 def answer(stars, **more):
-    return {"databaseId": 7, "stargazerCount": stars, "isArchived": False, "defaultBranchRef": None, "latestRelease": None} | more
+    return {"databaseId": 7, "stargazerCount": stars, "isArchived": False, "defaultBranchRef": None, "latestRelease": None, "manifest": None} | more
 
 
 class CollectTest(unittest.TestCase):
@@ -33,6 +33,13 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(result["repositories"]["github.com/a/b"], {
             "stars": 0, "archived": False, "branch": "master", "commit": "abc", "changed": "2027-03-01T00:00:00Z",
             "release": {"tag": "1.0", "date": "2027-02-01T00:00:00Z", "url": "https://example.com"}})
+
+    def test_version(self):
+        result = update({("a", "b"): answer(0, manifest={"text": '{"version": "1.2.0"}'})}, {}, TODAY, "now")
+        self.assertEqual(result["repositories"]["github.com/a/b"], {"stars": 0, "archived": False, "version": "1.2.0"})
+        self.assertEqual(get_version({"text": '\ufeff{"version": "2"}'}), "2")
+        for unusable in (None, {}, {"text": None}, {"text": "{"}, {"text": "[]"}, {"text": "{}"}, {"text": '{"version": 2}'}, {"text": '{"version": ""}'}):
+            self.assertIsNone(get_version(unusable))
 
     def test_history_survives_a_rename(self):
         history = {"7": {"2027-03-01": 1}}

@@ -4,6 +4,8 @@ name: 📈 Update Extension Signals
 # The result goes to the separate branch "signals", so this branch has no daily commits.
 
 on:
+  push:
+    branches: [feat/signals-collector]
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:

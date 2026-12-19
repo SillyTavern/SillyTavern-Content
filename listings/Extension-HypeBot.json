@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "guidance",
+    "own-requests"
+  ],
+  "icon": "fa-robot",
+  "keywords": [
+    "novelai",
+    "suggestion",
+    "comment"
+  ],
+  "about": "Shows comments and story suggestions below the chat. Uses the HypeBot model of NovelAI.",
+  "steps": [
+    "Save a NovelAI key in the API settings.",
+    "Expand **HypeBot** in the Extensions panel and enable it.",
+    "Send a message. The comment appears after the reply."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends recent messages to NovelAI."
+    },
+    "cost": {
+      "answer": "yes",
+      "note": "Requires a NovelAI subscription."
+    },
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

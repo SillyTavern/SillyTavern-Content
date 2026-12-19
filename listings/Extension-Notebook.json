@@ -1,0 +1,35 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "wand-menu"
+  ],
+  "icon": "fa-note-sticky",
+  "keywords": [
+    "notes",
+    "write",
+    "remember",
+    "editor"
+  ],
+  "about": "Adds a notebook with formatted notes.",
+  "steps": [
+    "Select **Open Notebook** in the wand menu.",
+    "Create a note."
+  ],
+  "notes": [
+    "Notes are shared between all chats."
+  ],
+  "commands": [
+    "/notebook"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

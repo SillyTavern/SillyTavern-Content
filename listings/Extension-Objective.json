@@ -1,0 +1,51 @@
+{
+  "tags": [
+    "guidance",
+    "commands",
+    "wand-menu",
+    "changes-prompt",
+    "own-requests"
+  ],
+  "icon": "fa-bullseye",
+  "keywords": [
+    "goal",
+    "quest",
+    "task",
+    "plan"
+  ],
+  "about": "Sets a goal for the character. The model splits it into tasks, and the current task is added to the prompt until it is completed.",
+  "steps": [
+    "Open a chat and expand **Objective** in the Extensions panel.",
+    "Enter a goal and click **Auto-Generate Tasks**.",
+    "Review and edit the tasks.",
+    "Set **Task Check Frequency** to change how often progress is checked."
+  ],
+  "notes": [
+    "**Auto-Generate Tasks** replaces the existing tasks of the goal.",
+    "The current task can be checked or completed from the wand menu.",
+    "A lower **Position in Chat** gives the task more influence."
+  ],
+  "commands": [
+    "/taskcheck"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "Sends the chat to the connected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Creating and checking tasks sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Saves the goal and tasks in the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/objective/"
+}

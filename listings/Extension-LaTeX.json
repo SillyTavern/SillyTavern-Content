@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-square-root-variable",
+  "keywords": [
+    "math",
+    "formula",
+    "equation",
+    "asciimath"
+  ],
+  "about": "Renders LaTeX and AsciiMath formulas in messages.",
+  "steps": [
+    "Send a message with a `latex` code block."
+  ],
+  "notes": [
+    "For formulas in dollar signs or brackets, import one of the included regex scripts."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

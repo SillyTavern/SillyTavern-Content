@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "prompt",
+    "changes-prompt"
+  ],
+  "icon": "fa-syringe",
+  "keywords": [
+    "inject",
+    "script",
+    "hidden",
+    "debug"
+  ],
+  "about": "Lists the prompt injections created with `/inject`. Injections can be viewed, edited, added and deleted.",
+  "steps": [
+    "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
+    "Click the counter above the chat."
+  ],
+  "notes": [
+    "The counter is hidden when there are no injections. Check **Show if empty** to always show it."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Saves changed injections in the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -23,15 +23,16 @@ How to write an extension is explained in [Writing Extensions](https://docs.sill
 ## Make the change
 
 1. Add one entry at the end of `extensions.json`.
-2. Run `python generate_index_json.py`. Do not write `index.json` by hand.
-3. Check the diff. It contains the new entry in both files, and nothing else. If other entries moved, restore them.
-4. Both files are valid JSON.
+2. Optional: add a page in `listings/`. Follow [Extension pages](listings/README.md), and write nothing that you did not find in the code or the README of the extension.
+3. Run `python generate_index_json.py`. Do not write `index.json` or `extension-library.json` by hand.
+4. Check the diff. It contains only the new extension. If other entries moved, restore them.
+5. All changed JSON files are valid.
 
 One pull request, one extension. Do not change the script, the README, or entries of other people.
 
 ## The pull request
 
-Include everything from step 5 of [How to add an extension](README.md#how-to-add-an-extension). Keep it short and in your own words.
+Include everything from step 6 of [How to add an extension](README.md#how-to-add-an-extension). Keep it short and in your own words.
 
 Do not claim a test that nobody did. Maintainers look at the code and install the extension, and they can decline it even if it follows every rule. Open the pull request only when the author of the extension agrees.
 

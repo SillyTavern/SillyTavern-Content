@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-diagram-project",
+  "keywords": [
+    "diagram",
+    "flowchart",
+    "graph",
+    "chart"
+  ],
+  "about": "Renders `mermaid` code blocks in messages as diagrams, such as flowcharts and timelines.",
+  "steps": [
+    "Send a message with a `mermaid` code block, or ask the model for a Mermaid diagram."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

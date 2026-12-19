@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-file-code",
+  "keywords": [
+    "editor",
+    "line numbers",
+    "fullscreen",
+    "syntax"
+  ],
+  "about": "Replaces the expanded text editor with a code editor that has line numbers and syntax highlighting.",
+  "steps": [
+    "Click the expand button of a large text field, for example the character description."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

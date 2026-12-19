@@ -1,0 +1,21 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "world-info"
+  ],
+  "icon": "fa-link",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.10.5",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Saves chat-specific settings in the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

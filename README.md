@@ -1,12 +1,14 @@
 # SillyTavern-Content
 
-Official content repository. Use the "Download Extensions & Assets" extension in SillyTavern to download these files into your installation.
+Official content repository. Use **Browse extensions** and **Download Assets** in the Extensions panel of SillyTavern to download these files into your installation. Older versions have both in "Download Extensions & Assets".
+
+Each listed extension can have a page in the library. See [Extension pages](listings/README.md).
 
 All rights to copyrighted works are reserved by their respective owners. You should gain their permission if you'd like to redistribute these assets outside of SillyTavern's ecosystem. Please refer to the list below.
 
 ## Extension submissions
 
-This repository holds the list of endorsed third-party UI extensions. People install them from inside SillyTavern with **Download Extensions & Assets**.
+This repository holds the list of endorsed third-party UI extensions. People install them from inside SillyTavern.
 
 An extension does not need to be listed to be shared. Anyone can install it with the link to its repository. The list is a selection, so maintainers can decline an extension that meets every rule.
 
@@ -72,13 +74,16 @@ A listing is not a recommendation of the service. Most provider extensions are b
    }
    ```
 
-3. Run `python generate_index_json.py`. If other entries move in the diff, restore them.
-4. Open a pull request to `main` with **one extension**. Change only `extensions.json` and `index.json`.
-5. Write in the pull request:
+3. Optional: add a page for the extension library. See [Extension pages](listings/README.md).
+4. Run `python generate_index_json.py`. If other entries move in the diff, restore them.
+5. Open a pull request to `main` with **one extension**. Change only `extensions.json`, the page of the extension, and the generated files `index.json` and `extension-library.json`.
+6. Write in the pull request:
    - what the extension does, and how it differs from what exists
    - who tested it, what they tried, and with which extension version or commit, SillyTavern version and APIs
    - which services it contacts, and whether you are connected to one of them
    - for a provider extension: since when the service is public, and a link that shows other people using it with SillyTavern
+
+If the repository of a listed extension was moved or renamed, change its `url` and add the old address as `"former_urls": ["https://github.com/OldOwner/OldName"]`. SillyTavern uses it to recognize installed copies.
 
 ## Artist credits
 

@@ -656,6 +656,48 @@
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
   },
   {
+    "id": "SillyTavern-Chat-Collections",
+    "type": "extension",
+    "name": "Chat Collections",
+    "description": "Organize saved solo and group chats into nested virtual collections without moving or rewriting chat files.",
+    "url": "https://github.com/starcore42/SillyTavern-Chat-Collections"
+  },
+  {
+    "id": "ST-SceneCast",
+    "type": "extension",
+    "name": "SceneCast Portrait Stage",
+    "description": "Shows dynamic character portraits on stage as they're mentioned in the chat.",
+    "url": "https://github.com/DWage/ST-SceneCast"
+  },
+  {
+    "id": "SillyTavern-ChatFolders",
+    "type": "extension",
+    "name": "Chat Folders",
+    "description": "Turns the welcome screen's Recent Chats into folders per character, with nested branches, pins, sorting and lorebook controls.",
+    "url": "https://github.com/fyne4247/SillyTavern-ChatFolders"
+  },
+  {
+    "id": "SillyTavern-Nicknames",
+    "type": "extension",
+    "name": "Nicknames",
+    "description": "Set nicknames for characters and personas, to be used in the character list, chat messages, and prompts.",
+    "url": "https://github.com/SillyTavern/SillyTavern-Nicknames"
+  },
+  {
+    "id": "Intiface_Central-Sillytavern-plugin",
+    "type": "extension",
+    "name": "Intiface Central for SillyTavern",
+    "description": "Connects SillyTavern to Intiface Central for manual and chat-driven control of compatible devices.",
+    "url": "https://github.com/Enclave0775/Intiface_Central-Sillytavern-plugin"
+  },
+  {
+    "id": "yantai-echoes",
+    "type": "extension",
+    "name": "Echoes — Swipe Manager",
+    "description": "Invisible-until-needed swipe manager: preview and reroll earlier messages non-destructively, star/note favorites chat-wide, soft-hide or purge unwanted swipes, branch from any swipe, and optionally auto-retry empty or truncated replies.",
+    "url": "https://github.com/ayan-atelier/yantai-echoes"
+  },
+  {
     "id": "MYTURN",
     "type": "extension",
     "name": "MYTURN",

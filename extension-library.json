@@ -1,5 +1,6 @@
 {
   "name": "SillyTavern",
+  "signals": "../signals/signals.json",
   "tags": {
     "memory": {
       "name": "Memory",

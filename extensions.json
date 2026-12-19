@@ -487,5 +487,12 @@
         "name": "Chat Folders",
         "description": "Turns the welcome screen's Recent Chats into folders per character, with nested branches, pins, sorting and lorebook controls.",
         "url": "https://github.com/fyne4247/SillyTavern-ChatFolders"
+    },
+    {
+        "id": "SillyTavern-Nicknames",
+        "type": "extension",
+        "name": "Nicknames",
+        "description": "Set nicknames for characters and personas, to be used in the character list, chat messages, and prompts.",
+        "url": "https://github.com/SillyTavern/SillyTavern-Nicknames"
     }
 ]

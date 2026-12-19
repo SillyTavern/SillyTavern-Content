@@ -9,12 +9,12 @@
     "dummy text",
     "test"
   ],
-  "about": "Makes filler text of any length with a command. This is useful when you test scripts, themes or how long a prompt may be.",
+  "about": "Generates placeholder text of any length, for example to test scripts, themes or prompt lengths.",
   "steps": [
-    "Write `/lorem units=s count=3 | /echo` and send it to get three sentences."
+    "Send `/lorem units=s count=3 | /echo` to generate three sentences."
   ],
   "notes": [
-    "`units` is `p` for paragraphs, `s` for sentences or `w` for words."
+    "Values for `units`: `p` = paragraphs, `s` = sentences, `w` = words."
   ],
   "commands": [
     "/lorem"

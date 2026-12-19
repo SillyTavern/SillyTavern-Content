@@ -11,15 +11,14 @@
     "save tokens",
     "cost"
   ],
-  "about": "Sends only the newest messages of a chat to the model, as many as you choose. This saves money in long chats, and can keep a model from repeating old patterns.",
+  "about": "Limits the number of chat messages sent to the model.",
   "steps": [
-    "Find the message limit in the Extensions panel and turn it on.",
-    "Set how many messages are sent. 10 is the default.",
-    "Chat on. Older messages stay in your chat."
+    "Enable the message limit in the Extensions panel.",
+    "Set the number of messages. The default is 10."
   ],
   "notes": [
-    "The model forgets what is not sent. Use it together with Summarize or Vector Storage.",
-    "Example messages and inserted texts are not counted."
+    "The model has no access to older messages. Summarize or Vector Storage can add them to the prompt.",
+    "Example messages and injected texts are not counted."
   ],
   "commands": [
     "/ml-state",

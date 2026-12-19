@@ -8,10 +8,9 @@
     "emoticon",
     "smiley"
   ],
-  "about": "Adds a button next to the message field that opens a list of emojis you can search.",
+  "about": "Adds a button next to the message field that opens a searchable emoji list.",
   "steps": [
-    "Press the smiley next to the message field.",
-    "Search for an emoji and press it."
+    "Click the smiley button next to the message field and select an emoji."
   ],
   "touches": {
     "stated_by": "list",

@@ -13,15 +13,15 @@
     "version": "2.0.0",
     "network": {
       "answer": "depends",
-      "note": "Your model can be asked for the emotion of a reply."
+      "note": "Can send replies to the connected model to classify the emotion."
     },
     "cost": {
       "answer": "depends",
-      "note": "Only if your model is asked for the emotion."
+      "note": "Classifying emotions with the model sends additional requests."
     },
     "data": {
       "answer": "depends",
-      "note": "It can upload and delete character sprites."
+      "note": "Can upload and delete character sprites."
     },
     "tools": "no",
     "code": "no",

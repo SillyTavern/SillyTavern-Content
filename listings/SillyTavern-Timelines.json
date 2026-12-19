@@ -11,14 +11,14 @@
     "loom",
     "map"
   ],
-  "about": "Shows all chats with a character as one picture that branches like a tree. You see where chats split, search all of them at once, and jump to any message.",
+  "about": "Shows all chats with a character as a branching timeline. Chats can be searched and opened at any message.",
   "steps": [
-    "Open a chat with a character you have several chats with.",
-    "Expand **Timelines** in the Extensions panel and press **View Timeline**.",
-    "Click a point to read the message. From there you can open the chat, or start a new branch."
+    "Open a chat with a character that has several chats.",
+    "Expand **Timelines** in the Extensions panel and click **View Timeline**.",
+    "Click a point to read the message, open the chat or create a branch."
   ],
   "notes": [
-    "Points with a halo have swipes. Hold the mouse button on one to see them."
+    "Points with a halo have swipes. Hold the mouse button on a point to show them."
   ],
   "commands": [
     "/tl"
@@ -30,7 +30,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "Only if you start a new branch from it."
+      "note": "Creating a branch adds a new chat."
     },
     "tools": "no",
     "code": "no",

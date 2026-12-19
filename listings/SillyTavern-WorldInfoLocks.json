@@ -12,7 +12,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "Settings for one chat are saved in it."
+      "note": "Saves chat-specific settings in the chat."
     },
     "tools": "no",
     "code": "no",

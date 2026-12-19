@@ -12,16 +12,16 @@
     "vroid",
     "animated"
   ],
-  "about": "Shows your character as a 3D model that moves, looks at you, and moves the lips while it speaks. Bring your own VRM models and animations.",
+  "about": "Shows characters as animated 3D models with expressions, eye tracking and lip sync.",
   "steps": [
-    "Put models into `assets/vrm/model` and animations into `assets/vrm/animation` in your user data folder.",
+    "Copy models to `assets/vrm/model` and animations to `assets/vrm/animation` in the user data folder.",
     "Expand **VRM** in the Extensions panel and check **Enabled**.",
-    "Choose a character, then choose the model.",
-    "Set which expression and movement belong to which emotion."
+    "Select a character and a model.",
+    "Assign expressions and motions to emotions."
   ],
   "notes": [
-    "There are no models included.",
-    "Lip movement needs a voice that SillyTavern plays itself."
+    "Models are not included.",
+    "Lip sync requires a voice that is played by SillyTavern."
   ],
   "commands": [
     "/vrmmodel",
@@ -38,15 +38,15 @@
     "version": "0.1.0",
     "network": {
       "answer": "depends",
-      "note": "Your model can be asked for the emotion of a reply."
+      "note": "Can send replies to the connected model to classify the emotion."
     },
     "cost": {
       "answer": "depends",
-      "note": "Only if your model is asked for the emotion."
+      "note": "Classifying emotions with the model sends additional requests."
     },
     "data": {
       "answer": "depends",
-      "note": "A click on the model can send a message, if you set it up."
+      "note": "Clicking the model can send a message if configured."
     },
     "tools": "no",
     "code": "no",

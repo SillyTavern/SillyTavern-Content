@@ -9,13 +9,12 @@
     "tokens",
     "buttons"
   ],
-  "about": "Adds buttons for common context sizes, such as 8k or 32k, so you do not have to aim with the slider.",
+  "about": "Adds buttons for common context sizes, such as 8k and 32k.",
   "steps": [
-    "Open the AI settings.",
-    "Press one of the sizes near the context slider."
+    "Open the AI settings and click a size next to the context slider."
   ],
   "notes": [
-    "Hide a size you never use with `/qcs-toggle 8192`."
+    "`/qcs-toggle 8192` shows or hides a size."
   ],
   "commands": [
     "/qcs-toggle"

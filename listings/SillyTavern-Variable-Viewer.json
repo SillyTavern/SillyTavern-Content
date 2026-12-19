@@ -12,7 +12,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "You can change the variables of a chat with it."
+      "note": "Can change chat variables."
     },
     "tools": "no",
     "code": "no",

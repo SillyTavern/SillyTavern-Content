@@ -11,16 +11,16 @@
     "animated",
     "model"
   ],
-  "about": "Shows your character as a Live2D model that moves, changes the expression, and reacts when you click it. Bring your own models.",
+  "about": "Shows characters as animated Live2D models that change expressions and react to clicks.",
   "steps": [
-    "Put the folder of a model into `assets/live2d` in your user data folder.",
+    "Copy a model folder to `assets/live2d` in the user data folder.",
     "Expand **Live2D** in the Extensions panel and check **Enabled**.",
-    "Choose a character, then choose the model.",
-    "Set which expression and movement belong to which emotion."
+    "Select a character and a model.",
+    "Assign expressions and motions to emotions."
   ],
   "notes": [
-    "There are no models included.",
-    "If a model does not show up, press the refresh button."
+    "Models are not included.",
+    "Click the refresh button if a model is not listed."
   ],
   "commands": [
     "/live2dexpression",
@@ -35,7 +35,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "A click on the model can send a message, if you set it up."
+      "note": "Clicking the model can send a message if configured."
     },
     "tools": "no",
     "code": "no",

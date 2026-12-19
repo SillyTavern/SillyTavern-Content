@@ -18,7 +18,7 @@
     "tools": "no",
     "code": {
       "answer": "depends",
-      "note": "A scenario can contain a script that runs when you play it."
+      "note": "Scenarios can contain scripts that run when the scenario is played."
     },
     "plugin": "no"
   }

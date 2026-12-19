@@ -9,10 +9,10 @@
     "messenger",
     "is typing"
   ],
-  "about": "Shows that the character is typing while you wait for a reply, like a messenger does.",
+  "about": "Shows a typing indicator while a reply is generated.",
   "steps": [
     "Expand **Typing Indicator** in the Extensions panel and check **Enabled**.",
-    "Check **Show if streaming** if you also want it while the text already appears."
+    "Check **Show if streaming** to show it during streaming."
   ],
   "touches": {
     "stated_by": "list",

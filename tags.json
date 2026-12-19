@@ -1,7 +1,7 @@
 {
   "memory": {
     "name": "Memory",
-    "description": "Remember a long story",
+    "description": "Long-term memory and summaries",
     "group": "purpose",
     "color": "#285183",
     "color2": "#ffffff",
@@ -17,7 +17,7 @@
   },
   "appearance": {
     "name": "Appearance",
-    "description": "Change how SillyTavern looks",
+    "description": "Themes and layout",
     "group": "purpose",
     "color": "#73385c",
     "color2": "#ffffff",
@@ -30,7 +30,7 @@
   },
   "scenes": {
     "name": "Scenes",
-    "description": "Set the scene",
+    "description": "Sprites, models and backgrounds",
     "group": "purpose",
     "color": "#603f76",
     "color2": "#ffffff",
@@ -45,7 +45,7 @@
   },
   "characters": {
     "name": "Characters",
-    "description": "Build and manage characters",
+    "description": "Creating and managing characters",
     "group": "purpose",
     "color": "#7c373a",
     "color2": "#ffffff",
@@ -57,7 +57,7 @@
   },
   "audio": {
     "name": "Audio",
-    "description": "Hear it, or speak to it",
+    "description": "Speech, music and sounds",
     "group": "purpose",
     "color": "#005f60",
     "color2": "#ffffff",
@@ -72,7 +72,7 @@
   },
   "images": {
     "name": "Images",
-    "description": "Work with pictures",
+    "description": "Image generation and captions",
     "group": "purpose",
     "color": "#165f38",
     "color2": "#ffffff",
@@ -85,7 +85,7 @@
   },
   "guidance": {
     "name": "Guidance",
-    "description": "Steer what the model writes",
+    "description": "Guiding replies and the story",
     "group": "purpose",
     "color": "#704500",
     "color2": "#ffffff",
@@ -98,7 +98,7 @@
   },
   "prompt": {
     "name": "Prompt",
-    "description": "See and tune the prompt",
+    "description": "Prompt, tokens and API settings",
     "group": "purpose",
     "color": "#005879",
     "color2": "#ffffff",
@@ -112,7 +112,7 @@
   },
   "scripting": {
     "name": "Scripting",
-    "description": "Automate with scripts",
+    "description": "Scripts and automation",
     "group": "purpose",
     "color": "#49570d",
     "color2": "#ffffff",
@@ -125,7 +125,7 @@
   },
   "chats": {
     "name": "Chats",
-    "description": "Find and tidy chats",
+    "description": "Chat management and translation",
     "group": "purpose",
     "color": "#00604d",
     "color2": "#ffffff",
@@ -138,7 +138,7 @@
   },
   "connected": {
     "name": "Connected",
-    "description": "Reach the web and devices",
+    "description": "Web search, notifications and devices",
     "group": "purpose",
     "color": "#464883",
     "color2": "#ffffff",
@@ -152,7 +152,7 @@
   },
   "games": {
     "name": "Games",
-    "description": "Play games",
+    "description": "Games and dice",
     "group": "purpose",
     "color": "#793c1f",
     "color2": "#ffffff",
@@ -177,7 +177,7 @@
   },
   "function-tools": {
     "name": "Function tools",
-    "description": "Gives the model function tools",
+    "description": "Adds function tools for the model",
     "group": "uses",
     "words": [
       "tool calling"
@@ -190,17 +190,17 @@
   },
   "changes-prompt": {
     "name": "Changes prompt",
-    "description": "Reads or changes what is sent to the model",
+    "description": "Reads or changes the prompt",
     "group": "uses"
   },
   "own-requests": {
     "name": "Own requests",
-    "description": "Sends its own requests to a model",
+    "description": "Sends additional requests to a model",
     "group": "uses"
   },
   "world-info": {
     "name": "World Info",
-    "description": "Works with lorebooks",
+    "description": "Reads or changes World Info",
     "group": "uses",
     "words": [
       "lorebook"
@@ -208,7 +208,7 @@
   },
   "interface-only": {
     "name": "Interface only",
-    "description": "Changes what you see, not what the model gets",
+    "description": "Affects only the interface",
     "group": "uses"
   }
 }

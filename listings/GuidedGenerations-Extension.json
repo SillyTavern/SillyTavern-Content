@@ -12,15 +12,15 @@
     "version": "1.7.8",
     "network": {
       "answer": "yes",
-      "note": "Your chat goes to your model. Default prompts can be loaded from GitHub."
+      "note": "Sends the chat to the model. Default prompts can be loaded from GitHub."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Changes and adds messages, and saves guides in your chat."
+      "note": "Changes and adds messages, and saves guides in the chat."
     },
     "tools": "no",
     "code": "no",

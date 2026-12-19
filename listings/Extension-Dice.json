@@ -12,15 +12,14 @@
     "random",
     "rpg"
   ],
-  "about": "Rolls the seven classic dice, or any you write down, such as `2d6+3`. You can roll yourself, or let the model ask for a roll.",
+  "about": "Rolls standard dice or a custom formula, such as `2d6+3`. The model can also request rolls.",
   "steps": [
-    "Choose **Roll Dice** in the wand menu and pick a die.",
-    "Or write `/roll 1d20` and send it.",
+    "Select **Roll Dice** in the wand menu and choose a die, or send `/roll 1d20`.",
     "To let the model roll, expand **D&D Dice** in the Extensions panel and check **Use function tool**."
   ],
   "notes": [
-    "The model does not see rolls you make yourself.",
-    "`/roll quiet=true 1d20` gives the result to the next command and writes no message."
+    "Manual rolls are not sent to the model.",
+    "`/roll quiet=true 1d20` returns the result without adding a message."
   ],
   "commands": [
     "/roll"
@@ -32,11 +31,11 @@
     "cost": "no",
     "data": {
       "answer": "yes",
-      "note": "Writes the result into your chat."
+      "note": "Adds the result to the chat."
     },
     "tools": {
       "answer": "depends",
-      "note": "Rolling dice, if you turn it on."
+      "note": "Optional tool for rolling dice."
     },
     "code": "no",
     "plugin": "no"

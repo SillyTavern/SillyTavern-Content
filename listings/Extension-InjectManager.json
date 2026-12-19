@@ -10,14 +10,13 @@
     "hidden",
     "debug"
   ],
-  "about": "Scripts can add hidden text to the prompt with `/inject`. This extension counts these texts and shows them in a list, where you can read, change, add and delete them.",
+  "about": "Shows the prompt injections added with `/inject` in a list where they can be viewed, edited, added and deleted.",
   "steps": [
-    "Open a chat and add a text with `/inject id=mood position=chat depth=1 It is raining.`",
-    "Press the counter above the chat.",
-    "Change the text, or delete it."
+    "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
+    "Click the counter above the chat."
   ],
   "notes": [
-    "The counter is hidden while there is nothing to show. **Show if empty** changes that."
+    "The counter is hidden when there are no injections. Check **Show if empty** to always show it."
   ],
   "touches": {
     "stated_by": "list",
@@ -26,7 +25,7 @@
     "cost": "no",
     "data": {
       "answer": "yes",
-      "note": "Saves the texts you change in your chat."
+      "note": "Saves changed injections in the chat."
     },
     "tools": "no",
     "code": "no",

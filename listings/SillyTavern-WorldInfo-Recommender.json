@@ -13,11 +13,11 @@
     "version": "0.2.0",
     "network": {
       "answer": "yes",
-      "note": "Your chat and lorebooks go to the model you choose."
+      "note": "Sends the chat and lorebooks to the selected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",

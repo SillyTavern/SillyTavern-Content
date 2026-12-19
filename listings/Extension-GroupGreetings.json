@@ -8,15 +8,15 @@
     "alternate",
     "group chat"
   ],
-  "about": "A character can have greetings that are only used in group chats. You write them in the character editor. When you start a group chat, one of them is picked at random, or you choose it yourself.",
+  "about": "Adds greetings to characters that are used only in group chats. The greeting is selected randomly or manually when a group chat starts.",
   "steps": [
-    "Open a character. Press the new button next to **Alt. Greetings**.",
-    "Add a greeting. It is saved right away.",
-    "Choose whether it is picked at random or by you.",
+    "Open a character and click the new button next to **Alt. Greetings**.",
+    "Add a greeting.",
+    "Set whether it is selected randomly or manually.",
     "Start a new group chat with this character."
   ],
   "notes": [
-    "The greetings are part of the character card. Other people see them if they have this extension too."
+    "Greetings are saved in the character card and included when it is shared."
   ],
   "touches": {
     "stated_by": "list",

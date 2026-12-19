@@ -10,14 +10,14 @@
     "min p",
     "openai-compatible"
   ],
-  "about": "Adds your own sliders for settings that SillyTavern does not know, such as a new sampler of your model server. It works with the **Custom (OpenAI-compatible)** source.",
+  "about": "Adds custom sliders for API parameters that SillyTavern does not support. Requires the **Custom (OpenAI-compatible)** source.",
   "steps": [
-    "Choose Chat Completion and the **Custom (OpenAI-compatible)** source.",
+    "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
     "Expand the Custom Sliders settings and add a slider.",
-    "Enter the name, the property your server expects, such as `min_p`, and the lowest and highest value."
+    "Enter the name, the API property, such as `min_p`, and the minimum and maximum."
   ],
   "notes": [
-    "You can tie a collection of sliders to a preset, and export it for others."
+    "Slider collections can be bound to a preset and exported."
   ],
   "touches": {
     "stated_by": "list",

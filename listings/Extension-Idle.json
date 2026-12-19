@@ -11,14 +11,14 @@
     "automatic",
     "wait"
   ],
-  "about": "If you write nothing for a while, the character continues on their own. You set how long to wait, how often it may happen, and what the character is told.",
+  "about": "Generates a message from the character after a period without user input. The delay, number of messages and prompt can be configured.",
   "steps": [
     "Expand the Idle settings in the Extensions panel.",
     "Set the **Idle Timer** and the **Idle Prompt Count**.",
-    "Check **Enabled**, then just wait in an open chat."
+    "Check **Enabled**."
   ],
   "notes": [
-    "Use a small count. Each message is a new request, also while you are away."
+    "Each idle message is a request to the model, even while you are away."
   ],
   "commands": [
     "/idle"
@@ -28,15 +28,15 @@
     "version": "1.0.0",
     "network": {
       "answer": "depends",
-      "note": "The chat goes to the model you are connected to."
+      "note": "Sends the chat to the connected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Adds messages to your chat."
+      "note": "Adds messages to the chat."
     },
     "tools": "no",
     "code": "no",

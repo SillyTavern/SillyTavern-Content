@@ -11,15 +11,15 @@
     "version": "1.3.3",
     "network": {
       "answer": "depends",
-      "note": "Only if you reroll a message or turn on automatic retries."
+      "note": "Rerolls and automatic retries send requests to the model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Rerolls and retries are extra requests."
+      "note": "Rerolls and retries are additional requests."
     },
     "data": {
       "answer": "yes",
-      "note": "Saves stars and notes in your chat and can delete swipes."
+      "note": "Saves stars and notes in the chat and can delete swipes."
     },
     "tools": "no",
     "code": "no",

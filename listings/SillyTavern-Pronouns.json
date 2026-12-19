@@ -12,16 +12,16 @@
     "he",
     "they"
   ],
-  "about": "Saves the pronouns of your persona and makes them usable in every prompt. Write `{{pronounSubjective}}` in a character card, and it becomes she, he, they or anything else you enter.",
+  "about": "Saves pronouns for each persona and adds macros for them, such as `{{pronounSubjective}}`.",
   "steps": [
     "Open Persona Management. The pronoun fields are below the description.",
-    "Press a preset such as **They/Them**, or fill in your own.",
-    "Use the macros in your cards and prompts.",
-    "For a finished text, open the replacer in the **Pronouns** settings. It puts the macros in for you."
+    "Click a preset, such as **They/Them**, or enter custom pronouns.",
+    "Use the macros in character cards and prompts.",
+    "To add macros to an existing text, open the replacer in the **Pronouns** settings."
   ],
   "notes": [
-    "It needs the experimental macro engine.",
-    "Short macros such as `{{they}}` can be turned on in the settings."
+    "Requires the experimental macro engine.",
+    "Short macros, such as `{{they}}`, can be enabled in the settings."
   ],
   "commands": [
     "/pronouns-set",
@@ -36,7 +36,7 @@
     "cost": "no",
     "data": {
       "answer": "no",
-      "note": "The pronouns are saved with your persona."
+      "note": "Saves pronouns with the persona."
     },
     "tools": "no",
     "code": "no",

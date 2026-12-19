@@ -10,15 +10,15 @@
     "soundtrack",
     "ambience"
   ],
-  "about": "Plays background music and ambient sounds while you chat. The music can follow the expression of the character, and the ambient sound can follow the background picture.",
+  "about": "Plays background music and ambient sounds in chats. Music can follow the expression of the character, and ambient sounds can follow the chat background.",
   "steps": [
-    "Open **Download Assets** in the Extensions panel and get some music and ambient sounds.",
+    "Open **Download Assets** in the Extensions panel and download music and ambient sounds.",
     "Expand **Dynamic Audio** and check **Enabled**.",
     "Unmute the music and set the volume."
   ],
   "notes": [
-    "Music by expression needs Character Expressions, and music files in the `bgm` folder of the character.",
-    "A cooldown keeps the music from changing too often."
+    "Expression-based music requires Character Expressions and music files in the `bgm` folder of the character.",
+    "The cooldown limits how often the music changes."
   ],
   "commands": [
     "/music",

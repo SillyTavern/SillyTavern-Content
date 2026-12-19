@@ -10,10 +10,9 @@
     "graph",
     "chart"
   ],
-  "about": "Draws diagrams from text. If a message has a `mermaid` code block, you see the finished flowchart, timeline or family tree instead.",
+  "about": "Renders `mermaid` code blocks in messages as diagrams, such as flowcharts and timelines.",
   "steps": [
-    "Ask your model to draw something as a Mermaid diagram.",
-    "Or write a code block that starts with three backticks and `mermaid` yourself."
+    "Send a message with a `mermaid` code block, or ask the model for a Mermaid diagram."
   ],
   "touches": {
     "stated_by": "list",

@@ -14,15 +14,15 @@
     "serpapi",
     "lookup"
   ],
-  "about": "Looks something up on the web and adds the result to the prompt. The search can start from a phrase in your message, from words in `backticks`, or the model can ask for it.",
+  "about": "Searches the web and adds the results to the prompt. Searches are triggered by phrases, by text in `backticks` or by the model.",
   "steps": [
-    "Expand **Web Search** in the Extensions panel and choose a source.",
-    "Enter the key or address the source needs, then turn the extension on.",
-    "Write a message with a question in `backticks` and send it."
+    "Expand **Web Search** in the Extensions panel and select a source.",
+    "Enter the key or address of the source and enable the extension.",
+    "Send a message with a question in `backticks`."
   ],
   "notes": [
-    "Only your own messages start a search.",
-    "Start a message with a period to skip the search."
+    "Only user messages trigger a search.",
+    "Messages that start with a period do not trigger a search."
   ],
   "commands": [
     "/websearch"
@@ -32,24 +32,24 @@
     "version": "1.2.0",
     "network": {
       "answer": "yes",
-      "note": "Your search words go to the source you choose. With Visit Links, it also opens the pages it finds."
+      "note": "Sends search terms to the selected source. **Visit Links** also opens the found pages."
     },
     "cost": {
       "answer": "depends",
-      "note": "SerpApi, Tavily, Serper and Z.AI need a key. SearXNG and KoboldCpp need an address."
+      "note": "SerpApi, Tavily, Serper and Z.AI require a key. SearXNG and KoboldCpp require an address."
     },
     "data": {
       "answer": "depends",
-      "note": "It can attach the pages and pictures it finds to your chat."
+      "note": "Can attach found pages and images to the chat."
     },
     "tools": {
       "answer": "depends",
-      "note": "Searching and opening links, if you turn it on."
+      "note": "Optional tools for searching and opening links."
     },
     "code": "no",
     "plugin": {
       "answer": "depends",
-      "note": "Only for the Selenium source."
+      "note": "Required for the Selenium source."
     }
   },
   "docs": "https://docs.sillytavern.app/extensions/websearch/"

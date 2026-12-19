@@ -13,15 +13,15 @@
     "version": "0.1.1",
     "network": {
       "answer": "yes",
-      "note": "Your messages go to the model you choose for translating."
+      "note": "Sends messages to the model selected for translation."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Saves translations in your chat."
+      "note": "Saves translations in the chat."
     },
     "tools": "no",
     "code": "no",

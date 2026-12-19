@@ -11,7 +11,7 @@
     "cost": "no",
     "data": {
       "answer": "yes",
-      "note": "Saves and deletes the portraits you add."
+      "note": "Saves and deletes added portraits."
     },
     "tools": "no",
     "code": "no",

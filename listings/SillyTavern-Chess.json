@@ -9,28 +9,28 @@
     "board game",
     "opponent"
   ],
-  "about": "Play chess against your character. The model gets the board and chooses its move. How well it plays depends on the model.",
+  "about": "Adds a chess game against the character. The model receives the board and selects its moves.",
   "steps": [
-    "Open a chat and choose **Play Chess** in the wand menu.",
-    "Choose a color and make your move."
+    "Open a chat and select **Play Chess** in the wand menu.",
+    "Select a color and make a move."
   ],
   "notes": [
-    "A model can try moves that are not allowed. Bigger models play better."
+    "Models can attempt illegal moves. Larger models play better."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
     "network": {
       "answer": "depends",
-      "note": "The board goes to the model you are connected to."
+      "note": "Sends the board to the connected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each move is a request. It costs what your model costs."
+      "note": "Each move of the model is a request."
     },
     "data": {
       "answer": "yes",
-      "note": "Writes the game and its result into your chat."
+      "note": "Adds the game and its result to the chat."
     },
     "tools": "no",
     "code": "no",

@@ -12,7 +12,7 @@
     "cost": "no",
     "data": {
       "answer": "no",
-      "note": "It saves a list of its own. Your chats are not changed."
+      "note": "Saves a separate list of chats."
     },
     "tools": "no",
     "code": "no",

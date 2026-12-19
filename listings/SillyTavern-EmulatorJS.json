@@ -15,36 +15,36 @@
     "sega",
     "playstation"
   ],
-  "about": "Play old console games inside your chat. If your model can see pictures, the character can watch you play and comment on it.",
+  "about": "Runs retro console games in the chat. With a vision model, the character can comment on the game.",
   "steps": [
-    "Expand **EmulatorJS** in the Extensions panel and press **Add ROM file**.",
-    "Choose a game file you own, then its name and console.",
-    "Press **Play**.",
-    "For comments, set an interval before you start the game from a character chat."
+    "Expand **EmulatorJS** in the Extensions panel and click **Add ROM file**.",
+    "Select a game file and enter its name and console.",
+    "Click **Play**.",
+    "For comments, set an interval before starting the game from a character chat."
   ],
   "notes": [
-    "There are no games included. Some consoles also need a BIOS file.",
-    "Comments pause while you type or use another window."
+    "Games are not included. Some consoles require a BIOS file.",
+    "Comments are paused while you type or use another window."
   ],
   "touches": {
     "stated_by": "list",
     "version": "4.2.2",
     "network": {
       "answer": "yes",
-      "note": "The emulator checks emulatorjs.org for a newer version. With comments on, a picture of the game goes to your model."
+      "note": "Checks emulatorjs.org for updates. With comments enabled, sends screenshots of the game to the model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Only with comments. Each one is an extra request."
+      "note": "Each comment is an additional request to the model."
     },
     "data": {
       "answer": "depends",
-      "note": "Only with comments. They are added to your chat."
+      "note": "Adds comments to the chat."
     },
     "tools": "no",
     "code": {
       "answer": "depends",
-      "note": "It brings the emulators with it. If one is missing, it is downloaded from emulatorjs.org."
+      "note": "Includes the emulators. Missing ones are downloaded from emulatorjs.org."
     },
     "plugin": "no"
   },

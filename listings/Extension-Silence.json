@@ -11,10 +11,9 @@
     "keep alive",
     "sleep"
   ],
-  "about": "Plays a sound file that is completely silent. Many phones and browsers stop a tab in the background, but not while it plays sound. So a long reply can finish while you do something else.",
+  "about": "Plays a silent audio file that prevents browsers from suspending SillyTavern in the background, for example during long replies.",
   "steps": [
-    "Expand **Silence Player** in the Extensions panel.",
-    "Press play if it does not play yet, and leave it on."
+    "Expand **Silence Player** in the Extensions panel and click play."
   ],
   "touches": {
     "stated_by": "list",

@@ -11,7 +11,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "You can rename and delete chats with it."
+      "note": "Can rename and delete chats."
     },
     "tools": "no",
     "code": "no",

@@ -9,10 +9,9 @@
     "switch",
     "user"
   ],
-  "about": "Shows your current persona next to the message field. Press it to switch to another one without opening Persona Management.",
+  "about": "Shows the current persona next to the message field and allows switching it.",
   "steps": [
-    "Press the small picture next to the message field.",
-    "Choose a persona."
+    "Click the persona image next to the message field and select a persona."
   ],
   "touches": {
     "stated_by": "list",

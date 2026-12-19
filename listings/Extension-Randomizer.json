@@ -10,11 +10,11 @@
     "random",
     "variety"
   ],
-  "about": "Changes settings such as the temperature a little with every reply, so the replies vary more. You choose which settings, and how far they may move.",
+  "about": "Randomizes selected sampling parameters, such as the temperature, for each reply.",
   "steps": [
     "Expand **Parameter Randomizer** in the Extensions panel and check **Enabled**.",
-    "Open the AI settings and press the new shuffle button next to a slider.",
-    "Set the **Fluctuation**. 0 changes nothing, 1 the most."
+    "Open the AI settings and click the shuffle button next to a slider.",
+    "Set the **Fluctuation**. 0 = no change, 1 = maximum."
   ],
   "touches": {
     "stated_by": "list",

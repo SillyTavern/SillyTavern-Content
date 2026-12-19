@@ -10,13 +10,12 @@
     "equation",
     "asciimath"
   ],
-  "about": "Shows formulas the way they look in a book. It understands LaTeX and AsciiMath.",
+  "about": "Renders LaTeX and AsciiMath formulas in messages.",
   "steps": [
-    "Write a code block that starts with three backticks and `latex`, or ask your model to do it.",
-    "Send the message to see the formula."
+    "Send a message with a `latex` code block."
   ],
   "notes": [
-    "For formulas between dollar signs or brackets, import one of the regex scripts that come with the extension."
+    "For formulas in dollar signs or brackets, import one of the included regex scripts."
   ],
   "touches": {
     "stated_by": "list",

@@ -11,10 +11,10 @@
     "settings",
     "stscript"
   ],
-  "about": "Lets your scripts read and change AI settings such as the temperature. It works with the API you are using.",
+  "about": "Adds slash commands that read and change sampling parameters of the current API.",
   "steps": [
-    "Write `/sampler-get temp | /echo` and send it to see the temperature.",
-    "Write `/sampler-set name=temp 1.1` to change it."
+    "Send `/sampler-get temp | /echo` to show the temperature.",
+    "Send `/sampler-set name=temp 1.1` to change it."
   ],
   "commands": [
     "/sampler-get",

@@ -11,15 +11,15 @@
     "edit",
     "view"
   ],
-  "about": "Shows you the finished prompt right before it is sent. Read it, change it for this one request, or check what a character, a lorebook or another extension put in there.",
+  "about": "Shows the final prompt before it is sent and allows editing it.",
   "steps": [
-    "Choose **Inspect Prompts** in the wand menu.",
+    "Select **Inspect Prompts** in the wand menu.",
     "Send a message. The prompt opens in a window.",
-    "Press **OK** to send it with your changes. **Cancel** sends the original."
+    "Click **OK** to send the edited prompt, or **Cancel** to send the original."
   ],
   "notes": [
-    "Changes are only for this request.",
-    "With Chat Completion, the text has to stay valid JSON."
+    "Changes apply only to the current request.",
+    "With Chat Completion, the text must be valid JSON."
   ],
   "touches": {
     "stated_by": "list",

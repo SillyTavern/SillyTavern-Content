@@ -10,26 +10,26 @@
     "dictate",
     "whisper"
   ],
-  "about": "Speak instead of typing. Your words appear in the message field, or are sent right away. You can also say a phrase to run a command.",
+  "about": "Converts speech to text in the message field, and can send it automatically. Spoken phrases can run commands.",
   "steps": [
-    "Expand **Speech Recognition** in the Extensions panel and choose a source. **Browser** needs no setup.",
-    "Choose your language and a **Message Mode**.",
-    "Press the microphone next to the send button and speak."
+    "Expand **Speech Recognition** in the Extensions panel and select a source. **Browser** needs no setup.",
+    "Select the language and a **Message Mode**.",
+    "Click the microphone next to the send button and speak."
   ],
   "notes": [
-    "Not every browser has its own speech recognition.",
-    "The other sources use the key from your API settings."
+    "The **Browser** source is not supported by all browsers.",
+    "Other sources use the key from the API settings."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.1.0",
     "network": {
       "answer": "depends",
-      "note": "Your recording goes to the source you choose. Browser may use a service of the browser maker. KoboldCpp can run on your own computer."
+      "note": "Sends recordings to the selected source. Browser may use a service of the browser vendor. KoboldCpp can run locally."
     },
     "cost": {
       "answer": "depends",
-      "note": "Most services need a key. Browser and KoboldCpp do not."
+      "note": "Most services require a key. Browser and KoboldCpp do not."
     },
     "data": "no",
     "tools": "no",

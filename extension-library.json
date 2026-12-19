@@ -4,7 +4,7 @@
   "tags": {
     "memory": {
       "name": "Memory",
-      "description": "Remember a long story",
+      "description": "Long-term memory and summaries",
       "group": "purpose",
       "color": "#285183",
       "color2": "#ffffff",
@@ -20,7 +20,7 @@
     },
     "appearance": {
       "name": "Appearance",
-      "description": "Change how SillyTavern looks",
+      "description": "Themes and layout",
       "group": "purpose",
       "color": "#73385c",
       "color2": "#ffffff",
@@ -33,7 +33,7 @@
     },
     "scenes": {
       "name": "Scenes",
-      "description": "Set the scene",
+      "description": "Sprites, models and backgrounds",
       "group": "purpose",
       "color": "#603f76",
       "color2": "#ffffff",
@@ -48,7 +48,7 @@
     },
     "characters": {
       "name": "Characters",
-      "description": "Build and manage characters",
+      "description": "Creating and managing characters",
       "group": "purpose",
       "color": "#7c373a",
       "color2": "#ffffff",
@@ -60,7 +60,7 @@
     },
     "audio": {
       "name": "Audio",
-      "description": "Hear it, or speak to it",
+      "description": "Speech, music and sounds",
       "group": "purpose",
       "color": "#005f60",
       "color2": "#ffffff",
@@ -75,7 +75,7 @@
     },
     "images": {
       "name": "Images",
-      "description": "Work with pictures",
+      "description": "Image generation and captions",
       "group": "purpose",
       "color": "#165f38",
       "color2": "#ffffff",
@@ -88,7 +88,7 @@
     },
     "guidance": {
       "name": "Guidance",
-      "description": "Steer what the model writes",
+      "description": "Guiding replies and the story",
       "group": "purpose",
       "color": "#704500",
       "color2": "#ffffff",
@@ -101,7 +101,7 @@
     },
     "prompt": {
       "name": "Prompt",
-      "description": "See and tune the prompt",
+      "description": "Prompt, tokens and API settings",
       "group": "purpose",
       "color": "#005879",
       "color2": "#ffffff",
@@ -115,7 +115,7 @@
     },
     "scripting": {
       "name": "Scripting",
-      "description": "Automate with scripts",
+      "description": "Scripts and automation",
       "group": "purpose",
       "color": "#49570d",
       "color2": "#ffffff",
@@ -128,7 +128,7 @@
     },
     "chats": {
       "name": "Chats",
-      "description": "Find and tidy chats",
+      "description": "Chat management and translation",
       "group": "purpose",
       "color": "#00604d",
       "color2": "#ffffff",
@@ -141,7 +141,7 @@
     },
     "connected": {
       "name": "Connected",
-      "description": "Reach the web and devices",
+      "description": "Web search, notifications and devices",
       "group": "purpose",
       "color": "#464883",
       "color2": "#ffffff",
@@ -155,7 +155,7 @@
     },
     "games": {
       "name": "Games",
-      "description": "Play games",
+      "description": "Games and dice",
       "group": "purpose",
       "color": "#793c1f",
       "color2": "#ffffff",
@@ -180,7 +180,7 @@
     },
     "function-tools": {
       "name": "Function tools",
-      "description": "Gives the model function tools",
+      "description": "Adds function tools for the model",
       "group": "uses",
       "words": [
         "tool calling"
@@ -193,17 +193,17 @@
     },
     "changes-prompt": {
       "name": "Changes prompt",
-      "description": "Reads or changes what is sent to the model",
+      "description": "Reads or changes the prompt",
       "group": "uses"
     },
     "own-requests": {
       "name": "Own requests",
-      "description": "Sends its own requests to a model",
+      "description": "Sends additional requests to a model",
       "group": "uses"
     },
     "world-info": {
       "name": "World Info",
-      "description": "Works with lorebooks",
+      "description": "Reads or changes World Info",
       "group": "uses",
       "words": [
         "lorebook"
@@ -211,7 +211,7 @@
     },
     "interface-only": {
       "name": "Interface only",
-      "description": "Changes what you see, not what the model gets",
+      "description": "Affects only the interface",
       "group": "uses"
     }
   },
@@ -236,15 +236,15 @@
         "version": "2.0.0",
         "network": {
           "answer": "depends",
-          "note": "Your model can be asked for the emotion of a reply."
+          "note": "Can send replies to the connected model to classify the emotion."
         },
         "cost": {
           "answer": "depends",
-          "note": "Only if your model is asked for the emotion."
+          "note": "Classifying emotions with the model sends additional requests."
         },
         "data": {
           "answer": "depends",
-          "note": "It can upload and delete character sprites."
+          "note": "Can upload and delete character sprites."
         },
         "tools": "no",
         "code": "no",
@@ -272,11 +272,11 @@
         "tools": "no",
         "code": {
           "answer": "yes",
-          "note": "Themes can contain their own code."
+          "note": "Themes can contain code."
         },
         "plugin": {
           "answer": "depends",
-          "note": "Only to install themes from inside SillyTavern."
+          "note": "Required to install themes from SillyTavern."
         }
       }
     },
@@ -320,15 +320,15 @@
         "alternate",
         "group chat"
       ],
-      "about": "A character can have greetings that are only used in group chats. You write them in the character editor. When you start a group chat, one of them is picked at random, or you choose it yourself.",
+      "about": "Adds greetings to characters that are used only in group chats. The greeting is selected randomly or manually when a group chat starts.",
       "steps": [
-        "Open a character. Press the new button next to **Alt. Greetings**.",
-        "Add a greeting. It is saved right away.",
-        "Choose whether it is picked at random or by you.",
+        "Open a character and click the new button next to **Alt. Greetings**.",
+        "Add a greeting.",
+        "Set whether it is selected randomly or manually.",
         "Start a new group chat with this character."
       ],
       "notes": [
-        "The greetings are part of the character card. Other people see them if they have this extension too."
+        "Greetings are saved in the character card and included when it is shared."
       ],
       "touches": {
         "stated_by": "list",
@@ -363,15 +363,14 @@
         "clean up",
         "similar"
       ],
-      "about": "Compares all your characters and puts similar ones together, so you can find cards you have twice. It shows you the groups. What happens to the characters is up to you.",
+      "about": "Compares all characters and groups similar ones.",
       "steps": [
-        "Press the new button left of the search bar in the character list.",
-        "Set how similar two cards have to be. A higher number finds fewer, closer matches.",
-        "Press **Calculate**, then **View** to open a character."
+        "Click the new button next to the search bar in the character list.",
+        "Set the similarity threshold. Higher values find fewer, closer matches.",
+        "Click **Calculate**, then **View** to open a character."
       ],
       "notes": [
-        "Sentence similarity is fast, but less accurate. Levenshtein distance is accurate, but very slow.",
-        "A large library can take a while."
+        "Sentence similarity is faster but less accurate. Levenshtein distance is accurate but very slow."
       ],
       "touches": {
         "stated_by": "list",
@@ -403,11 +402,11 @@
         "group chat",
         "write as"
       ],
-      "about": "Adds a button to each member of a group. It puts the start of a `/sendas` command for this character into the message field, so you can write a message in their name.",
+      "about": "Adds a button to each group member that inserts a `/sendas` command for this character into the message field.",
       "steps": [
-        "Open a group chat and look at the list of its members.",
-        "Press the quote button of a character.",
-        "Write the message behind the command and send it."
+        "Open a group chat and its member list.",
+        "Click the quote button of a character.",
+        "Enter the message after the command and send it."
       ],
       "touches": {
         "stated_by": "list",
@@ -437,15 +436,15 @@
         "soundtrack",
         "ambience"
       ],
-      "about": "Plays background music and ambient sounds while you chat. The music can follow the expression of the character, and the ambient sound can follow the background picture.",
+      "about": "Plays background music and ambient sounds in chats. Music can follow the expression of the character, and ambient sounds can follow the chat background.",
       "steps": [
-        "Open **Download Assets** in the Extensions panel and get some music and ambient sounds.",
+        "Open **Download Assets** in the Extensions panel and download music and ambient sounds.",
         "Expand **Dynamic Audio** and check **Enabled**.",
         "Unmute the music and set the volume."
       ],
       "notes": [
-        "Music by expression needs Character Expressions, and music files in the `bgm` folder of the character.",
-        "A cooldown keeps the music from changing too often."
+        "Expression-based music requires Character Expressions and music files in the `bgm` folder of the character.",
+        "The cooldown limits how often the music changes."
       ],
       "commands": [
         "/music",
@@ -480,15 +479,15 @@
         "beep",
         "game"
       ],
-      "about": "Writes messages letter by letter with a short sound for each one, like in old video games. Every character can have their own speed and sound.",
+      "about": "Displays messages letter by letter and plays a sound for each one. Speed and sound can be set per character.",
       "steps": [
-        "Expand **Blip** in the Extensions panel and check the first box to turn it on.",
-        "Choose a character, then set the text speed.",
-        "Choose a generated sound, or a sound file from your assets."
+        "Expand **Blip** in the Extensions panel and check the first box to enable it.",
+        "Select a character and set the text speed.",
+        "Select a generated sound or a sound file from the assets."
       ],
       "notes": [
-        "A character without settings has no animation, unless you set a default.",
-        "Press the stop button to show the whole message at once."
+        "Characters without settings are not animated unless a default is set.",
+        "The stop button shows the whole message."
       ],
       "touches": {
         "stated_by": "list",
@@ -520,14 +519,14 @@
         "automatic",
         "wait"
       ],
-      "about": "If you write nothing for a while, the character continues on their own. You set how long to wait, how often it may happen, and what the character is told.",
+      "about": "Generates a message from the character after a period without user input. The delay, number of messages and prompt can be configured.",
       "steps": [
         "Expand the Idle settings in the Extensions panel.",
         "Set the **Idle Timer** and the **Idle Prompt Count**.",
-        "Check **Enabled**, then just wait in an open chat."
+        "Check **Enabled**."
       ],
       "notes": [
-        "Use a small count. Each message is a new request, also while you are away."
+        "Each idle message is a request to the model, even while you are away."
       ],
       "commands": [
         "/idle"
@@ -537,15 +536,15 @@
         "version": "1.0.0",
         "network": {
           "answer": "depends",
-          "note": "The chat goes to the model you are connected to."
+          "note": "Sends the chat to the connected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Adds messages to your chat."
+          "note": "Adds messages to the chat."
         },
         "tools": "no",
         "code": "no",
@@ -569,26 +568,26 @@
         "dictate",
         "whisper"
       ],
-      "about": "Speak instead of typing. Your words appear in the message field, or are sent right away. You can also say a phrase to run a command.",
+      "about": "Converts speech to text in the message field, and can send it automatically. Spoken phrases can run commands.",
       "steps": [
-        "Expand **Speech Recognition** in the Extensions panel and choose a source. **Browser** needs no setup.",
-        "Choose your language and a **Message Mode**.",
-        "Press the microphone next to the send button and speak."
+        "Expand **Speech Recognition** in the Extensions panel and select a source. **Browser** needs no setup.",
+        "Select the language and a **Message Mode**.",
+        "Click the microphone next to the send button and speak."
       ],
       "notes": [
-        "Not every browser has its own speech recognition.",
-        "The other sources use the key from your API settings."
+        "The **Browser** source is not supported by all browsers.",
+        "Other sources use the key from the API settings."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.1.0",
         "network": {
           "answer": "depends",
-          "note": "Your recording goes to the source you choose. Browser may use a service of the browser maker. KoboldCpp can run on your own computer."
+          "note": "Sends recordings to the selected source. Browser may use a service of the browser vendor. KoboldCpp can run locally."
         },
         "cost": {
           "answer": "depends",
-          "note": "Most services need a key. Browser and KoboldCpp do not."
+          "note": "Most services require a key. Browser and KoboldCpp do not."
         },
         "data": "no",
         "tools": "no",
@@ -615,14 +614,14 @@
         "loom",
         "map"
       ],
-      "about": "Shows all chats with a character as one picture that branches like a tree. You see where chats split, search all of them at once, and jump to any message.",
+      "about": "Shows all chats with a character as a branching timeline. Chats can be searched and opened at any message.",
       "steps": [
-        "Open a chat with a character you have several chats with.",
-        "Expand **Timelines** in the Extensions panel and press **View Timeline**.",
-        "Click a point to read the message. From there you can open the chat, or start a new branch."
+        "Open a chat with a character that has several chats.",
+        "Expand **Timelines** in the Extensions panel and click **View Timeline**.",
+        "Click a point to read the message, open the chat or create a branch."
       ],
       "notes": [
-        "Points with a halo have swipes. Hold the mouse button on one to see them."
+        "Points with a halo have swipes. Hold the mouse button on a point to show them."
       ],
       "commands": [
         "/tl"
@@ -634,7 +633,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Only if you start a new branch from it."
+          "note": "Creating a branch adds a new chat."
         },
         "tools": "no",
         "code": "no",
@@ -656,27 +655,27 @@
         "voice changer",
         "rvc-python"
       ],
-      "about": "Changes the voice of Text to Speech into another one, for example one you trained yourself. Text to Speech makes the sound first, then your own voice server turns it into the voice you chose.",
+      "about": "Converts the voice of Text to Speech with an RVC model. Requires a separate voice server.",
       "steps": [
-        "Set up Text to Speech and make sure it works.",
+        "Configure Text to Speech.",
         "Start an rvc-python server.",
-        "Expand **RVC**, choose **rvc-python**, and enter its address.",
-        "Upload a voice, choose it for a character, and press **Apply**."
+        "Expand **RVC**, select **rvc-python** and enter the server address.",
+        "Upload a voice, select it for a character and click **Apply**."
       ],
       "notes": [
-        "The System voices of Text to Speech do not work with it.",
-        "The voice server needs `ffmpeg`."
+        "System voices of Text to Speech are not supported.",
+        "The voice server requires `ffmpeg`."
       ],
       "touches": {
         "stated_by": "list",
         "version": "0.1.0",
         "network": {
           "answer": "yes",
-          "note": "The spoken replies go to the voice server you enter."
+          "note": "Sends the generated speech to the configured voice server."
         },
         "cost": {
           "answer": "no",
-          "note": "You run the voice server yourself."
+          "note": "Requires a self-hosted voice server."
         },
         "data": "no",
         "tools": "no",
@@ -703,16 +702,16 @@
         "animated",
         "model"
       ],
-      "about": "Shows your character as a Live2D model that moves, changes the expression, and reacts when you click it. Bring your own models.",
+      "about": "Shows characters as animated Live2D models that change expressions and react to clicks.",
       "steps": [
-        "Put the folder of a model into `assets/live2d` in your user data folder.",
+        "Copy a model folder to `assets/live2d` in the user data folder.",
         "Expand **Live2D** in the Extensions panel and check **Enabled**.",
-        "Choose a character, then choose the model.",
-        "Set which expression and movement belong to which emotion."
+        "Select a character and a model.",
+        "Assign expressions and motions to emotions."
       ],
       "notes": [
-        "There are no models included.",
-        "If a model does not show up, press the refresh button."
+        "Models are not included.",
+        "Click the refresh button if a model is not listed."
       ],
       "commands": [
         "/live2dexpression",
@@ -727,7 +726,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "A click on the model can send a message, if you set it up."
+          "note": "Clicking the model can send a message if configured."
         },
         "tools": "no",
         "code": "no",
@@ -755,17 +754,17 @@
         "task",
         "plan"
       ],
-      "about": "Gives the character a goal to work towards. A model splits the goal into small tasks. The current task is added to the prompt, and checked every few messages. When it is done, the next one follows.",
+      "about": "Sets a goal for the character. The model splits it into tasks, and the current task is added to the prompt until it is completed.",
       "steps": [
         "Open a chat and expand **Objective** in the Extensions panel.",
-        "Write a goal and press **Auto-Generate Tasks**.",
-        "Read the tasks and change what does not fit.",
-        "Chat on. Set **Task Check Frequency** to choose how often progress is checked."
+        "Enter a goal and click **Auto-Generate Tasks**.",
+        "Review and edit the tasks.",
+        "Set **Task Check Frequency** to change how often progress is checked."
       ],
       "notes": [
-        "**Auto-Generate Tasks** replaces the tasks you already have for this goal.",
-        "The wand menu can check the current task right away, or mark it as done.",
-        "A lower **Position in Chat** makes the task more important to the model."
+        "**Auto-Generate Tasks** replaces the existing tasks of the goal.",
+        "The current task can be checked or completed from the wand menu.",
+        "A lower **Position in Chat** gives the task more influence."
       ],
       "commands": [
         "/taskcheck"
@@ -775,15 +774,15 @@
         "version": "1.0.0",
         "network": {
           "answer": "depends",
-          "note": "The chat goes to the model you are connected to."
+          "note": "Sends the chat to the connected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Making and checking tasks are extra requests. They cost what your model costs."
+          "note": "Creating and checking tasks sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Saves the goal and its tasks in your chat."
+          "note": "Saves the goal and tasks in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -811,15 +810,14 @@
         "random",
         "rpg"
       ],
-      "about": "Rolls the seven classic dice, or any you write down, such as `2d6+3`. You can roll yourself, or let the model ask for a roll.",
+      "about": "Rolls standard dice or a custom formula, such as `2d6+3`. The model can also request rolls.",
       "steps": [
-        "Choose **Roll Dice** in the wand menu and pick a die.",
-        "Or write `/roll 1d20` and send it.",
+        "Select **Roll Dice** in the wand menu and choose a die, or send `/roll 1d20`.",
         "To let the model roll, expand **D&D Dice** in the Extensions panel and check **Use function tool**."
       ],
       "notes": [
-        "The model does not see rolls you make yourself.",
-        "`/roll quiet=true 1d20` gives the result to the next command and writes no message."
+        "Manual rolls are not sent to the model.",
+        "`/roll quiet=true 1d20` returns the result without adding a message."
       ],
       "commands": [
         "/roll"
@@ -831,11 +829,11 @@
         "cost": "no",
         "data": {
           "answer": "yes",
-          "note": "Writes the result into your chat."
+          "note": "Adds the result to the chat."
         },
         "tools": {
           "answer": "depends",
-          "note": "Rolling dice, if you turn it on."
+          "note": "Optional tool for rolling dice."
         },
         "code": "no",
         "plugin": "no"
@@ -857,25 +855,22 @@
         "suggestion",
         "comment"
       ],
-      "about": "A small helper below the chat that comments on your story or suggests what could happen next. It uses the HypeBot model of NovelAI.",
+      "about": "Shows comments and story suggestions below the chat. Uses the HypeBot model of NovelAI.",
       "steps": [
-        "Save your NovelAI key in the API settings.",
-        "Expand **HypeBot** in the Extensions panel and turn it on.",
+        "Save a NovelAI key in the API settings.",
+        "Expand **HypeBot** in the Extensions panel and enable it.",
         "Send a message. The comment appears after the reply."
-      ],
-      "notes": [
-        "You can give the bot another name."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
         "network": {
           "answer": "yes",
-          "note": "Recent messages go to NovelAI."
+          "note": "Sends recent messages to NovelAI."
         },
         "cost": {
           "answer": "yes",
-          "note": "Needs a NovelAI subscription."
+          "note": "Requires a NovelAI subscription."
         },
         "data": "no",
         "tools": "no",
@@ -900,11 +895,11 @@
         "random",
         "variety"
       ],
-      "about": "Changes settings such as the temperature a little with every reply, so the replies vary more. You choose which settings, and how far they may move.",
+      "about": "Randomizes selected sampling parameters, such as the temperature, for each reply.",
       "steps": [
         "Expand **Parameter Randomizer** in the Extensions panel and check **Enabled**.",
-        "Open the AI settings and press the new shuffle button next to a slider.",
-        "Set the **Fluctuation**. 0 changes nothing, 1 the most."
+        "Open the AI settings and click the shuffle button next to a slider.",
+        "Set the **Fluctuation**. 0 = no change, 1 = maximum."
       ],
       "touches": {
         "stated_by": "list",
@@ -939,15 +934,15 @@
         "serpapi",
         "lookup"
       ],
-      "about": "Looks something up on the web and adds the result to the prompt. The search can start from a phrase in your message, from words in `backticks`, or the model can ask for it.",
+      "about": "Searches the web and adds the results to the prompt. Searches are triggered by phrases, by text in `backticks` or by the model.",
       "steps": [
-        "Expand **Web Search** in the Extensions panel and choose a source.",
-        "Enter the key or address the source needs, then turn the extension on.",
-        "Write a message with a question in `backticks` and send it."
+        "Expand **Web Search** in the Extensions panel and select a source.",
+        "Enter the key or address of the source and enable the extension.",
+        "Send a message with a question in `backticks`."
       ],
       "notes": [
-        "Only your own messages start a search.",
-        "Start a message with a period to skip the search."
+        "Only user messages trigger a search.",
+        "Messages that start with a period do not trigger a search."
       ],
       "commands": [
         "/websearch"
@@ -957,24 +952,24 @@
         "version": "1.2.0",
         "network": {
           "answer": "yes",
-          "note": "Your search words go to the source you choose. With Visit Links, it also opens the pages it finds."
+          "note": "Sends search terms to the selected source. **Visit Links** also opens the found pages."
         },
         "cost": {
           "answer": "depends",
-          "note": "SerpApi, Tavily, Serper and Z.AI need a key. SearXNG and KoboldCpp need an address."
+          "note": "SerpApi, Tavily, Serper and Z.AI require a key. SearXNG and KoboldCpp require an address."
         },
         "data": {
           "answer": "depends",
-          "note": "It can attach the pages and pictures it finds to your chat."
+          "note": "Can attach found pages and images to the chat."
         },
         "tools": {
           "answer": "depends",
-          "note": "Searching and opening links, if you turn it on."
+          "note": "Optional tools for searching and opening links."
         },
         "code": "no",
         "plugin": {
           "answer": "depends",
-          "note": "Only for the Selenium source."
+          "note": "Required for the Selenium source."
         }
       },
       "docs": "https://docs.sillytavern.app/extensions/websearch/"
@@ -1004,36 +999,36 @@
         "sega",
         "playstation"
       ],
-      "about": "Play old console games inside your chat. If your model can see pictures, the character can watch you play and comment on it.",
+      "about": "Runs retro console games in the chat. With a vision model, the character can comment on the game.",
       "steps": [
-        "Expand **EmulatorJS** in the Extensions panel and press **Add ROM file**.",
-        "Choose a game file you own, then its name and console.",
-        "Press **Play**.",
-        "For comments, set an interval before you start the game from a character chat."
+        "Expand **EmulatorJS** in the Extensions panel and click **Add ROM file**.",
+        "Select a game file and enter its name and console.",
+        "Click **Play**.",
+        "For comments, set an interval before starting the game from a character chat."
       ],
       "notes": [
-        "There are no games included. Some consoles also need a BIOS file.",
-        "Comments pause while you type or use another window."
+        "Games are not included. Some consoles require a BIOS file.",
+        "Comments are paused while you type or use another window."
       ],
       "touches": {
         "stated_by": "list",
         "version": "4.2.2",
         "network": {
           "answer": "yes",
-          "note": "The emulator checks emulatorjs.org for a newer version. With comments on, a picture of the game goes to your model."
+          "note": "Checks emulatorjs.org for updates. With comments enabled, sends screenshots of the game to the model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Only with comments. Each one is an extra request."
+          "note": "Each comment is an additional request to the model."
         },
         "data": {
           "answer": "depends",
-          "note": "Only with comments. They are added to your chat."
+          "note": "Adds comments to the chat."
         },
         "tools": "no",
         "code": {
           "answer": "depends",
-          "note": "It brings the emulators with it. If one is missing, it is downloaded from emulatorjs.org."
+          "note": "Includes the emulators. Missing ones are downloaded from emulatorjs.org."
         },
         "plugin": "no"
       },
@@ -1058,7 +1053,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "You can change the variables of a chat with it."
+          "note": "Can change chat variables."
         },
         "tools": "no",
         "code": "no",
@@ -1084,16 +1079,16 @@
         "vroid",
         "animated"
       ],
-      "about": "Shows your character as a 3D model that moves, looks at you, and moves the lips while it speaks. Bring your own VRM models and animations.",
+      "about": "Shows characters as animated 3D models with expressions, eye tracking and lip sync.",
       "steps": [
-        "Put models into `assets/vrm/model` and animations into `assets/vrm/animation` in your user data folder.",
+        "Copy models to `assets/vrm/model` and animations to `assets/vrm/animation` in the user data folder.",
         "Expand **VRM** in the Extensions panel and check **Enabled**.",
-        "Choose a character, then choose the model.",
-        "Set which expression and movement belong to which emotion."
+        "Select a character and a model.",
+        "Assign expressions and motions to emotions."
       ],
       "notes": [
-        "There are no models included.",
-        "Lip movement needs a voice that SillyTavern plays itself."
+        "Models are not included.",
+        "Lip sync requires a voice that is played by SillyTavern."
       ],
       "commands": [
         "/vrmmodel",
@@ -1110,15 +1105,15 @@
         "version": "0.1.0",
         "network": {
           "answer": "depends",
-          "note": "Your model can be asked for the emotion of a reply."
+          "note": "Can send replies to the connected model to classify the emotion."
         },
         "cost": {
           "answer": "depends",
-          "note": "Only if your model is asked for the emotion."
+          "note": "Classifying emotions with the model sends additional requests."
         },
         "data": {
           "answer": "depends",
-          "note": "A click on the model can send a message, if you set it up."
+          "note": "Clicking the model can send a message if configured."
         },
         "tools": "no",
         "code": "no",
@@ -1142,10 +1137,9 @@
         "switch",
         "user"
       ],
-      "about": "Shows your current persona next to the message field. Press it to switch to another one without opening Persona Management.",
+      "about": "Shows the current persona next to the message field and allows switching it.",
       "steps": [
-        "Press the small picture next to the message field.",
-        "Choose a persona."
+        "Click the persona image next to the message field and select a persona."
       ],
       "touches": {
         "stated_by": "list",
@@ -1179,10 +1173,9 @@
         "keep alive",
         "sleep"
       ],
-      "about": "Plays a sound file that is completely silent. Many phones and browsers stop a tab in the background, but not while it plays sound. So a long reply can finish while you do something else.",
+      "about": "Plays a silent audio file that prevents browsers from suspending SillyTavern in the background, for example during long replies.",
       "steps": [
-        "Expand **Silence Player** in the Extensions panel.",
-        "Press play if it does not play yet, and leave it on."
+        "Expand **Silence Player** in the Extensions panel and click play."
       ],
       "touches": {
         "stated_by": "list",
@@ -1213,14 +1206,14 @@
         "execute",
         "code block"
       ],
-      "about": "Adds a button to code in your chat, so you can run it right there. It works with JavaScript and STscript. The result appears below the code.",
+      "about": "Adds a button to code blocks in chats that runs JavaScript or STscript. The result is shown below the code.",
       "steps": [
-        "Write a message with a code block that starts with three backticks and `js` or `stscript`.",
-        "Press the run button on the code.",
-        "End JavaScript with `return` to see a result."
+        "Send a message with a `js` or `stscript` code block.",
+        "Click the run button on the code block.",
+        "JavaScript code must end with `return` to show a result."
       ],
       "notes": [
-        "Nothing runs until you press the button. Read the code first, above all if a model wrote it."
+        "Check the code before running it, especially if it was written by a model."
       ],
       "touches": {
         "stated_by": "list",
@@ -1229,12 +1222,12 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "STscript from a message can do everything that commands can."
+          "note": "STscript can run all slash commands."
         },
         "tools": "no",
         "code": {
           "answer": "depends",
-          "note": "It runs the code in a message when you press the button. JavaScript runs in a sandbox."
+          "note": "Runs code from messages after clicking the run button. JavaScript runs in a sandbox."
         },
         "plugin": "no"
       }
@@ -1258,14 +1251,14 @@
         "notify",
         "background"
       ],
-      "about": "Your browser shows a notification when a reply arrives while you look at something else. Press it to come back to the chat.",
+      "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
       "steps": [
-        "Allow notifications when your browser asks.",
+        "Allow notifications in the browser.",
         "Send a message and switch to another window."
       ],
       "notes": [
-        "If nothing appears, check the notification settings of your browser and your system.",
-        "Browsers only allow this on `localhost` or over HTTPS."
+        "Notifications must be allowed in the browser and the operating system.",
+        "Requires `localhost` or HTTPS."
       ],
       "touches": {
         "stated_by": "list",
@@ -1299,11 +1292,10 @@
         "sidebar",
         "switch chat"
       ],
-      "about": "Puts a bar above the chat with its name and buttons for what you do most: switch chats, search in the chat, start a new one, rename, delete or close it. It can also show a list of your chats at the side.",
+      "about": "Adds a bar above the chat with the chat name and buttons to switch, search, create, rename, delete and close chats. A chat list can be shown in a sidebar.",
       "steps": [
-        "Open a chat. The bar is at the top.",
-        "Press the name to switch to another chat.",
-        "Press the search button to find a word in this chat."
+        "Open a chat. The bar is shown at the top.",
+        "Click the chat name to switch to another chat."
       ],
       "touches": {
         "stated_by": "list",
@@ -1312,7 +1304,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Its buttons can rename and delete chats."
+          "note": "Can rename and delete chats."
         },
         "tools": "no",
         "code": "no",
@@ -1334,10 +1326,9 @@
         "emoticon",
         "smiley"
       ],
-      "about": "Adds a button next to the message field that opens a list of emojis you can search.",
+      "about": "Adds a button next to the message field that opens a searchable emoji list.",
       "steps": [
-        "Press the smiley next to the message field.",
-        "Search for an emoji and press it."
+        "Click the smiley button next to the message field and select an emoji."
       ],
       "touches": {
         "stated_by": "list",
@@ -1368,13 +1359,13 @@
         "remember",
         "editor"
       ],
-      "about": "A place for your own notes inside SillyTavern, with headings, lists and colors. Use it for plans, ideas, or things to remember about a story. The model does not see them.",
+      "about": "Adds a notebook with formatted notes. Notes are not sent to the model.",
       "steps": [
-        "Choose **Open Notebook** in the wand menu.",
-        "Create a note and start writing."
+        "Select **Open Notebook** in the wand menu.",
+        "Create a note."
       ],
       "notes": [
-        "The notes are the same in all chats."
+        "Notes are shared between all chats."
       ],
       "commands": [
         "/notebook"
@@ -1386,7 +1377,7 @@
         "cost": "no",
         "data": {
           "answer": "no",
-          "note": "The notes are saved in your settings."
+          "note": "Saves notes in the settings."
         },
         "tools": "no",
         "code": "no",
@@ -1412,28 +1403,28 @@
         "board game",
         "opponent"
       ],
-      "about": "Play chess against your character. The model gets the board and chooses its move. How well it plays depends on the model.",
+      "about": "Adds a chess game against the character. The model receives the board and selects its moves.",
       "steps": [
-        "Open a chat and choose **Play Chess** in the wand menu.",
-        "Choose a color and make your move."
+        "Open a chat and select **Play Chess** in the wand menu.",
+        "Select a color and make a move."
       ],
       "notes": [
-        "A model can try moves that are not allowed. Bigger models play better."
+        "Models can attempt illegal moves. Larger models play better."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
         "network": {
           "answer": "depends",
-          "note": "The board goes to the model you are connected to."
+          "note": "Sends the board to the connected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each move is a request. It costs what your model costs."
+          "note": "Each move of the model is a request."
         },
         "data": {
           "answer": "yes",
-          "note": "Writes the game and its result into your chat."
+          "note": "Adds the game and its result to the chat."
         },
         "tools": "no",
         "code": "no",
@@ -1461,27 +1452,27 @@
         "screenshot",
         "see"
       ],
-      "about": "Adds a picture of your screen to each message, so the character can see what you do. It only works with models that can see pictures.",
+      "about": "Adds a screenshot of the shared screen to each message. Requires a model with vision support.",
       "steps": [
-        "Connect to a Chat Completion model that can see pictures, and turn on sending inline images.",
-        "Choose **Screen Share** in the wand menu. Your browser asks what to share.",
-        "Write a message.",
-        "Choose **Stop Screen Share** when you are done."
+        "Connect to a Chat Completion model with vision support and enable inline images.",
+        "Select **Screen Share** in the wand menu and choose what to share.",
+        "Send a message.",
+        "Select **Stop Screen Share** to stop."
       ],
       "notes": [
-        "Share one window instead of the whole screen, so private things stay private.",
-        "Changing the chat also stops it. The pictures are not saved."
+        "Everything visible in the shared area is sent to the model.",
+        "Switching chats stops sharing. Screenshots are not saved."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
         "network": {
           "answer": "yes",
-          "note": "A picture of what you share goes to your model with each message."
+          "note": "Sends a screenshot to the connected model with each message."
         },
         "cost": {
           "answer": "depends",
-          "note": "Pictures can make a request more expensive."
+          "note": "Images can increase the cost of requests."
         },
         "data": "no",
         "tools": "no",
@@ -1510,15 +1501,15 @@
         "edit",
         "view"
       ],
-      "about": "Shows you the finished prompt right before it is sent. Read it, change it for this one request, or check what a character, a lorebook or another extension put in there.",
+      "about": "Shows the final prompt before it is sent and allows editing it.",
       "steps": [
-        "Choose **Inspect Prompts** in the wand menu.",
+        "Select **Inspect Prompts** in the wand menu.",
         "Send a message. The prompt opens in a window.",
-        "Press **OK** to send it with your changes. **Cancel** sends the original."
+        "Click **OK** to send the edited prompt, or **Cancel** to send the original."
       ],
       "notes": [
-        "Changes are only for this request.",
-        "With Chat Completion, the text has to stay valid JSON."
+        "Changes apply only to the current request.",
+        "With Chat Completion, the text must be valid JSON."
       ],
       "touches": {
         "stated_by": "list",
@@ -1551,13 +1542,12 @@
         "prompt",
         "info"
       ],
-      "about": "Shows the hidden data of a picture in your chat, such as the prompt it was made with, or the camera.",
+      "about": "Shows the metadata of images in the chat, such as the generation prompt or camera data.",
       "steps": [
-        "Press a picture in the chat to enlarge it.",
-        "Read the data next to it. Press the copy button to copy a value."
+        "Click an image in the chat to enlarge it. The metadata is shown next to it."
       ],
       "notes": [
-        "It does not work with pictures that are linked in the text of a message."
+        "Images linked in the message text are not supported."
       ],
       "touches": {
         "stated_by": "list",
@@ -1589,29 +1579,29 @@
         "offline",
         "small model"
       ],
-      "about": "Runs a small language model inside your browser, on your own graphics card. Other features use it for small jobs, for example Summarize or Vector Storage. It is not meant as the model for your chats.",
+      "about": "Runs small language models in the browser on your graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
       "steps": [
-        "Expand **WebLLM** in the Extensions panel and choose a model. A small one is a good start.",
-        "Press **Try it out!** and write something. The first time takes a while, because the model is downloaded.",
-        "Choose WebLLM as the source in the feature that should use it."
+        "Expand **WebLLM** in the Extensions panel and select a model.",
+        "Click **Try it out!** and enter a text. The model is downloaded on first use.",
+        "Select WebLLM as the source in another feature."
       ],
       "notes": [
-        "Your browser needs WebGPU.",
-        "A model can take several gigabytes of space and graphics memory."
+        "Requires a browser with WebGPU.",
+        "Models can use several gigabytes of disk space and graphics memory."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
         "network": {
           "answer": "depends",
-          "note": "It only downloads the model you choose. Your text stays in the browser."
+          "note": "Downloads the selected model. Text is processed in the browser."
         },
         "cost": "no",
         "data": "no",
         "tools": "no",
         "code": {
           "answer": "yes",
-          "note": "A part that runs the model is downloaded from GitHub together with it."
+          "note": "Downloads the library that runs the model from GitHub."
         },
         "plugin": "no"
       }
@@ -1633,10 +1623,9 @@
         "graph",
         "chart"
       ],
-      "about": "Draws diagrams from text. If a message has a `mermaid` code block, you see the finished flowchart, timeline or family tree instead.",
+      "about": "Renders `mermaid` code blocks in messages as diagrams, such as flowcharts and timelines.",
       "steps": [
-        "Ask your model to draw something as a Mermaid diagram.",
-        "Or write a code block that starts with three backticks and `mermaid` yourself."
+        "Send a message with a `mermaid` code block, or ask the model for a Mermaid diagram."
       ],
       "touches": {
         "stated_by": "list",
@@ -1671,11 +1660,11 @@
         "forecast",
         "accuweather"
       ],
-      "about": "Gets the current weather or a forecast for any place, so your story can match the sky outside. Use a command, or let the model ask for it.",
+      "about": "Gets the current weather or a forecast for a location. Available as a slash command and a function tool.",
       "steps": [
-        "Expand **Weather** in the Extensions panel and choose a provider. Open-Meteo, MET Norway and wttr.in need no key.",
-        "Write `/weather Berlin | /echo` and send it.",
-        "To let the model ask, turn on the function tool in the settings."
+        "Expand **Weather** in the Extensions panel and select a provider. Open-Meteo, MET Norway and wttr.in need no key.",
+        "Send `/weather Berlin | /echo`.",
+        "To let the model request the weather, enable the function tool in the settings."
       ],
       "commands": [
         "/weather",
@@ -1689,16 +1678,16 @@
         "version": "1.0.0",
         "network": {
           "answer": "yes",
-          "note": "The place goes to the weather service you choose."
+          "note": "Sends the location to the selected weather service."
         },
         "cost": {
           "answer": "depends",
-          "note": "AccuWeather and OpenWeatherMap need a free key. The others do not."
+          "note": "AccuWeather and OpenWeatherMap require a free key."
         },
         "data": "no",
         "tools": {
           "answer": "depends",
-          "note": "Asking for the weather, if you turn it on."
+          "note": "Optional tool for requesting the weather."
         },
         "code": "no",
         "plugin": "no"
@@ -1725,14 +1714,14 @@
         "feed",
         "articles"
       ],
-      "about": "Gets the newest headlines from news feeds you choose. Use a command to put them into a prompt, or let the model look at the news itself.",
+      "about": "Loads headlines from RSS feeds. They can be added to prompts with a command, or requested by the model.",
       "steps": [
         "Set `enableCorsProxy` to `true` in `config.yaml` and restart SillyTavern.",
-        "Expand **RSS** in the Extensions panel, empty the proxy field, and add your feeds, one in each line.",
-        "Write `/news count=5 | /echo` and send it."
+        "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
+        "Send `/news count=5 | /echo`."
       ],
       "notes": [
-        "Out of the box, feeds load through a public server of somebody else. With your own proxy, they do not."
+        "The default proxy is a public third-party server."
       ],
       "commands": [
         "/news"
@@ -1742,13 +1731,13 @@
         "version": "1.0.0",
         "network": {
           "answer": "yes",
-          "note": "Loads your feeds through the proxy in the settings. At first, this is a public one."
+          "note": "Loads feeds through the configured proxy. The default is a public third-party server."
         },
         "cost": "no",
         "data": "no",
         "tools": {
           "answer": "depends",
-          "note": "Reading the news, if you turn it on."
+          "note": "Optional tool for reading the news."
         },
         "code": "no",
         "plugin": "no"
@@ -1771,13 +1760,12 @@
         "equation",
         "asciimath"
       ],
-      "about": "Shows formulas the way they look in a book. It understands LaTeX and AsciiMath.",
+      "about": "Renders LaTeX and AsciiMath formulas in messages.",
       "steps": [
-        "Write a code block that starts with three backticks and `latex`, or ask your model to do it.",
-        "Send the message to see the formula."
+        "Send a message with a `latex` code block."
       ],
       "notes": [
-        "For formulas between dollar signs or brackets, import one of the regex scripts that come with the extension."
+        "For formulas in dollar signs or brackets, import one of the included regex scripts."
       ],
       "touches": {
         "stated_by": "list",
@@ -1810,14 +1798,13 @@
         "hidden",
         "debug"
       ],
-      "about": "Scripts can add hidden text to the prompt with `/inject`. This extension counts these texts and shows them in a list, where you can read, change, add and delete them.",
+      "about": "Shows the prompt injections added with `/inject` in a list where they can be viewed, edited, added and deleted.",
       "steps": [
-        "Open a chat and add a text with `/inject id=mood position=chat depth=1 It is raining.`",
-        "Press the counter above the chat.",
-        "Change the text, or delete it."
+        "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
+        "Click the counter above the chat."
       ],
       "notes": [
-        "The counter is hidden while there is nothing to show. **Show if empty** changes that."
+        "The counter is hidden when there are no injections. Check **Show if empty** to always show it."
       ],
       "touches": {
         "stated_by": "list",
@@ -1826,7 +1813,7 @@
         "cost": "no",
         "data": {
           "answer": "yes",
-          "note": "Saves the texts you change in your chat."
+          "note": "Saves changed injections in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -1850,10 +1837,9 @@
         "fullscreen",
         "syntax"
       ],
-      "about": "Replaces the large text window with a real editor. It has line numbers, highlights what belongs together, and makes long texts easier to handle.",
+      "about": "Replaces the expanded text editor with a code editor that has line numbers and syntax highlighting.",
       "steps": [
-        "Press the expand button of a large text field, for example next to the description of a character.",
-        "Write in the new editor. Your text goes back into the field."
+        "Click the expand button of a large text field, for example the character description."
       ],
       "touches": {
         "stated_by": "list",
@@ -1887,10 +1873,10 @@
         "settings",
         "stscript"
       ],
-      "about": "Lets your scripts read and change AI settings such as the temperature. It works with the API you are using.",
+      "about": "Adds slash commands that read and change sampling parameters of the current API.",
       "steps": [
-        "Write `/sampler-get temp | /echo` and send it to see the temperature.",
-        "Write `/sampler-set name=temp 1.1` to change it."
+        "Send `/sampler-get temp | /echo` to show the temperature.",
+        "Send `/sampler-set name=temp 1.1` to change it."
       ],
       "commands": [
         "/sampler-get",
@@ -1928,15 +1914,14 @@
         "save tokens",
         "cost"
       ],
-      "about": "Sends only the newest messages of a chat to the model, as many as you choose. This saves money in long chats, and can keep a model from repeating old patterns.",
+      "about": "Limits the number of chat messages sent to the model.",
       "steps": [
-        "Find the message limit in the Extensions panel and turn it on.",
-        "Set how many messages are sent. 10 is the default.",
-        "Chat on. Older messages stay in your chat."
+        "Enable the message limit in the Extensions panel.",
+        "Set the number of messages. The default is 10."
       ],
       "notes": [
-        "The model forgets what is not sent. Use it together with Summarize or Vector Storage.",
-        "Example messages and inserted texts are not counted."
+        "The model has no access to older messages. Summarize or Vector Storage can add them to the prompt.",
+        "Example messages and injected texts are not counted."
       ],
       "commands": [
         "/ml-state",
@@ -1973,12 +1958,12 @@
         "dummy text",
         "test"
       ],
-      "about": "Makes filler text of any length with a command. This is useful when you test scripts, themes or how long a prompt may be.",
+      "about": "Generates placeholder text of any length, for example to test scripts, themes or prompt lengths.",
       "steps": [
-        "Write `/lorem units=s count=3 | /echo` and send it to get three sentences."
+        "Send `/lorem units=s count=3 | /echo` to generate three sentences."
       ],
       "notes": [
-        "`units` is `p` for paragraphs, `s` for sentences or `w` for words."
+        "Values for `units`: `p` = paragraphs, `s` = sentences, `w` = words."
       ],
       "commands": [
         "/lorem"
@@ -2013,10 +1998,10 @@
         "messenger",
         "is typing"
       ],
-      "about": "Shows that the character is typing while you wait for a reply, like a messenger does.",
+      "about": "Shows a typing indicator while a reply is generated.",
       "steps": [
         "Expand **Typing Indicator** in the Extensions panel and check **Enabled**.",
-        "Check **Show if streaming** if you also want it while the text already appears."
+        "Check **Show if streaming** to show it during streaming."
       ],
       "touches": {
         "stated_by": "list",
@@ -2054,7 +2039,7 @@
         "tools": "no",
         "code": {
           "answer": "depends",
-          "note": "A scenario can contain a script that runs when you play it."
+          "note": "Scenarios can contain scripts that run when the scenario is played."
         },
         "plugin": "no"
       }
@@ -2079,14 +2064,14 @@
         "listener",
         "when"
       ],
-      "about": "Runs your STscript when something happens, for example when you open another chat or a reply arrives.",
+      "about": "Runs STscript when an event occurs, for example when a chat is opened or a reply is received.",
       "steps": [
-        "Write `/event-on event=CHAT_CHANGED {: /var arg0 | /echo :}` and send it.",
-        "Open another chat. You see its name.",
-        "Remove it again with `/event-off` and the number that `/event-on` gave you."
+        "Send `/event-on event=CHAT_CHANGED {: /var arg0 | /echo :}`.",
+        "Open another chat to show its name.",
+        "To remove the listener, use `/event-off` with the number returned by `/event-on`."
       ],
       "notes": [
-        "All of this is gone when you reload the page. Use an automatic Quick Reply to set it up each time."
+        "Listeners are removed when the page is reloaded. An automatic Quick Reply can add them again."
       ],
       "commands": [
         "/event-on",
@@ -2100,7 +2085,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Your own script decides what it does."
+          "note": "Depends on the script."
         },
         "tools": "no",
         "code": "no",
@@ -2130,11 +2115,11 @@
         "version": "1.3.29",
         "network": {
           "answer": "depends",
-          "note": "Your messages go to the model you choose for summaries."
+          "note": "Sends messages to the model selected for summaries."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
@@ -2165,15 +2150,15 @@
         "version": "0.1.1",
         "network": {
           "answer": "yes",
-          "note": "Your messages go to the model you choose for translating."
+          "note": "Sends messages to the model selected for translation."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Saves translations in your chat."
+          "note": "Saves translations in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2198,11 +2183,11 @@
         "version": "0.3.0",
         "network": {
           "answer": "yes",
-          "note": "Your idea, and the characters and lorebooks you select, go to the model you choose."
+          "note": "Sends your input and the selected characters and lorebooks to the selected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
@@ -2233,11 +2218,11 @@
         "version": "0.2.0",
         "network": {
           "answer": "yes",
-          "note": "Your chat and lorebooks go to the model you choose."
+          "note": "Sends the chat and lorebooks to the selected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
@@ -2267,15 +2252,15 @@
         "version": "0.4.0",
         "network": {
           "answer": "yes",
-          "note": "Your chat goes to the model you choose."
+          "note": "Sends the chat to the selected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Adds the suggestions to your chat."
+          "note": "Adds suggestions to the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2303,19 +2288,19 @@
         "version": "0.3.0",
         "network": {
           "answer": "depends",
-          "note": "A flow can contact any address you enter."
+          "note": "Flows can send requests to any address."
         },
         "cost": {
           "answer": "depends",
-          "note": "Only if a flow asks a model."
+          "note": "Flows can send requests to a model."
         },
         "data": {
           "answer": "depends",
-          "note": "A flow can change chats, characters and lorebooks."
+          "note": "Flows can change chats, characters and lorebooks."
         },
         "code": {
           "answer": "depends",
-          "note": "A flow can run its own JavaScript. Check flows from other people first."
+          "note": "Flows can run JavaScript. Check flows from other people before using them."
         },
         "plugin": "no"
       }
@@ -2340,15 +2325,15 @@
         "version": "0.1.1",
         "network": {
           "answer": "yes",
-          "note": "Your chat goes to the model you choose."
+          "note": "Sends the chat to the selected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Saves the tracked values in your chat."
+          "note": "Saves tracked values in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2372,14 +2357,14 @@
         "min p",
         "openai-compatible"
       ],
-      "about": "Adds your own sliders for settings that SillyTavern does not know, such as a new sampler of your model server. It works with the **Custom (OpenAI-compatible)** source.",
+      "about": "Adds custom sliders for API parameters that SillyTavern does not support. Requires the **Custom (OpenAI-compatible)** source.",
       "steps": [
-        "Choose Chat Completion and the **Custom (OpenAI-compatible)** source.",
+        "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
         "Expand the Custom Sliders settings and add a slider.",
-        "Enter the name, the property your server expects, such as `min_p`, and the lowest and highest value."
+        "Enter the name, the API property, such as `min_p`, and the minimum and maximum."
       ],
       "notes": [
-        "You can tie a collection of sliders to a preset, and export it for others."
+        "Slider collections can be bound to a preset and exported."
       ],
       "touches": {
         "stated_by": "list",
@@ -2411,13 +2396,12 @@
         "tokens",
         "buttons"
       ],
-      "about": "Adds buttons for common context sizes, such as 8k or 32k, so you do not have to aim with the slider.",
+      "about": "Adds buttons for common context sizes, such as 8k and 32k.",
       "steps": [
-        "Open the AI settings.",
-        "Press one of the sizes near the context slider."
+        "Open the AI settings and click a size next to the context slider."
       ],
       "notes": [
-        "Hide a size you never use with `/qcs-toggle 8192`."
+        "`/qcs-toggle 8192` shows or hides a size."
       ],
       "commands": [
         "/qcs-toggle"
@@ -2456,31 +2440,31 @@
         "playlist",
         "now playing"
       ],
-      "about": "Tells the model which song you are listening to on Spotify, so a character can react to it. The model can also search songs, play them, or read your playlists, if you allow it.",
+      "about": "Adds the currently playing Spotify song to the prompt. Optional function tools let the model search, play songs and read playlists.",
       "steps": [
-        "Create an app in the Spotify developer dashboard. The README explains which address to enter there.",
-        "Copy its **Client ID** into the Spotify settings in the Extensions panel.",
-        "Press **Authenticate** and sign in to Spotify.",
-        "Play a song and write a message."
+        "Create an app in the Spotify developer dashboard. The README lists the required redirect address.",
+        "Enter its **Client ID** in the Spotify settings in the Extensions panel.",
+        "Click **Authenticate** and sign in to Spotify.",
+        "Play a song and send a message."
       ],
       "notes": [
-        "You choose each function tool one by one."
+        "Each function tool can be enabled separately."
       ],
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
         "network": {
           "answer": "yes",
-          "note": "Connects to your Spotify account. The current song becomes part of the prompt."
+          "note": "Connects to your Spotify account. The current song is added to the prompt."
         },
         "cost": {
           "answer": "depends",
-          "note": "Needs your own Spotify account and app."
+          "note": "Requires a Spotify account and a Spotify app."
         },
         "data": "no",
         "tools": {
           "answer": "depends",
-          "note": "Search, play and read playlists. You turn on each one yourself."
+          "note": "Optional tools for searching, playing songs and reading playlists."
         },
         "code": "no",
         "plugin": "no"
@@ -2505,15 +2489,15 @@
         "version": "1.7.8",
         "network": {
           "answer": "yes",
-          "note": "Your chat goes to your model. Default prompts can be loaded from GitHub."
+          "note": "Sends the chat to the model. Default prompts can be loaded from GitHub."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each one is an extra request. It costs what your model costs."
+          "note": "Sends additional requests to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Changes and adds messages, and saves guides in your chat."
+          "note": "Changes and adds messages, and saves guides in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2568,16 +2552,16 @@
         "he",
         "they"
       ],
-      "about": "Saves the pronouns of your persona and makes them usable in every prompt. Write `{{pronounSubjective}}` in a character card, and it becomes she, he, they or anything else you enter.",
+      "about": "Saves pronouns for each persona and adds macros for them, such as `{{pronounSubjective}}`.",
       "steps": [
         "Open Persona Management. The pronoun fields are below the description.",
-        "Press a preset such as **They/Them**, or fill in your own.",
-        "Use the macros in your cards and prompts.",
-        "For a finished text, open the replacer in the **Pronouns** settings. It puts the macros in for you."
+        "Click a preset, such as **They/Them**, or enter custom pronouns.",
+        "Use the macros in character cards and prompts.",
+        "To add macros to an existing text, open the replacer in the **Pronouns** settings."
       ],
       "notes": [
-        "It needs the experimental macro engine.",
-        "Short macros such as `{{they}}` can be turned on in the settings."
+        "Requires the experimental macro engine.",
+        "Short macros, such as `{{they}}`, can be enabled in the settings."
       ],
       "commands": [
         "/pronouns-set",
@@ -2592,7 +2576,7 @@
         "cost": "no",
         "data": {
           "answer": "no",
-          "note": "The pronouns are saved with your persona."
+          "note": "Saves pronouns with the persona."
         },
         "tools": "no",
         "code": "no",
@@ -2641,19 +2625,19 @@
         "version": "1.0.0",
         "network": {
           "answer": "no",
-          "note": "Only your usual requests to the model."
+          "note": "Sends requests only to the connected model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each time the model looks something up is an extra request."
+          "note": "Each lookup by the model is an additional request."
         },
         "data": {
           "answer": "yes",
-          "note": "Saves its settings for an entry in your lorebook."
+          "note": "Saves entry settings in the lorebook."
         },
         "tools": {
           "answer": "yes",
-          "note": "Looking up lorebook entries."
+          "note": "Looks up lorebook entries."
         },
         "code": "no",
         "plugin": "no"
@@ -2679,15 +2663,15 @@
         "version": "9.6.1",
         "network": {
           "answer": "yes",
-          "note": "Parts of your chat go to the model you choose for writing memories."
+          "note": "Sends parts of the chat to the model selected for memories."
         },
         "cost": {
           "answer": "depends",
-          "note": "Each memory is an extra request."
+          "note": "Each memory is an additional request to the model."
         },
         "data": {
           "answer": "yes",
-          "note": "Writes lorebook entries and can hide messages that are already part of a memory."
+          "note": "Creates lorebook entries and can hide messages that are part of a memory."
         },
         "tools": "no",
         "code": "no",
@@ -2736,7 +2720,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Settings for one chat are saved in it."
+          "note": "Saves chat-specific settings in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2762,7 +2746,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Settings for one chat are saved in it."
+          "note": "Saves chat-specific settings in the chat."
         },
         "tools": "no",
         "code": "no",
@@ -2789,7 +2773,7 @@
         "cost": "no",
         "data": {
           "answer": "yes",
-          "note": "Saves the order in your lorebooks."
+          "note": "Saves the order in the lorebooks."
         },
         "tools": "no",
         "code": "no",
@@ -2837,7 +2821,7 @@
         "cost": "no",
         "data": {
           "answer": "no",
-          "note": "It saves a list of its own. Your chats are not changed."
+          "note": "Saves a separate list of chats."
         },
         "tools": "no",
         "code": "no",
@@ -2862,7 +2846,7 @@
         "cost": "no",
         "data": {
           "answer": "yes",
-          "note": "Saves and deletes the portraits you add."
+          "note": "Saves and deletes added portraits."
         },
         "tools": "no",
         "code": "no",
@@ -2887,7 +2871,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "You can rename and delete chats with it."
+          "note": "Can rename and delete chats."
         },
         "tools": "no",
         "code": "no",
@@ -2916,15 +2900,15 @@
         "rename",
         "display name"
       ],
-      "about": "Gives characters and personas a second name. A card can keep its long name, while your chat and the prompt use a short one. A nickname can be for everywhere, or for one chat only.",
+      "about": "Adds nicknames for characters and personas that replace their name in the chat and the prompt. Nicknames can apply globally or to a single chat.",
       "steps": [
-        "Expand **Nicknames** in the Extensions panel and choose where nicknames are used. Everything is off at first.",
-        "Open a character or your persona and enter a nickname.",
-        "For one chat only, write `/nickname-char for=chat Bob`."
+        "Expand **Nicknames** in the Extensions panel and select where nicknames are used. All options are off by default.",
+        "Open a character or persona and enter a nickname.",
+        "To set a nickname for the current chat, send `/nickname-char for=chat Bob`."
       ],
       "notes": [
-        "It needs the experimental macro engine.",
-        "`{{charFull}}` and `{{userFull}}` always give the real name."
+        "Requires the experimental macro engine.",
+        "`{{charFull}}` and `{{userFull}}` return the original name."
       ],
       "commands": [
         "/nickname-user",
@@ -2937,7 +2921,7 @@
         "cost": "no",
         "data": {
           "answer": "depends",
-          "note": "Nicknames for one chat are saved in it. With V3 compatibility on, the nickname is also saved in the character card."
+          "note": "Saves chat nicknames in the chat. With V3 compatibility enabled, nicknames are also saved in the character card."
         },
         "tools": "no",
         "code": "no",
@@ -2959,7 +2943,7 @@
         "version": "3.0.6",
         "network": {
           "answer": "yes",
-          "note": "Connects to Intiface Central, usually on your own computer. Text in the chat can control your device."
+          "note": "Connects to Intiface Central, which usually runs locally. Text in the chat can control devices."
         },
         "tools": "no",
         "code": "no",
@@ -2984,15 +2968,15 @@
         "version": "1.3.3",
         "network": {
           "answer": "depends",
-          "note": "Only if you reroll a message or turn on automatic retries."
+          "note": "Rerolls and automatic retries send requests to the model."
         },
         "cost": {
           "answer": "depends",
-          "note": "Rerolls and retries are extra requests."
+          "note": "Rerolls and retries are additional requests."
         },
         "data": {
           "answer": "yes",
-          "note": "Saves stars and notes in your chat and can delete swipes."
+          "note": "Saves stars and notes in the chat and can delete swipes."
         },
         "tools": "no",
         "code": "no",

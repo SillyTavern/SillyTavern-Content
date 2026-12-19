@@ -13,15 +13,15 @@
     "version": "0.1.1",
     "network": {
       "answer": "yes",
-      "note": "Your chat goes to the model you choose."
+      "note": "Sends the chat to the selected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Saves the tracked values in your chat."
+      "note": "Saves tracked values in the chat."
     },
     "tools": "no",
     "code": "no",

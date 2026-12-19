@@ -8,27 +8,27 @@
     "voice changer",
     "rvc-python"
   ],
-  "about": "Changes the voice of Text to Speech into another one, for example one you trained yourself. Text to Speech makes the sound first, then your own voice server turns it into the voice you chose.",
+  "about": "Converts the voice of Text to Speech with an RVC model. Requires a separate voice server.",
   "steps": [
-    "Set up Text to Speech and make sure it works.",
+    "Configure Text to Speech.",
     "Start an rvc-python server.",
-    "Expand **RVC**, choose **rvc-python**, and enter its address.",
-    "Upload a voice, choose it for a character, and press **Apply**."
+    "Expand **RVC**, select **rvc-python** and enter the server address.",
+    "Upload a voice, select it for a character and click **Apply**."
   ],
   "notes": [
-    "The System voices of Text to Speech do not work with it.",
-    "The voice server needs `ffmpeg`."
+    "System voices of Text to Speech are not supported.",
+    "The voice server requires `ffmpeg`."
   ],
   "touches": {
     "stated_by": "list",
     "version": "0.1.0",
     "network": {
       "answer": "yes",
-      "note": "The spoken replies go to the voice server you enter."
+      "note": "Sends the generated speech to the configured voice server."
     },
     "cost": {
       "answer": "no",
-      "note": "You run the voice server yourself."
+      "note": "Requires a self-hosted voice server."
     },
     "data": "no",
     "tools": "no",

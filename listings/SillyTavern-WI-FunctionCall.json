@@ -11,19 +11,19 @@
     "version": "1.0.0",
     "network": {
       "answer": "no",
-      "note": "Only your usual requests to the model."
+      "note": "Sends requests only to the connected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each time the model looks something up is an extra request."
+      "note": "Each lookup by the model is an additional request."
     },
     "data": {
       "answer": "yes",
-      "note": "Saves its settings for an entry in your lorebook."
+      "note": "Saves entry settings in the lorebook."
     },
     "tools": {
       "answer": "yes",
-      "note": "Looking up lorebook entries."
+      "note": "Looks up lorebook entries."
     },
     "code": "no",
     "plugin": "no"

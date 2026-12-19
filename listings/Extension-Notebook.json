@@ -11,13 +11,13 @@
     "remember",
     "editor"
   ],
-  "about": "A place for your own notes inside SillyTavern, with headings, lists and colors. Use it for plans, ideas, or things to remember about a story. The model does not see them.",
+  "about": "Adds a notebook with formatted notes. Notes are not sent to the model.",
   "steps": [
-    "Choose **Open Notebook** in the wand menu.",
-    "Create a note and start writing."
+    "Select **Open Notebook** in the wand menu.",
+    "Create a note."
   ],
   "notes": [
-    "The notes are the same in all chats."
+    "Notes are shared between all chats."
   ],
   "commands": [
     "/notebook"
@@ -29,7 +29,7 @@
     "cost": "no",
     "data": {
       "answer": "no",
-      "note": "The notes are saved in your settings."
+      "note": "Saves notes in the settings."
     },
     "tools": "no",
     "code": "no",

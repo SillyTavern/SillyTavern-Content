@@ -11,11 +11,11 @@
     "version": "0.3.0",
     "network": {
       "answer": "yes",
-      "note": "Your idea, and the characters and lorebooks you select, go to the model you choose."
+      "note": "Sends your input and the selected characters and lorebooks to the selected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",

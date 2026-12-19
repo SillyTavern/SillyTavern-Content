@@ -10,15 +10,15 @@
     "beep",
     "game"
   ],
-  "about": "Writes messages letter by letter with a short sound for each one, like in old video games. Every character can have their own speed and sound.",
+  "about": "Displays messages letter by letter and plays a sound for each one. Speed and sound can be set per character.",
   "steps": [
-    "Expand **Blip** in the Extensions panel and check the first box to turn it on.",
-    "Choose a character, then set the text speed.",
-    "Choose a generated sound, or a sound file from your assets."
+    "Expand **Blip** in the Extensions panel and check the first box to enable it.",
+    "Select a character and set the text speed.",
+    "Select a generated sound or a sound file from the assets."
   ],
   "notes": [
-    "A character without settings has no animation, unless you set a default.",
-    "Press the stop button to show the whole message at once."
+    "Characters without settings are not animated unless a default is set.",
+    "The stop button shows the whole message."
   ],
   "touches": {
     "stated_by": "list",

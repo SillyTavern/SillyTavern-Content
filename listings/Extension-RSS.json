@@ -10,14 +10,14 @@
     "feed",
     "articles"
   ],
-  "about": "Gets the newest headlines from news feeds you choose. Use a command to put them into a prompt, or let the model look at the news itself.",
+  "about": "Loads headlines from RSS feeds. They can be added to prompts with a command, or requested by the model.",
   "steps": [
     "Set `enableCorsProxy` to `true` in `config.yaml` and restart SillyTavern.",
-    "Expand **RSS** in the Extensions panel, empty the proxy field, and add your feeds, one in each line.",
-    "Write `/news count=5 | /echo` and send it."
+    "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
+    "Send `/news count=5 | /echo`."
   ],
   "notes": [
-    "Out of the box, feeds load through a public server of somebody else. With your own proxy, they do not."
+    "The default proxy is a public third-party server."
   ],
   "commands": [
     "/news"
@@ -27,13 +27,13 @@
     "version": "1.0.0",
     "network": {
       "answer": "yes",
-      "note": "Loads your feeds through the proxy in the settings. At first, this is a public one."
+      "note": "Loads feeds through the configured proxy. The default is a public third-party server."
     },
     "cost": "no",
     "data": "no",
     "tools": {
       "answer": "depends",
-      "note": "Reading the news, if you turn it on."
+      "note": "Optional tool for reading the news."
     },
     "code": "no",
     "plugin": "no"

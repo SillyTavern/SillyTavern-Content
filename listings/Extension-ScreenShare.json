@@ -11,27 +11,27 @@
     "screenshot",
     "see"
   ],
-  "about": "Adds a picture of your screen to each message, so the character can see what you do. It only works with models that can see pictures.",
+  "about": "Adds a screenshot of the shared screen to each message. Requires a model with vision support.",
   "steps": [
-    "Connect to a Chat Completion model that can see pictures, and turn on sending inline images.",
-    "Choose **Screen Share** in the wand menu. Your browser asks what to share.",
-    "Write a message.",
-    "Choose **Stop Screen Share** when you are done."
+    "Connect to a Chat Completion model with vision support and enable inline images.",
+    "Select **Screen Share** in the wand menu and choose what to share.",
+    "Send a message.",
+    "Select **Stop Screen Share** to stop."
   ],
   "notes": [
-    "Share one window instead of the whole screen, so private things stay private.",
-    "Changing the chat also stops it. The pictures are not saved."
+    "Everything visible in the shared area is sent to the model.",
+    "Switching chats stops sharing. Screenshots are not saved."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
     "network": {
       "answer": "yes",
-      "note": "A picture of what you share goes to your model with each message."
+      "note": "Sends a screenshot to the connected model with each message."
     },
     "cost": {
       "answer": "depends",
-      "note": "Pictures can make a request more expensive."
+      "note": "Images can increase the cost of requests."
     },
     "data": "no",
     "tools": "no",

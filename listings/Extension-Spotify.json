@@ -12,31 +12,31 @@
     "playlist",
     "now playing"
   ],
-  "about": "Tells the model which song you are listening to on Spotify, so a character can react to it. The model can also search songs, play them, or read your playlists, if you allow it.",
+  "about": "Adds the currently playing Spotify song to the prompt. Optional function tools let the model search, play songs and read playlists.",
   "steps": [
-    "Create an app in the Spotify developer dashboard. The README explains which address to enter there.",
-    "Copy its **Client ID** into the Spotify settings in the Extensions panel.",
-    "Press **Authenticate** and sign in to Spotify.",
-    "Play a song and write a message."
+    "Create an app in the Spotify developer dashboard. The README lists the required redirect address.",
+    "Enter its **Client ID** in the Spotify settings in the Extensions panel.",
+    "Click **Authenticate** and sign in to Spotify.",
+    "Play a song and send a message."
   ],
   "notes": [
-    "You choose each function tool one by one."
+    "Each function tool can be enabled separately."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
     "network": {
       "answer": "yes",
-      "note": "Connects to your Spotify account. The current song becomes part of the prompt."
+      "note": "Connects to your Spotify account. The current song is added to the prompt."
     },
     "cost": {
       "answer": "depends",
-      "note": "Needs your own Spotify account and app."
+      "note": "Requires a Spotify account and a Spotify app."
     },
     "data": "no",
     "tools": {
       "answer": "depends",
-      "note": "Search, play and read playlists. You turn on each one yourself."
+      "note": "Optional tools for searching, playing songs and reading playlists."
     },
     "code": "no",
     "plugin": "no"

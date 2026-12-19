@@ -9,25 +9,22 @@
     "suggestion",
     "comment"
   ],
-  "about": "A small helper below the chat that comments on your story or suggests what could happen next. It uses the HypeBot model of NovelAI.",
+  "about": "Shows comments and story suggestions below the chat. Uses the HypeBot model of NovelAI.",
   "steps": [
-    "Save your NovelAI key in the API settings.",
-    "Expand **HypeBot** in the Extensions panel and turn it on.",
+    "Save a NovelAI key in the API settings.",
+    "Expand **HypeBot** in the Extensions panel and enable it.",
     "Send a message. The comment appears after the reply."
-  ],
-  "notes": [
-    "You can give the bot another name."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
     "network": {
       "answer": "yes",
-      "note": "Recent messages go to NovelAI."
+      "note": "Sends recent messages to NovelAI."
     },
     "cost": {
       "answer": "yes",
-      "note": "Needs a NovelAI subscription."
+      "note": "Requires a NovelAI subscription."
     },
     "data": "no",
     "tools": "no",

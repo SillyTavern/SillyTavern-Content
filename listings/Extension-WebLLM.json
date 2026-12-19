@@ -9,29 +9,29 @@
     "offline",
     "small model"
   ],
-  "about": "Runs a small language model inside your browser, on your own graphics card. Other features use it for small jobs, for example Summarize or Vector Storage. It is not meant as the model for your chats.",
+  "about": "Runs small language models in the browser on your graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
   "steps": [
-    "Expand **WebLLM** in the Extensions panel and choose a model. A small one is a good start.",
-    "Press **Try it out!** and write something. The first time takes a while, because the model is downloaded.",
-    "Choose WebLLM as the source in the feature that should use it."
+    "Expand **WebLLM** in the Extensions panel and select a model.",
+    "Click **Try it out!** and enter a text. The model is downloaded on first use.",
+    "Select WebLLM as the source in another feature."
   ],
   "notes": [
-    "Your browser needs WebGPU.",
-    "A model can take several gigabytes of space and graphics memory."
+    "Requires a browser with WebGPU.",
+    "Models can use several gigabytes of disk space and graphics memory."
   ],
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
     "network": {
       "answer": "depends",
-      "note": "It only downloads the model you choose. Your text stays in the browser."
+      "note": "Downloads the selected model. Text is processed in the browser."
     },
     "cost": "no",
     "data": "no",
     "tools": "no",
     "code": {
       "answer": "yes",
-      "note": "A part that runs the model is downloaded from GitHub together with it."
+      "note": "Downloads the library that runs the model from GitHub."
     },
     "plugin": "no"
   }

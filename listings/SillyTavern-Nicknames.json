@@ -12,15 +12,15 @@
     "rename",
     "display name"
   ],
-  "about": "Gives characters and personas a second name. A card can keep its long name, while your chat and the prompt use a short one. A nickname can be for everywhere, or for one chat only.",
+  "about": "Adds nicknames for characters and personas that replace their name in the chat and the prompt. Nicknames can apply globally or to a single chat.",
   "steps": [
-    "Expand **Nicknames** in the Extensions panel and choose where nicknames are used. Everything is off at first.",
-    "Open a character or your persona and enter a nickname.",
-    "For one chat only, write `/nickname-char for=chat Bob`."
+    "Expand **Nicknames** in the Extensions panel and select where nicknames are used. All options are off by default.",
+    "Open a character or persona and enter a nickname.",
+    "To set a nickname for the current chat, send `/nickname-char for=chat Bob`."
   ],
   "notes": [
-    "It needs the experimental macro engine.",
-    "`{{charFull}}` and `{{userFull}}` always give the real name."
+    "Requires the experimental macro engine.",
+    "`{{charFull}}` and `{{userFull}}` return the original name."
   ],
   "commands": [
     "/nickname-user",
@@ -33,7 +33,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "Nicknames for one chat are saved in it. With V3 compatibility on, the nickname is also saved in the character card."
+      "note": "Saves chat nicknames in the chat. With V3 compatibility enabled, nicknames are also saved in the character card."
     },
     "tools": "no",
     "code": "no",

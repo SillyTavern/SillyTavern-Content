@@ -14,11 +14,11 @@
     "tools": "no",
     "code": {
       "answer": "yes",
-      "note": "Themes can contain their own code."
+      "note": "Themes can contain code."
     },
     "plugin": {
       "answer": "depends",
-      "note": "Only to install themes from inside SillyTavern."
+      "note": "Required to install themes from SillyTavern."
     }
   }
 }

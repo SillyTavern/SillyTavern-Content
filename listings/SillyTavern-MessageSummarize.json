@@ -13,11 +13,11 @@
     "version": "1.3.29",
     "network": {
       "answer": "depends",
-      "note": "Your messages go to the model you choose for summaries."
+      "note": "Sends messages to the model selected for summaries."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",

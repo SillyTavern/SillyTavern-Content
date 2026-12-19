@@ -8,7 +8,7 @@
     "version": "3.0.6",
     "network": {
       "answer": "yes",
-      "note": "Connects to Intiface Central, usually on your own computer. Text in the chat can control your device."
+      "note": "Connects to Intiface Central, which usually runs locally. Text in the chat can control devices."
     },
     "tools": "no",
     "code": "no",

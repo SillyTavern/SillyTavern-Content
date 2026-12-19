@@ -10,10 +10,9 @@
     "fullscreen",
     "syntax"
   ],
-  "about": "Replaces the large text window with a real editor. It has line numbers, highlights what belongs together, and makes long texts easier to handle.",
+  "about": "Replaces the expanded text editor with a code editor that has line numbers and syntax highlighting.",
   "steps": [
-    "Press the expand button of a large text field, for example next to the description of a character.",
-    "Write in the new editor. Your text goes back into the field."
+    "Click the expand button of a large text field, for example the character description."
   ],
   "touches": {
     "stated_by": "list",

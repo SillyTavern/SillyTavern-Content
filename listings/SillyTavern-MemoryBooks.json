@@ -13,15 +13,15 @@
     "version": "9.6.1",
     "network": {
       "answer": "yes",
-      "note": "Parts of your chat go to the model you choose for writing memories."
+      "note": "Sends parts of the chat to the model selected for memories."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each memory is an extra request."
+      "note": "Each memory is an additional request to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Writes lorebook entries and can hide messages that are already part of a memory."
+      "note": "Creates lorebook entries and can hide messages that are part of a memory."
     },
     "tools": "no",
     "code": "no",

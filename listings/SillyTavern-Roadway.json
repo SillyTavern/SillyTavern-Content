@@ -12,15 +12,15 @@
     "version": "0.4.0",
     "network": {
       "answer": "yes",
-      "note": "Your chat goes to the model you choose."
+      "note": "Sends the chat to the selected model."
     },
     "cost": {
       "answer": "depends",
-      "note": "Each one is an extra request. It costs what your model costs."
+      "note": "Sends additional requests to the model."
     },
     "data": {
       "answer": "yes",
-      "note": "Adds the suggestions to your chat."
+      "note": "Adds suggestions to the chat."
     },
     "tools": "no",
     "code": "no",

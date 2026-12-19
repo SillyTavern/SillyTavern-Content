@@ -18,20 +18,19 @@ You wrote the extension, and we wrote the page? Please correct it. Nobody knows 
   "icon": "fa-dice",
   "cover": "covers/AwesomeDice.webp",
   "keywords": ["dnd", "d20", "random"],
-  "about": "Rolls dice in your chat. You can roll yourself, or let the model ask for a roll.",
+  "about": "Rolls standard dice or a custom formula. The model can also request rolls.",
   "steps": [
-    "Choose **Roll Dice** in the wand menu.",
-    "Or write `/roll 1d20` and send it."
+    "Select **Roll Dice** in the wand menu and choose a die, or send `/roll 1d20`."
   ],
-  "notes": ["The model does not see rolls you make yourself."],
+  "notes": ["Manual rolls are not sent to the model."],
   "commands": ["/roll"],
   "touches": {
     "stated_by": "author",
     "version": "2.0.0",
     "network": "no",
     "cost": "no",
-    "data": { "answer": "yes", "note": "Writes the result into your chat." },
-    "tools": { "answer": "depends", "note": "Rolling dice, if you turn it on." },
+    "data": { "answer": "yes", "note": "Adds the result to the chat." },
+    "tools": { "answer": "depends", "note": "Optional tool for rolling dice." },
     "code": "no",
     "plugin": "no"
   },
@@ -43,6 +42,8 @@ You wrote the extension, and we wrote the page? Please correct it. Nobody knows 
 
 Every field is optional. Texts can use `**bold**` and `` `code` ``, and nothing else.
 
+The texts are part of the interface of SillyTavern. Write them short, neutral and factual: say what the extension does, without advertising and without talking to the reader.
+
 | Field | What to write |
 | --- | --- |
 | `tags` | Keys from [`tags.json`](../tags.json). Two or three for what it is for, and all that fit for what it adds or uses. |
@@ -51,9 +52,9 @@ Every field is optional. Texts can use `**bold**` and `` `code` ``, and nothing 
 | `cover_fit` | `"contain"` if the whole picture has to be visible, for example for a logo. |
 | `images` | Up to 10 more pictures, each with `src` and a `caption` that says what it shows. |
 | `keywords` | Other words people may search for. |
-| `about` | What it does, and why somebody wants it. A few short sentences. |
-| `steps` | The shortest way to see it work. Use the names of the buttons as they are on the screen. |
-| `notes` | What people should know, such as requirements or limits. |
+| `about` | What it does. One to three short sentences. |
+| `steps` | The shortest way to use it. Use the names of the buttons as they are on the screen. |
+| `notes` | Requirements and limits. |
 | `commands` | Slash commands that it adds. |
 | `docs` | The address of its documentation, if it has more than the README. |
 | `touches` | What it does beyond its own settings. See below. |

@@ -9,11 +9,11 @@
     "group chat",
     "write as"
   ],
-  "about": "Adds a button to each member of a group. It puts the start of a `/sendas` command for this character into the message field, so you can write a message in their name.",
+  "about": "Adds a button to each group member that inserts a `/sendas` command for this character into the message field.",
   "steps": [
-    "Open a group chat and look at the list of its members.",
-    "Press the quote button of a character.",
-    "Write the message behind the command and send it."
+    "Open a group chat and its member list.",
+    "Click the quote button of a character.",
+    "Enter the message after the command and send it."
   ],
   "touches": {
     "stated_by": "list",

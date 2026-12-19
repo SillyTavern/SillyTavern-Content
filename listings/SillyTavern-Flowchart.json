@@ -14,19 +14,19 @@
     "version": "0.3.0",
     "network": {
       "answer": "depends",
-      "note": "A flow can contact any address you enter."
+      "note": "Flows can send requests to any address."
     },
     "cost": {
       "answer": "depends",
-      "note": "Only if a flow asks a model."
+      "note": "Flows can send requests to a model."
     },
     "data": {
       "answer": "depends",
-      "note": "A flow can change chats, characters and lorebooks."
+      "note": "Flows can change chats, characters and lorebooks."
     },
     "code": {
       "answer": "depends",
-      "note": "A flow can run its own JavaScript. Check flows from other people first."
+      "note": "Flows can run JavaScript. Check flows from other people before using them."
     },
     "plugin": "no"
   }

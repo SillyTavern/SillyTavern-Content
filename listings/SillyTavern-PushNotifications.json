@@ -9,14 +9,14 @@
     "notify",
     "background"
   ],
-  "about": "Your browser shows a notification when a reply arrives while you look at something else. Press it to come back to the chat.",
+  "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
   "steps": [
-    "Allow notifications when your browser asks.",
+    "Allow notifications in the browser.",
     "Send a message and switch to another window."
   ],
   "notes": [
-    "If nothing appears, check the notification settings of your browser and your system.",
-    "Browsers only allow this on `localhost` or over HTTPS."
+    "Notifications must be allowed in the browser and the operating system.",
+    "Requires `localhost` or HTTPS."
   ],
   "touches": {
     "stated_by": "list",

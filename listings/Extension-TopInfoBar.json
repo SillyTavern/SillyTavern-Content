@@ -11,11 +11,10 @@
     "sidebar",
     "switch chat"
   ],
-  "about": "Puts a bar above the chat with its name and buttons for what you do most: switch chats, search in the chat, start a new one, rename, delete or close it. It can also show a list of your chats at the side.",
+  "about": "Adds a bar above the chat with the chat name and buttons to switch, search, create, rename, delete and close chats. A chat list can be shown in a sidebar.",
   "steps": [
-    "Open a chat. The bar is at the top.",
-    "Press the name to switch to another chat.",
-    "Press the search button to find a word in this chat."
+    "Open a chat. The bar is shown at the top.",
+    "Click the chat name to switch to another chat."
   ],
   "touches": {
     "stated_by": "list",
@@ -24,7 +23,7 @@
     "cost": "no",
     "data": {
       "answer": "depends",
-      "note": "Its buttons can rename and delete chats."
+      "note": "Can rename and delete chats."
     },
     "tools": "no",
     "code": "no",

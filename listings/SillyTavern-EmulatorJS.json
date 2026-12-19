@@ -1,0 +1,52 @@
+{
+  "tags": [
+    "games",
+    "wand-menu",
+    "own-requests"
+  ],
+  "icon": "fa-gamepad",
+  "cover": "covers/SillyTavern-EmulatorJS.webp",
+  "cover_fit": "contain",
+  "keywords": [
+    "console",
+    "retro",
+    "rom",
+    "nintendo",
+    "sega",
+    "playstation"
+  ],
+  "about": "Runs retro console games in the chat. With a vision model, the character can comment on the game.",
+  "steps": [
+    "Expand **EmulatorJS** in the Extensions panel and click **Add ROM file**.",
+    "Select a game file and enter its name and console.",
+    "Click **Play**.",
+    "For comments, set an interval before starting the game from a character chat."
+  ],
+  "notes": [
+    "Games are not included. Some consoles require a BIOS file.",
+    "Comments are paused while you type or use another window."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "4.2.2",
+    "network": {
+      "answer": "yes",
+      "note": "Checks emulatorjs.org for updates. With comments enabled, sends screenshots of the game to the model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Each comment is an additional request to the model."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "Adds comments to the chat."
+    },
+    "tools": "no",
+    "code": {
+      "answer": "depends",
+      "note": "Includes the emulators. Missing ones are downloaded from emulatorjs.org."
+    },
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/emulatorjs/"
+}

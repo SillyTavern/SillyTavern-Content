@@ -1,0 +1,40 @@
+{
+  "tags": [
+    "scripting",
+    "commands"
+  ],
+  "icon": "fa-bolt",
+  "keywords": [
+    "trigger",
+    "automation",
+    "listener",
+    "when"
+  ],
+  "about": "Runs STscript when an event occurs, for example when a chat is opened or a reply is received.",
+  "steps": [
+    "Send `/event-on event=CHAT_CHANGED {: /var arg0 | /echo :}`.",
+    "Open another chat to show its name.",
+    "To remove the listener, use `/event-off` with the number returned by `/event-on`."
+  ],
+  "notes": [
+    "Listeners are removed when the page is reloaded. An automatic Quick Reply can add them again."
+  ],
+  "commands": [
+    "/event-on",
+    "/event-once",
+    "/event-off"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Depends on the script."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

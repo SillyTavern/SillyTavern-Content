@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "audio",
+    "scenes",
+    "commands"
+  ],
+  "icon": "fa-music",
+  "keywords": [
+    "bgm",
+    "soundtrack",
+    "ambience"
+  ],
+  "about": "Plays background music and ambient sounds in chats. Music can follow the expression of the character, and ambient sounds can follow the chat background.",
+  "steps": [
+    "Open **Download Assets** in the Extensions panel and download music and ambient sounds.",
+    "Expand **Dynamic Audio** and check **Enabled**.",
+    "Unmute the music and set the volume."
+  ],
+  "notes": [
+    "Expression-based music requires Character Expressions and music files in the `bgm` folder of the character.",
+    "The cooldown limits how often the music changes."
+  ],
+  "commands": [
+    "/music",
+    "/ambient"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/dynamic-audio/"
+}

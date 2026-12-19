@@ -1,0 +1,22 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "changes-prompt",
+    "world-info"
+  ],
+  "icon": "fa-arrow-down-wide-short",
+  "touches": {
+    "stated_by": "list",
+    "version": "2.2.4",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Saves the order in the lorebooks."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

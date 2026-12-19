@@ -46,6 +46,15 @@ def check_picture(path, problem):
     return full_path
 
 
+def check_former_urls(extension, problem):
+    """Old addresses let SillyTavern recognize copies from before a repository was moved or renamed."""
+    urls = extension.get("former_urls", [])
+    if not isinstance(urls, list) or len(urls) > 10 or not all(is_text(x, 2000) and x.startswith("https://") for x in urls):
+        problem("'former_urls' has to be a list with up to 10 addresses that start with https://")
+    elif extension["url"] in urls:
+        problem("'former_urls' must not have the current address")
+
+
 def check_touches(touches, problem):
     if not isinstance(touches, dict):
         return problem("'touches' has to be an object")
@@ -115,6 +124,7 @@ def build():
     files = {x[:-len(".json")] for x in os.listdir(LISTINGS_FOLDER) if x.endswith(".json")}
     for extension in load(EXTENSIONS_FILE):
         entry = dict(extension)
+        check_former_urls(extension, lambda text, name=extension["id"]: problems.append(f"{EXTENSIONS_FILE}, {name}: {text}"))
         if extension["id"] in files:
             files.remove(extension["id"])
             path = f"{LISTINGS_FOLDER}/{extension['id']}.json"

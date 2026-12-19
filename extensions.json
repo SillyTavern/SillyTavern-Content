@@ -501,5 +501,12 @@
         "name": "Intiface Central for SillyTavern",
         "description": "Connects SillyTavern to Intiface Central for manual and chat-driven control of compatible devices.",
         "url": "https://github.com/Enclave0775/Intiface_Central-Sillytavern-plugin"
+    },
+    {
+        "id": "yantai-echoes",
+        "type": "extension",
+        "name": "Echoes — Swipe Manager",
+        "description": "Invisible-until-needed swipe manager: preview and reroll earlier messages non-destructively, star/note favorites chat-wide, soft-hide or purge unwanted swipes, branch from any swipe, and optionally auto-retry empty or truncated replies.",
+        "url": "https://github.com/ayan-atelier/yantai-echoes"
     }
 ]

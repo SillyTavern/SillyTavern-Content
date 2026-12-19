@@ -10,10 +10,7 @@
     "version": "1.0.1",
     "network": "no",
     "cost": "no",
-    "data": {
-      "answer": "no",
-      "note": "Saves a separate list of chats."
-    },
+    "data": "no",
     "tools": "no",
     "code": "no",
     "plugin": "no"

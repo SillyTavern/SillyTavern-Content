@@ -11,7 +11,7 @@
     "remember",
     "editor"
   ],
-  "about": "Adds a notebook with formatted notes. Notes are not sent to the model.",
+  "about": "Adds a notebook with formatted notes.",
   "steps": [
     "Select **Open Notebook** in the wand menu.",
     "Create a note."
@@ -27,10 +27,7 @@
     "version": "1.0.0",
     "network": "no",
     "cost": "no",
-    "data": {
-      "answer": "no",
-      "note": "Saves notes in the settings."
-    },
+    "data": "no",
     "tools": "no",
     "code": "no",
     "plugin": "no"

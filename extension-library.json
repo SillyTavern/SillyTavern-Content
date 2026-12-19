@@ -322,7 +322,7 @@
       ],
       "about": "Adds greetings to characters that are used only in group chats. The greeting is selected randomly or manually when a group chat starts.",
       "steps": [
-        "Open a character and click the new button next to **Alt. Greetings**.",
+        "Open a character and click **Open group greetings menu** next to **Alt. Greetings**.",
         "Add a greeting.",
         "Set whether it is selected randomly or manually.",
         "Start a new group chat with this character."
@@ -365,7 +365,7 @@
       ],
       "about": "Compares all characters and groups similar ones.",
       "steps": [
-        "Click the new button next to the search bar in the character list.",
+        "Click **Find similar characters** next to the search bar in the character list.",
         "Set the similarity threshold. Higher values find fewer, closer matches.",
         "Click **Calculate**, then **View** to open a character."
       ],
@@ -519,14 +519,11 @@
         "automatic",
         "wait"
       ],
-      "about": "Generates a message from the character after a period without user input. The delay, number of messages and prompt can be configured.",
+      "about": "Generates a message from the character after a period of inactivity. The delay, number of messages and prompt can be configured.",
       "steps": [
         "Expand the Idle settings in the Extensions panel.",
         "Set the **Idle Timer** and the **Idle Prompt Count**.",
         "Check **Enabled**."
-      ],
-      "notes": [
-        "Each idle message is a request to the model, even while you are away."
       ],
       "commands": [
         "/idle"
@@ -540,7 +537,7 @@
         },
         "cost": {
           "answer": "depends",
-          "note": "Sends additional requests to the model."
+          "note": "Each idle message is an additional request to the model."
         },
         "data": {
           "answer": "yes",
@@ -583,7 +580,7 @@
         "version": "1.1.0",
         "network": {
           "answer": "depends",
-          "note": "Sends recordings to the selected source. Browser may use a service of the browser vendor. KoboldCpp can run locally."
+          "note": "Sends recordings to the selected source. The **Browser** source can use a service of the browser vendor. KoboldCpp can run locally."
         },
         "cost": {
           "answer": "depends",
@@ -673,10 +670,7 @@
           "answer": "yes",
           "note": "Sends the generated speech to the configured voice server."
         },
-        "cost": {
-          "answer": "no",
-          "note": "Requires a self-hosted voice server."
-        },
+        "cost": "no",
         "data": "no",
         "tools": "no",
         "code": "no",
@@ -1173,7 +1167,7 @@
         "keep alive",
         "sleep"
       ],
-      "about": "Plays a silent audio file that prevents browsers from suspending SillyTavern in the background, for example during long replies.",
+      "about": "Plays silent audio to keep the browser tab active in the background, for example during long replies.",
       "steps": [
         "Expand **Silence Player** in the Extensions panel and click play."
       ],
@@ -1213,7 +1207,7 @@
         "JavaScript code must end with `return` to show a result."
       ],
       "notes": [
-        "Check the code before running it, especially if it was written by a model."
+        "Check the code before running it."
       ],
       "touches": {
         "stated_by": "list",
@@ -1253,11 +1247,10 @@
       ],
       "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
       "steps": [
-        "Allow notifications in the browser.",
+        "Allow notifications in the browser and the operating system.",
         "Send a message and switch to another window."
       ],
       "notes": [
-        "Notifications must be allowed in the browser and the operating system.",
         "Requires `localhost` or HTTPS."
       ],
       "touches": {
@@ -1359,7 +1352,7 @@
         "remember",
         "editor"
       ],
-      "about": "Adds a notebook with formatted notes. Notes are not sent to the model.",
+      "about": "Adds a notebook with formatted notes.",
       "steps": [
         "Select **Open Notebook** in the wand menu.",
         "Create a note."
@@ -1375,10 +1368,7 @@
         "version": "1.0.0",
         "network": "no",
         "cost": "no",
-        "data": {
-          "answer": "no",
-          "note": "Saves notes in the settings."
-        },
+        "data": "no",
         "tools": "no",
         "code": "no",
         "plugin": "no"
@@ -1409,7 +1399,7 @@
         "Select a color and make a move."
       ],
       "notes": [
-        "Models can attempt illegal moves. Larger models play better."
+        "Models can attempt illegal moves."
       ],
       "touches": {
         "stated_by": "list",
@@ -1461,7 +1451,7 @@
       ],
       "notes": [
         "Everything visible in the shared area is sent to the model.",
-        "Switching chats stops sharing. Screenshots are not saved."
+        "Switching chats stops sharing."
       ],
       "touches": {
         "stated_by": "list",
@@ -1579,7 +1569,7 @@
         "offline",
         "small model"
       ],
-      "about": "Runs small language models in the browser on your graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
+      "about": "Runs small language models in the browser, using the graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
       "steps": [
         "Expand **WebLLM** in the Extensions panel and select a model.",
         "Click **Try it out!** and enter a text. The model is downloaded on first use.",
@@ -1720,9 +1710,6 @@
         "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
         "Send `/news count=5 | /echo`."
       ],
-      "notes": [
-        "The default proxy is a public third-party server."
-      ],
       "commands": [
         "/news"
       ],
@@ -1798,7 +1785,7 @@
         "hidden",
         "debug"
       ],
-      "about": "Shows the prompt injections added with `/inject` in a list where they can be viewed, edited, added and deleted.",
+      "about": "Lists the prompt injections created with `/inject`. Injections can be viewed, edited, added and deleted.",
       "steps": [
         "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
         "Click the counter above the chat."
@@ -1920,7 +1907,7 @@
         "Set the number of messages. The default is 10."
       ],
       "notes": [
-        "The model has no access to older messages. Summarize or Vector Storage can add them to the prompt.",
+        "The model has no access to older messages, except through extensions such as Summarize or Vector Storage.",
         "Example messages and injected texts are not counted."
       ],
       "commands": [
@@ -1958,7 +1945,7 @@
         "dummy text",
         "test"
       ],
-      "about": "Generates placeholder text of any length, for example to test scripts, themes or prompt lengths.",
+      "about": "Generates placeholder text of any length.",
       "steps": [
         "Send `/lorem units=s count=3 | /echo` to generate three sentences."
       ],
@@ -2183,7 +2170,7 @@
         "version": "0.3.0",
         "network": {
           "answer": "yes",
-          "note": "Sends your input and the selected characters and lorebooks to the selected model."
+          "note": "Sends the input and the selected characters and lorebooks to the selected model."
         },
         "cost": {
           "answer": "depends",
@@ -2300,7 +2287,7 @@
         },
         "code": {
           "answer": "depends",
-          "note": "Flows can run JavaScript. Check flows from other people before using them."
+          "note": "Flows can run JavaScript."
         },
         "plugin": "no"
       }
@@ -2357,7 +2344,7 @@
         "min p",
         "openai-compatible"
       ],
-      "about": "Adds custom sliders for API parameters that SillyTavern does not support. Requires the **Custom (OpenAI-compatible)** source.",
+      "about": "Adds custom sliders for API parameters without a built-in setting. Requires the **Custom (OpenAI-compatible)** source.",
       "steps": [
         "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
         "Expand the Custom Sliders settings and add a slider.",
@@ -2574,10 +2561,7 @@
         "version": "2.1.0",
         "network": "no",
         "cost": "no",
-        "data": {
-          "answer": "no",
-          "note": "Saves pronouns with the persona."
-        },
+        "data": "no",
         "tools": "no",
         "code": "no",
         "plugin": "no"
@@ -2623,10 +2607,7 @@
       "touches": {
         "stated_by": "list",
         "version": "1.0.0",
-        "network": {
-          "answer": "no",
-          "note": "Sends requests only to the connected model."
-        },
+        "network": "no",
         "cost": {
           "answer": "depends",
           "note": "Each lookup by the model is an additional request."
@@ -2819,10 +2800,7 @@
         "version": "1.0.1",
         "network": "no",
         "cost": "no",
-        "data": {
-          "answer": "no",
-          "note": "Saves a separate list of chats."
-        },
+        "data": "no",
         "tools": "no",
         "code": "no",
         "plugin": "no"

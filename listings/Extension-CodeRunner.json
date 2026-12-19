@@ -15,7 +15,7 @@
     "JavaScript code must end with `return` to show a result."
   ],
   "notes": [
-    "Check the code before running it, especially if it was written by a model."
+    "Check the code before running it."
   ],
   "touches": {
     "stated_by": "list",

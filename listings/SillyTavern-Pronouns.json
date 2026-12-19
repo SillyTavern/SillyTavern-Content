@@ -34,10 +34,7 @@
     "version": "2.1.0",
     "network": "no",
     "cost": "no",
-    "data": {
-      "answer": "no",
-      "note": "Saves pronouns with the persona."
-    },
+    "data": "no",
     "tools": "no",
     "code": "no",
     "plugin": "no"

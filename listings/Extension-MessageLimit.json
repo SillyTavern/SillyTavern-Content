@@ -17,7 +17,7 @@
     "Set the number of messages. The default is 10."
   ],
   "notes": [
-    "The model has no access to older messages. Summarize or Vector Storage can add them to the prompt.",
+    "The model has no access to older messages, except through extensions such as Summarize or Vector Storage.",
     "Example messages and injected texts are not counted."
   ],
   "commands": [

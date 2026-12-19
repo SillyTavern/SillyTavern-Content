@@ -10,7 +10,7 @@
     "min p",
     "openai-compatible"
   ],
-  "about": "Adds custom sliders for API parameters that SillyTavern does not support. Requires the **Custom (OpenAI-compatible)** source.",
+  "about": "Adds custom sliders for API parameters without a built-in setting. Requires the **Custom (OpenAI-compatible)** source.",
   "steps": [
     "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
     "Expand the Custom Sliders settings and add a slider.",

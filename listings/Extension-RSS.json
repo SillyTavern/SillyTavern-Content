@@ -16,9 +16,6 @@
     "Expand **RSS** in the Extensions panel, clear the proxy field and add one feed per line.",
     "Send `/news count=5 | /echo`."
   ],
-  "notes": [
-    "The default proxy is a public third-party server."
-  ],
   "commands": [
     "/news"
   ],

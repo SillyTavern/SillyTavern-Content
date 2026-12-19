@@ -26,10 +26,7 @@
       "answer": "yes",
       "note": "Sends the generated speech to the configured voice server."
     },
-    "cost": {
-      "answer": "no",
-      "note": "Requires a self-hosted voice server."
-    },
+    "cost": "no",
     "data": "no",
     "tools": "no",
     "code": "no",

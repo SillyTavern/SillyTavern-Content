@@ -9,7 +9,7 @@
     "dummy text",
     "test"
   ],
-  "about": "Generates placeholder text of any length, for example to test scripts, themes or prompt lengths.",
+  "about": "Generates placeholder text of any length.",
   "steps": [
     "Send `/lorem units=s count=3 | /echo` to generate three sentences."
   ],

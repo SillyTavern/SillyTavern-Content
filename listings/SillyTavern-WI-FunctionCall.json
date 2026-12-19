@@ -9,10 +9,7 @@
   "touches": {
     "stated_by": "list",
     "version": "1.0.0",
-    "network": {
-      "answer": "no",
-      "note": "Sends requests only to the connected model."
-    },
+    "network": "no",
     "cost": {
       "answer": "depends",
       "note": "Each lookup by the model is an additional request."

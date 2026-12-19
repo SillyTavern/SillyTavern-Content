@@ -11,7 +11,7 @@
     "version": "0.3.0",
     "network": {
       "answer": "yes",
-      "note": "Sends your input and the selected characters and lorebooks to the selected model."
+      "note": "Sends the input and the selected characters and lorebooks to the selected model."
     },
     "cost": {
       "answer": "depends",

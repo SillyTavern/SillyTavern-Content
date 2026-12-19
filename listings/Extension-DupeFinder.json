@@ -11,7 +11,7 @@
   ],
   "about": "Compares all characters and groups similar ones.",
   "steps": [
-    "Click the new button next to the search bar in the character list.",
+    "Click **Find similar characters** next to the search bar in the character list.",
     "Set the similarity threshold. Higher values find fewer, closer matches.",
     "Click **Calculate**, then **View** to open a character."
   ],

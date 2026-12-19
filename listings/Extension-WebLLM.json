@@ -9,7 +9,7 @@
     "offline",
     "small model"
   ],
-  "about": "Runs small language models in the browser on your graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
+  "about": "Runs small language models in the browser, using the graphics card. Other features, such as Summarize and Vector Storage, can use them. Not intended as a chat model.",
   "steps": [
     "Expand **WebLLM** in the Extensions panel and select a model.",
     "Click **Try it out!** and enter a text. The model is downloaded on first use.",

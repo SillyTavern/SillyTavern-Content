@@ -11,7 +11,7 @@
     "keep alive",
     "sleep"
   ],
-  "about": "Plays a silent audio file that prevents browsers from suspending SillyTavern in the background, for example during long replies.",
+  "about": "Plays silent audio to keep the browser tab active in the background, for example during long replies.",
   "steps": [
     "Expand **Silence Player** in the Extensions panel and click play."
   ],

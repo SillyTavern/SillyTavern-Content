@@ -20,7 +20,7 @@
   ],
   "notes": [
     "Everything visible in the shared area is sent to the model.",
-    "Switching chats stops sharing. Screenshots are not saved."
+    "Switching chats stops sharing."
   ],
   "touches": {
     "stated_by": "list",

@@ -11,11 +11,10 @@
   ],
   "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
   "steps": [
-    "Allow notifications in the browser.",
+    "Allow notifications in the browser and the operating system.",
     "Send a message and switch to another window."
   ],
   "notes": [
-    "Notifications must be allowed in the browser and the operating system.",
     "Requires `localhost` or HTTPS."
   ],
   "touches": {

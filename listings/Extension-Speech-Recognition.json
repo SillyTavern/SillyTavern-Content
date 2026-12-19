@@ -25,7 +25,7 @@
     "version": "1.1.0",
     "network": {
       "answer": "depends",
-      "note": "Sends recordings to the selected source. Browser may use a service of the browser vendor. KoboldCpp can run locally."
+      "note": "Sends recordings to the selected source. The **Browser** source can use a service of the browser vendor. KoboldCpp can run locally."
     },
     "cost": {
       "answer": "depends",

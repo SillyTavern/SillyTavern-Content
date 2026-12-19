@@ -10,7 +10,7 @@
     "hidden",
     "debug"
   ],
-  "about": "Shows the prompt injections added with `/inject` in a list where they can be viewed, edited, added and deleted.",
+  "about": "Lists the prompt injections created with `/inject`. Injections can be viewed, edited, added and deleted.",
   "steps": [
     "Open a chat and send `/inject id=mood position=chat depth=1 It is raining.`",
     "Click the counter above the chat."

@@ -11,14 +11,11 @@
     "automatic",
     "wait"
   ],
-  "about": "Generates a message from the character after a period without user input. The delay, number of messages and prompt can be configured.",
+  "about": "Generates a message from the character after a period of inactivity. The delay, number of messages and prompt can be configured.",
   "steps": [
     "Expand the Idle settings in the Extensions panel.",
     "Set the **Idle Timer** and the **Idle Prompt Count**.",
     "Check **Enabled**."
-  ],
-  "notes": [
-    "Each idle message is a request to the model, even while you are away."
   ],
   "commands": [
     "/idle"
@@ -32,7 +29,7 @@
     },
     "cost": {
       "answer": "depends",
-      "note": "Sends additional requests to the model."
+      "note": "Each idle message is an additional request to the model."
     },
     "data": {
       "answer": "yes",

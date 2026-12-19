@@ -12,6 +12,8 @@ TAGS_FILE = "tags.json"
 LISTINGS_FOLDER = "listings"
 OUTPUT_FILE = "extension-library.json"
 LIST_NAME = "SillyTavern"
+# Stars and dates, written once a day by .github/workflows/extension-signals.yml
+SIGNALS_PATH = "../signals/signals.json"
 
 QUESTIONS = ("network", "cost", "data", "tools", "code", "plugin")
 ANSWERS = ("yes", "no", "depends")
@@ -127,7 +129,7 @@ def build():
                 problems.append(f"{path}: {error}")
         entries.append(entry)
     problems += [f"{LISTINGS_FOLDER}/{x}.json: there is no extension with this id in {EXTENSIONS_FILE}" for x in sorted(files)]
-    return {"name": LIST_NAME, "tags": tags, "extensions": entries}, problems
+    return {"name": LIST_NAME, "signals": SIGNALS_PATH, "tags": tags, "extensions": entries}, problems
 
 
 def main():

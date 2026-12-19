@@ -659,7 +659,7 @@
     "id": "SillyTavern-VideoAvatar",
     "type": "extension",
     "name": "Animated Character Images",
-    "description": "Upload a video to animate your character and persona images.",
+    "description": "Upload a video to animate your character and persona images. Requires the Video Background Loader extension.",
     "url": "https://github.com/Vibecoder9000/SillyTavern-VideoAvatar"
   }
 ]

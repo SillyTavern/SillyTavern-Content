@@ -308,6 +308,9 @@
       "name": "Group Greetings",
       "description": "Allows setting alternate greetings that are specific to group chats.",
       "url": "https://github.com/SillyTavern/Extension-GroupGreetings",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-GroupGreetings"
+      ],
       "tags": [
         "characters"
       ],
@@ -347,6 +350,9 @@
       "name": "Duplicate Finder",
       "description": "Adds an ability to cluster characters by similarity groups to easily find duplicates.",
       "url": "https://github.com/SillyTavern/Extension-DupeFinder",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-DupeFinder"
+      ],
       "tags": [
         "characters"
       ],
@@ -384,6 +390,9 @@
       "name": "Group SendAs",
       "description": "Adds a button to quickly insert a /sendas command template for the selected group member.",
       "url": "https://github.com/SillyTavern/SillyTavern-GroupSendAs",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-GroupSendAs"
+      ],
       "tags": [
         "guidance",
         "characters"
@@ -976,6 +985,9 @@
       "name": "EmulatorJS",
       "description": "Play retro console games directly in SillyTavern chats.",
       "url": "https://github.com/SillyTavern/SillyTavern-EmulatorJS",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-EmulatorJS"
+      ],
       "tags": [
         "games",
         "wand-menu",
@@ -1152,6 +1164,9 @@
       "name": "Silence Player",
       "description": "Adds a silence audio player to the extensions menu. Can help if the browser tab is being killed in a background.",
       "url": "https://github.com/SillyTavern/Extension-Silence",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-Silence"
+      ],
       "tags": [
         "audio",
         "interface-only"
@@ -1186,6 +1201,9 @@
       "name": "Code Runner",
       "description": "Allows running JavaScript and STscript code from code blocks in chat.",
       "url": "https://github.com/SillyTavern/Extension-CodeRunner",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-CodeRunner"
+      ],
       "tags": [
         "scripting"
       ],
@@ -1227,6 +1245,9 @@
       "name": "Push Notifications",
       "description": "Allows to receive push notifications for incoming chat messages.",
       "url": "https://github.com/SillyTavern/SillyTavern-PushNotifications",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-PushNotifications"
+      ],
       "tags": [
         "chats",
         "connected"
@@ -1263,6 +1284,9 @@
       "name": "Chat Top Bar",
       "description": "Adds a top bar to the chat window with shortcuts to quick actions.",
       "url": "https://github.com/SillyTavern/Extension-TopInfoBar",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-TopInfoBar"
+      ],
       "tags": [
         "chats",
         "appearance",
@@ -1375,6 +1399,9 @@
       "name": "Chess",
       "description": "Play the game of chess with the LLM.",
       "url": "https://github.com/SillyTavern/SillyTavern-Chess",
+      "former_urls": [
+        "https://github.com/Cohee1207/SillyTavern-Chess"
+      ],
       "tags": [
         "games",
         "wand-menu",
@@ -1419,6 +1446,9 @@
       "name": "Screen Share",
       "description": "Provides the screen image for multimodal models when you send a message, toggled via the wand menu.",
       "url": "https://github.com/SillyTavern/Extension-ScreenShare",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ScreenShare"
+      ],
       "tags": [
         "images",
         "connected",
@@ -1465,6 +1495,9 @@
       "name": "Prompt Inspector",
       "description": "Adds an option to inspect and edit output prompts before sending them to the server, toggled via the wand menu.",
       "url": "https://github.com/SillyTavern/Extension-PromptInspector",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-PromptInspector"
+      ],
       "tags": [
         "prompt",
         "changes-prompt",
@@ -1504,6 +1537,9 @@
       "name": "Image Metadata Viewer",
       "description": "View metadata of enlarged images attached to a chat.",
       "url": "https://github.com/SillyTavern/Extension-ImageMetadataViewer",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ImageMetadataViewer"
+      ],
       "tags": [
         "images",
         "interface-only"
@@ -1540,6 +1576,9 @@
       "name": "WebLLM",
       "description": "Provides an interface for extensions to use language models directly in the browser.",
       "url": "https://github.com/SillyTavern/Extension-WebLLM",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-WebLLM"
+      ],
       "tags": [
         "prompt"
       ],
@@ -1616,6 +1655,9 @@
       "name": "Weather",
       "description": "Provides weather information using one of the available weather APIs as a slash command or a function tool.",
       "url": "https://github.com/SillyTavern/Extension-Weather",
+      "former_urls": [
+        "https://github.com/SillyTavern/Extension-Accuweather"
+      ],
       "tool": true,
       "tags": [
         "connected",
@@ -1668,6 +1710,9 @@
       "name": "RSS",
       "description": "Gets the latest news from RSS feeds as a slash command or a function tool.",
       "url": "https://github.com/SillyTavern/Extension-RSS",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-RSS"
+      ],
       "tool": true,
       "tags": [
         "connected",
@@ -1751,6 +1796,9 @@
       "name": "Inject Manager",
       "description": "Adds a floating element that shows the number of script injections in the prompt.",
       "url": "https://github.com/SillyTavern/Extension-InjectManager",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-InjectManager"
+      ],
       "tags": [
         "prompt",
         "changes-prompt"
@@ -1824,6 +1872,9 @@
       "name": "Sampler Commands",
       "description": "Adds slash commands for manipulating sampler parameters.",
       "url": "https://github.com/SillyTavern/Extension-SamplerCommands",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-SamplerCommands"
+      ],
       "tags": [
         "scripting",
         "prompt",
@@ -1862,6 +1913,9 @@
       "name": "Message Limit",
       "description": "Limit the maximum number of chat messages to be sent per prompt.",
       "url": "https://github.com/SillyTavern/Extension-MessageLimit",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-MessageLimit"
+      ],
       "tags": [
         "prompt",
         "commands",
@@ -1906,6 +1960,9 @@
       "name": "Lorem Ipsum",
       "description": "Adds a slash command that generates Lorem Ipsum texts of desired length.",
       "url": "https://github.com/SillyTavern/Extension-LoremIpsum",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-LoremIpsum"
+      ],
       "tags": [
         "scripting",
         "commands"
@@ -1943,6 +2000,9 @@
       "name": "Typing Indicator",
       "description": "Adds a typing indicator to the chat window when character reply is generating.",
       "url": "https://github.com/SillyTavern/Extension-TypingIndicator",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-TypingIndicator"
+      ],
       "tags": [
         "appearance",
         "interface-only"
@@ -2005,6 +2065,9 @@
       "name": "Script Events",
       "description": "Allows setting app event listeners that execute STscript commands. Events are cleared when the SillyTavern page is refreshed or closed.",
       "url": "https://github.com/SillyTavern/Extension-ScriptEvents",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-ScriptEvents"
+      ],
       "tags": [
         "scripting",
         "commands"
@@ -2050,6 +2113,9 @@
       "name": "Message Summarize",
       "description": "Implements automatic summarization on a per-message basis, with extensive customization and configuration profiles.",
       "url": "https://github.com/qvink/SillyTavern-MessageSummarize",
+      "former_urls": [
+        "https://github.com/qvink/qvink_memory"
+      ],
       "tags": [
         "memory",
         "commands",
@@ -2332,6 +2398,9 @@
       "name": "Quick Context Buttons",
       "description": "Adds buttons to quickly set a context size without having to use a slider or type in a number.",
       "url": "https://github.com/SillyTavern/Extension-QuickContextSize",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-QuickContextSize"
+      ],
       "tags": [
         "prompt",
         "commands"
@@ -2370,6 +2439,9 @@
       "name": "Spotify",
       "description": "Provides function tools and information about the currently playing song on Spotify.",
       "url": "https://github.com/SillyTavern/Extension-Spotify",
+      "former_urls": [
+        "https://github.com/Cohee1207/Extension-Spotify"
+      ],
       "tool": true,
       "tags": [
         "audio",
@@ -2479,7 +2551,10 @@
       "type": "extension",
       "name": "Pronouns",
       "description": "Manage your persona's pronouns.",
-      "url": "https://github.com/Wolfsblvt/SillyTavern-Pronouns",
+      "url": "https://github.com/SillyTavern/SillyTavern-Pronouns",
+      "former_urls": [
+        "https://github.com/Wolfsblvt/SillyTavern-Pronouns"
+      ],
       "tags": [
         "characters",
         "commands",
@@ -2572,7 +2647,10 @@
           "answer": "depends",
           "note": "Each time the model looks something up is an extra request."
         },
-        "data": "no",
+        "data": {
+          "answer": "yes",
+          "note": "Saves its settings for an entry in your lorebook."
+        },
         "tools": {
           "answer": "yes",
           "note": "Looking up lorebook entries."
@@ -2822,6 +2900,9 @@
       "name": "Nicknames",
       "description": "Set nicknames for characters and personas, to be used in the character list, chat messages, and prompts.",
       "url": "https://github.com/SillyTavern/SillyTavern-Nicknames",
+      "former_urls": [
+        "https://github.com/Wolfsblvt/SillyTavern-Nicknames"
+      ],
       "tags": [
         "characters",
         "commands",

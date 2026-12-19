@@ -24,6 +24,8 @@ To ensure that all extensions are safe and easy to use, we have a few requiremen
 3. Run a Python script `generate_index_json.py` to regenerate the content index file.
 4. Commit the changes and open a pull request to the upstream `main` branch.
 
+Did the repository of a listed extension move, or get a new name? Change its `url`, and add the old address as `"former_urls": ["https://github.com/OldOwner/OldName"]`. SillyTavern then still recognizes copies that people installed from there.
+
 Example:
 
 ```js

@@ -696,5 +696,12 @@
     "name": "Echoes — Swipe Manager",
     "description": "Invisible-until-needed swipe manager: preview and reroll earlier messages non-destructively, star/note favorites chat-wide, soft-hide or purge unwanted swipes, branch from any swipe, and optionally auto-retry empty or truncated replies.",
     "url": "https://github.com/ayan-atelier/yantai-echoes"
+  },
+  {
+    "id": "MYTURN",
+    "type": "extension",
+    "name": "MYTURN",
+    "description": "Turns the browser tab favicon into a generation status light: a spinner while the LLM replies, and a checkmark (that stays until you return to the tab) when it's your turn.",
+    "url": "https://github.com/Blooshoo/MYTURN"
   }
 ]

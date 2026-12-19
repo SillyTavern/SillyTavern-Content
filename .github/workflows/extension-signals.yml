@@ -26,8 +26,8 @@ jobs:
         # https://github.com/marketplace/actions/create-github-app-token
         uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2
         with:
-          app-id: ${{ vars.ST_BOT_APP_ID }}
-          private-key: ${{ secrets.ST_BOT_PRIVATE_KEY }}
+          app-id: ${{ vars.SIGNALS_APP_ID }}
+          private-key: ${{ secrets.SIGNALS_APP_PRIVATE_KEY }}
           permission-contents: write
 
       - name: Checkout List

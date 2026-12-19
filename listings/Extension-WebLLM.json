@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "prompt"
+  ],
+  "icon": "fa-microchip",
+  "keywords": [
+    "local",
+    "webgpu",
+    "offline",
+    "small model"
+  ],
+  "about": "Runs a small language model inside your browser, on your own graphics card. Other features use it for small jobs, for example Summarize or Vector Storage. It is not meant as the model for your chats.",
+  "steps": [
+    "Expand **WebLLM** in the Extensions panel and choose a model. A small one is a good start.",
+    "Press **Try it out!** and write something. The first time takes a while, because the model is downloaded.",
+    "Choose WebLLM as the source in the feature that should use it."
+  ],
+  "notes": [
+    "Your browser needs WebGPU.",
+    "A model can take several gigabytes of space and graphics memory."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "It only downloads the model you choose. Your text stays in the browser."
+    },
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": {
+      "answer": "yes",
+      "note": "A part that runs the model is downloaded from GitHub together with it."
+    },
+    "plugin": "no"
+  }
+}

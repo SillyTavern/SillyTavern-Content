@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "audio",
+    "appearance"
+  ],
+  "icon": "fa-keyboard",
+  "keywords": [
+    "typewriter",
+    "animation",
+    "beep",
+    "game"
+  ],
+  "about": "Writes messages letter by letter with a short sound for each one, like in old video games. Every character can have their own speed and sound.",
+  "steps": [
+    "Expand **Blip** in the Extensions panel and check the first box to turn it on.",
+    "Choose a character, then set the text speed.",
+    "Choose a generated sound, or a sound file from your assets."
+  ],
+  "notes": [
+    "A character without settings has no animation, unless you set a default.",
+    "Press the stop button to show the whole message at once."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/blip/"
+}

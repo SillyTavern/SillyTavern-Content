@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "scripting",
+    "prompt",
+    "commands"
+  ],
+  "icon": "fa-sliders",
+  "keywords": [
+    "temperature",
+    "top p",
+    "settings",
+    "stscript"
+  ],
+  "about": "Lets your scripts read and change AI settings such as the temperature. It works with the API you are using.",
+  "steps": [
+    "Write `/sampler-get temp | /echo` and send it to see the temperature.",
+    "Write `/sampler-set name=temp 1.1` to change it."
+  ],
+  "commands": [
+    "/sampler-get",
+    "/sampler-set"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

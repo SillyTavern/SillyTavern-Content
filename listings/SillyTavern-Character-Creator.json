@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "characters",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-user-plus",
+  "cover": "covers/SillyTavern-Character-Creator.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.3.0",
+    "network": {
+      "answer": "yes",
+      "note": "Your idea, and the characters and lorebooks you select, go to the model you choose."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Each one is an extra request. It costs what your model costs."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Creates and changes characters."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

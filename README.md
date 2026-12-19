@@ -1,6 +1,8 @@
 # SillyTavern-Content
 
-Official content repository. Use the "Download Extensions & Assets" extension in SillyTavern to download these files into your installation.
+Official content repository. Use **Browse extensions** and **Download Assets** in the Extensions panel of SillyTavern to download these files into your installation. Older versions have both in "Download Extensions & Assets".
+
+Each listed extension can have a page in the library. See [Extension pages](listings/README.md).
 
 All rights to copyrighted works are reserved by their respective owners. You should gain their permission if you'd like to redistribute these assets outside of SillyTavern's ecosystem. Please refer to the list below.
 
@@ -21,6 +23,8 @@ To ensure that all extensions are safe and easy to use, we have a few requiremen
 2. Add a record at the end of `extensions.json`, following the structure: provide an id (extension folder name), type (always "extension"), name (human readable), description (a short summary), repository URL, and add `"tool": true` if it provides function tools.
 3. Run a Python script `generate_index_json.py` to regenerate the content index file.
 4. Commit the changes and open a pull request to the upstream `main` branch.
+
+Did the repository of a listed extension move, or get a new name? Change its `url`, and add the old address as `"former_urls": ["https://github.com/OldOwner/OldName"]`. SillyTavern then still recognizes copies that people installed from there.
 
 Example:
 

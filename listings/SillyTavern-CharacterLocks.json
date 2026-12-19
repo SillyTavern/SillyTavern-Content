@@ -1,0 +1,20 @@
+{
+  "tags": [
+    "characters",
+    "wand-menu"
+  ],
+  "icon": "fa-lock",
+  "touches": {
+    "stated_by": "list",
+    "version": "4.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Settings for one chat are saved in it."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

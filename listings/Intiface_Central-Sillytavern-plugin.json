@@ -1,0 +1,17 @@
+{
+  "tags": [
+    "connected"
+  ],
+  "icon": "fa-plug",
+  "touches": {
+    "stated_by": "list",
+    "version": "3.0.6",
+    "network": {
+      "answer": "yes",
+      "note": "Connects to Intiface Central, usually on your own computer. Text in the chat can control your device."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

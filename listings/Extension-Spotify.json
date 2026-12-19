@@ -1,0 +1,44 @@
+{
+  "tags": [
+    "audio",
+    "connected",
+    "function-tools",
+    "changes-prompt"
+  ],
+  "icon": "fa-headphones",
+  "keywords": [
+    "music",
+    "song",
+    "playlist",
+    "now playing"
+  ],
+  "about": "Tells the model which song you are listening to on Spotify, so a character can react to it. The model can also search songs, play them, or read your playlists, if you allow it.",
+  "steps": [
+    "Create an app in the Spotify developer dashboard. The README explains which address to enter there.",
+    "Copy its **Client ID** into the Spotify settings in the Extensions panel.",
+    "Press **Authenticate** and sign in to Spotify.",
+    "Play a song and write a message."
+  ],
+  "notes": [
+    "You choose each function tool one by one."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Connects to your Spotify account. The current song becomes part of the prompt."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Needs your own Spotify account and app."
+    },
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Search, play and read playlists. You turn on each one yourself."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

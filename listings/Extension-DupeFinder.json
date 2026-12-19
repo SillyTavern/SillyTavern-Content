@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "characters"
+  ],
+  "icon": "fa-clone",
+  "keywords": [
+    "duplicate",
+    "same",
+    "clean up",
+    "similar"
+  ],
+  "about": "Compares all your characters and puts similar ones together, so you can find cards you have twice. It shows you the groups. What happens to the characters is up to you.",
+  "steps": [
+    "Press the new button left of the search bar in the character list.",
+    "Set how similar two cards have to be. A higher number finds fewer, closer matches.",
+    "Press **Calculate**, then **View** to open a character."
+  ],
+  "notes": [
+    "Sentence similarity is fast, but less accurate. Levenshtein distance is accurate, but very slow.",
+    "A large library can take a while."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.1",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

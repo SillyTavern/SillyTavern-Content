@@ -1,0 +1,21 @@
+{
+  "tags": [
+    "chats",
+    "wand-menu"
+  ],
+  "icon": "fa-layer-group",
+  "cover": "covers/SillyTavern-Chat-Collections.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.1",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "no",
+      "note": "It saves a list of its own. Your chats are not changed."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

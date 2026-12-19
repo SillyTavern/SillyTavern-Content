@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "chats",
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-bars",
+  "keywords": [
+    "search",
+    "rename",
+    "sidebar",
+    "switch chat"
+  ],
+  "about": "Puts a bar above the chat with its name and buttons for what you do most: switch chats, search in the chat, start a new one, rename, delete or close it. It can also show a list of your chats at the side.",
+  "steps": [
+    "Open a chat. The bar is at the top.",
+    "Press the name to switch to another chat.",
+    "Press the search button to find a word in this chat."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Its buttons can rename and delete chats."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

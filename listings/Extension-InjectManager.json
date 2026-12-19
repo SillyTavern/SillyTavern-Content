@@ -1,0 +1,35 @@
+{
+  "tags": [
+    "prompt",
+    "changes-prompt"
+  ],
+  "icon": "fa-syringe",
+  "keywords": [
+    "inject",
+    "script",
+    "hidden",
+    "debug"
+  ],
+  "about": "Scripts can add hidden text to the prompt with `/inject`. This extension counts these texts and shows them in a list, where you can read, change, add and delete them.",
+  "steps": [
+    "Open a chat and add a text with `/inject id=mood position=chat depth=1 It is raining.`",
+    "Press the counter above the chat.",
+    "Change the text, or delete it."
+  ],
+  "notes": [
+    "The counter is hidden while there is nothing to show. **Show if empty** changes that."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Saves the texts you change in your chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

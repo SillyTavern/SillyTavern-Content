@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "chats",
+    "connected"
+  ],
+  "icon": "fa-bell",
+  "keywords": [
+    "alert",
+    "notify",
+    "background"
+  ],
+  "about": "Your browser shows a notification when a reply arrives while you look at something else. Press it to come back to the chat.",
+  "steps": [
+    "Allow notifications when your browser asks.",
+    "Send a message and switch to another window."
+  ],
+  "notes": [
+    "If nothing appears, check the notification settings of your browser and your system.",
+    "Browsers only allow this on `localhost` or over HTTPS."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "chats",
+    "wand-menu",
+    "changes-prompt"
+  ],
+  "icon": "fa-repeat",
+  "cover": "covers/yantai-echoes.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.3.3",
+    "network": {
+      "answer": "depends",
+      "note": "Only if you reroll a message or turn on automatic retries."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Rerolls and retries are extra requests."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Saves stars and notes in your chat and can delete swipes."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

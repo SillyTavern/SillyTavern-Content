@@ -1,0 +1,40 @@
+{
+  "tags": [
+    "scripting",
+    "commands"
+  ],
+  "icon": "fa-bolt",
+  "keywords": [
+    "trigger",
+    "automation",
+    "listener",
+    "when"
+  ],
+  "about": "Runs your STscript when something happens, for example when you open another chat or a reply arrives.",
+  "steps": [
+    "Write `/event-on event=CHAT_CHANGED {: /var arg0 | /echo :}` and send it.",
+    "Open another chat. You see its name.",
+    "Remove it again with `/event-off` and the number that `/event-on` gave you."
+  ],
+  "notes": [
+    "All of this is gone when you reload the page. Use an automatic Quick Reply to set it up each time."
+  ],
+  "commands": [
+    "/event-on",
+    "/event-once",
+    "/event-off"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Your own script decides what it does."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

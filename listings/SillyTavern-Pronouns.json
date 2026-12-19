@@ -1,0 +1,45 @@
+{
+  "tags": [
+    "characters",
+    "commands",
+    "macros"
+  ],
+  "icon": "fa-venus-mars",
+  "keywords": [
+    "gender",
+    "persona",
+    "she",
+    "he",
+    "they"
+  ],
+  "about": "Saves the pronouns of your persona and makes them usable in every prompt. Write `{{pronounSubjective}}` in a character card, and it becomes she, he, they or anything else you enter.",
+  "steps": [
+    "Open Persona Management. The pronoun fields are below the description.",
+    "Press a preset such as **They/Them**, or fill in your own.",
+    "Use the macros in your cards and prompts.",
+    "For a finished text, open the replacer in the **Pronouns** settings. It puts the macros in for you."
+  ],
+  "notes": [
+    "It needs the experimental macro engine.",
+    "Short macros such as `{{they}}` can be turned on in the settings."
+  ],
+  "commands": [
+    "/pronouns-set",
+    "/pronouns-set-preset",
+    "/pronouns-replace",
+    "/pronouns-open-replacer"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "2.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "no",
+      "note": "The pronouns are saved with your persona."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

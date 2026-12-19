@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "appearance",
+    "scenes",
+    "commands",
+    "wand-menu",
+    "own-requests"
+  ],
+  "icon": "fa-masks-theater",
+  "cover": "covers/Prome-VN-Extension.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "2.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "Your model can be asked for the emotion of a reply."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Only if your model is asked for the emotion."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "It can upload and delete character sprites."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

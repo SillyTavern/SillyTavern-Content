@@ -1,0 +1,36 @@
+{
+  "tags": [
+    "scripting"
+  ],
+  "icon": "fa-code",
+  "keywords": [
+    "javascript",
+    "execute",
+    "code block"
+  ],
+  "about": "Adds a button to code in your chat, so you can run it right there. It works with JavaScript and STscript. The result appears below the code.",
+  "steps": [
+    "Write a message with a code block that starts with three backticks and `js` or `stscript`.",
+    "Press the run button on the code.",
+    "End JavaScript with `return` to see a result."
+  ],
+  "notes": [
+    "Nothing runs until you press the button. Read the code first, above all if a model wrote it."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "STscript from a message can do everything that commands can."
+    },
+    "tools": "no",
+    "code": {
+      "answer": "depends",
+      "note": "It runs the code in a message when you press the button. JavaScript runs in a sandbox."
+    },
+    "plugin": "no"
+  }
+}

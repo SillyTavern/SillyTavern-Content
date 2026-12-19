@@ -1,0 +1,39 @@
+{
+  "tags": [
+    "prompt",
+    "commands",
+    "changes-prompt"
+  ],
+  "icon": "fa-filter",
+  "keywords": [
+    "context",
+    "shorten",
+    "save tokens",
+    "cost"
+  ],
+  "about": "Sends only the newest messages of a chat to the model, as many as you choose. This saves money in long chats, and can keep a model from repeating old patterns.",
+  "steps": [
+    "Find the message limit in the Extensions panel and turn it on.",
+    "Set how many messages are sent. 10 is the default.",
+    "Chat on. Older messages stay in your chat."
+  ],
+  "notes": [
+    "The model forgets what is not sent. Use it together with Summarize or Vector Storage.",
+    "Example messages and inserted texts are not counted."
+  ],
+  "commands": [
+    "/ml-state",
+    "/ml-limit",
+    "/ml-quiet"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -548,5 +548,15 @@
         "name": "Video Background Loader",
         "description": "Use videos as animated backgrounds.",
         "url": "https://github.com/SillyTavern/Extension-VideoBackgroundLoader"
+    },
+    {
+        "id": "SillyTavern-GreetingTools",
+        "type": "extension",
+        "name": "Greeting Tools",
+        "description": "Manage character greetings with titles, descriptions and generated text.",
+        "url": "https://github.com/SillyTavern/SillyTavern-GreetingTools",
+        "former_urls": [
+            "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
+        ]
     }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:09:01Z",
+ "updated": "2026-12-20T10:14:52Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
@@ -34,16 +34,16 @@
    "stars": 13,
    "archived": false,
    "branch": "main",
-   "commit": "52e74dd35dd6f1cfe7dbd9ce3b8b6c4a2ac1fba1",
-   "changed": "2026-04-05T22:07:08Z",
+   "commit": "f402048058d6ff18b123a3960aef91180fa724f2",
+   "changed": "2026-12-20T04:47:21Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-dupefinder": {
    "stars": 13,
    "archived": false,
    "branch": "main",
-   "commit": "f77fa2e4067b95656da9e62dd687108ec590f2fb",
-   "changed": "2026-04-05T21:53:08Z",
+   "commit": "08a771afb3b1ae1f7d68a79e074be4ac15112ebd",
+   "changed": "2026-12-20T04:47:35Z",
    "version": "1.0.1"
   },
   "github.com/sillytavern/sillytavern-groupsendas": {
@@ -82,16 +82,16 @@
    "stars": 12,
    "archived": false,
    "branch": "main",
-   "commit": "23658112ac5641efcf9576a2b1d7c3034c4a1506",
-   "changed": "2025-12-20T16:26:39Z",
+   "commit": "7812b1df5304634571237e91bd69be2c357fad95",
+   "changed": "2026-12-20T03:52:02Z",
    "version": "1.1.0"
   },
   "github.com/sillytavern/sillytavern-timelines": {
    "stars": 129,
    "archived": false,
    "branch": "master",
-   "commit": "03f74342c86d2edaa5a1751b34f0c7113813db7d",
-   "changed": "2024-06-24T19:50:00Z",
+   "commit": "a33ce33de871b02491f68128f6f86abaee5d099d",
+   "changed": "2026-12-20T03:14:22Z",
    "version": "1.2.0",
    "release": {
     "tag": "1.2",
@@ -119,8 +119,8 @@
    "stars": 42,
    "archived": false,
    "branch": "main",
-   "commit": "c04a263e2007231f13b8f17d4adcb1aa2a5b75f8",
-   "changed": "2025-06-07T15:49:35Z",
+   "commit": "8dab1f17d9a85d0bd44d9cfea0036329a4a7f207",
+   "changed": "2026-12-20T03:13:50Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-dice": {
@@ -151,8 +151,8 @@
    "stars": 61,
    "archived": false,
    "branch": "main",
-   "commit": "9c3aa6686289bdcf26e7664a4dc18a777215108b",
-   "changed": "2025-12-15T22:28:21Z",
+   "commit": "379fb973bf14ed1a0c2c7aaafe44993a6dda9017",
+   "changed": "2026-12-20T03:51:32Z",
    "version": "1.2.0"
   },
   "github.com/sillytavern/sillytavern-emulatorjs": {
@@ -175,8 +175,8 @@
    "stars": 66,
    "archived": false,
    "branch": "main",
-   "commit": "2b4c4d015a40d255a064e83ed70c408046d58049",
-   "changed": "2026-01-20T21:41:23Z",
+   "commit": "d19a966337b2bcc0445a20cf880d8f0fe1993bb0",
+   "changed": "2026-12-20T03:52:24Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-quickpersona": {
@@ -199,8 +199,8 @@
    "stars": 15,
    "archived": false,
    "branch": "main",
-   "commit": "37c0d0e3fa4d3ebc9f220e2f699e36842e529d85",
-   "changed": "2026-04-05T21:50:43Z",
+   "commit": "83be4724da7cc43281a53278af79b35adbf6f798",
+   "changed": "2026-12-20T04:47:31Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/sillytavern-pushnotifications": {
@@ -223,24 +223,24 @@
    "stars": 19,
    "archived": false,
    "branch": "main",
-   "commit": "996a3bab4121ed750b80af524b24177972c2bc9c",
-   "changed": "2026-04-05T22:09:05Z",
+   "commit": "eee15e1598520747bd1ab382036f76910e043d1c",
+   "changed": "2026-12-20T04:47:32Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-notebook": {
    "stars": 35,
    "archived": false,
    "branch": "main",
-   "commit": "4737cd36d5f53cacc76203dd6dbcb673bafe13b4",
-   "changed": "2026-04-05T22:05:38Z",
+   "commit": "d21bf8b38e411b77aac03804817e232b8bec2947",
+   "changed": "2026-12-20T04:47:27Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/sillytavern-chess": {
    "stars": 15,
    "archived": false,
    "branch": "main",
-   "commit": "190973280267710b791f037ff02c0239aad395b6",
-   "changed": "2026-03-07T16:20:41Z",
+   "commit": "dbb28a8585c65507f7d3f1b32848960e54e7d47a",
+   "changed": "2026-12-20T04:47:37Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-screenshare": {
@@ -263,24 +263,24 @@
    "stars": 5,
    "archived": false,
    "branch": "main",
-   "commit": "8a1efaac976031e3d28b0259dfea0d50bd3a4925",
-   "changed": "2026-04-05T21:55:08Z",
+   "commit": "cb8d8ca668db7f74f7c77fa6ddb23d3dbdf96bd3",
+   "changed": "2026-12-20T04:47:41Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-webllm": {
    "stars": 27,
    "archived": false,
    "branch": "main",
-   "commit": "aaca8cb5a06c5247b65b3eb56b1c082bef4471ec",
-   "changed": "2026-04-19T15:12:59Z",
+   "commit": "bc8e444a32393164f5b9343b0a4215647bb62bdd",
+   "changed": "2026-12-20T04:47:26Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-mermaid": {
    "stars": 35,
    "archived": false,
    "branch": "main",
-   "commit": "62265d550ca3dc46737c09bddf0bf328fd1f3469",
-   "changed": "2026-03-03T15:36:46Z",
+   "commit": "233b424d9f4db0d174e26757a52c1dce476d0d30",
+   "changed": "2026-12-20T04:47:50Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-weather": {
@@ -319,8 +319,8 @@
    "stars": 15,
    "archived": false,
    "branch": "main",
-   "commit": "eaf4591a2c19f35d518be4d56eb069e0c1d3bd35",
-   "changed": "2026-03-17T20:36:12Z",
+   "commit": "663094c256d944dad2f4d8aee0643aa9b9570f82",
+   "changed": "2026-12-20T04:47:21Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-samplercommands": {
@@ -436,8 +436,8 @@
    "stars": 6,
    "archived": false,
    "branch": "main",
-   "commit": "758aa6f60ab547cc399c33a4ee9c0a961603a9a1",
-   "changed": "2026-04-05T22:02:23Z",
+   "commit": "ca1eae2499ab905733ad1d1cbf5b880145a3bc97",
+   "changed": "2026-12-20T04:47:40Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-quickcontextsize": {
@@ -452,8 +452,8 @@
    "stars": 12,
    "archived": false,
    "branch": "main",
-   "commit": "fbfc3b4705f5a75aa0ec9f8f03f91aaf9dca70ea",
-   "changed": "2026-04-05T22:11:08Z",
+   "commit": "975297c9b108fcd23fee0a30222f36d8d8239ee5",
+   "changed": "2026-12-20T04:47:37Z",
    "version": "1.0.0"
   },
   "github.com/samueras/guidedgenerations-extension": {

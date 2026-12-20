@@ -541,5 +541,12 @@
         "name": "MYTURN",
         "description": "Turns the browser tab favicon into a generation status light: a spinner while the LLM replies, and a checkmark (that stays until you return to the tab) when it's your turn.",
         "url": "https://github.com/Blooshoo/MYTURN"
+    },
+    {
+        "id": "bf16-sillytavern-extension",
+        "type": "extension",
+        "name": "bf16.ai",
+        "description": "Adds bf16.ai as a Chat Completion Custom Provider (1.20.0+) with a preset drawer fallback (1.19.x) and live /v1/models discovery.",
+        "url": "https://github.com/BF16-AI/bf16-sillytavern-extension"
     }
 ]

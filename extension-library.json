@@ -2984,6 +2984,52 @@
         "code": "no",
         "plugin": "no"
       }
+    },
+    {
+      "id": "bf16-sillytavern-extension",
+      "type": "extension",
+      "name": "bf16.ai",
+      "description": "Adds bf16.ai as a Chat Completion Custom Provider (1.20.0+) with a preset drawer fallback (1.19.x) and live /v1/models discovery.",
+      "url": "https://github.com/BF16-AI/bf16-sillytavern-extension",
+      "tags": [
+        "prompt"
+      ],
+      "icon": "fa-server",
+      "keywords": [
+        "provider",
+        "custom provider",
+        "openai-compatible",
+        "api",
+        "bf16"
+      ],
+      "about": "Registers **bf16.ai** as a Chat Completion Custom Provider on SillyTavern 1.20.0 and newer, with a preset drawer fallback on earlier versions. Pre-fills `https://api.bf16.ai/v1` with suggested models and live `/v1/models` discovery.",
+      "steps": [
+        "Open **API Connections**, set **API** to **Chat Completion**, and select **bf16.ai** under **Custom Providers**.",
+        "Enter a bf16.ai API key and click **Connect** to load the model list.",
+        "On SillyTavern 1.19.x, expand **bf16.ai — 1M Context Models** in the Extensions panel, choose a preset, then enter an API key in **API Connections** and click **Connect**."
+      ],
+      "notes": [
+        "Requires a bf16.ai API key (`sk-bf16-v1-...`).",
+        "Native Custom Provider registration requires SillyTavern 1.20.0 or newer; earlier versions use the preset drawer for **Custom (OpenAI-compatible)**.",
+        "Does not store API keys in extension settings."
+      ],
+      "touches": {
+        "stated_by": "author",
+        "version": "1.3.0",
+        "network": {
+          "answer": "yes",
+          "note": "Fetches the public model catalog from `https://api.bf16.ai/v1/cli-manifest.json` on load. After connecting, SillyTavern sends API requests to `https://api.bf16.ai/v1`."
+        },
+        "cost": {
+          "answer": "yes",
+          "note": "Requires a bf16.ai account and API key. Chat requests to `https://api.bf16.ai/v1` are billed per token."
+        },
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://bf16.ai/docs/clients/sillytavern"
     }
   ]
 }

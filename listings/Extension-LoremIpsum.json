@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "scripting",
+    "commands"
+  ],
+  "icon": "fa-paragraph",
+  "keywords": [
+    "placeholder",
+    "dummy text",
+    "test"
+  ],
+  "about": "Generates placeholder text of any length.",
+  "steps": [
+    "Send `/lorem units=s count=3 | /echo` to generate three sentences."
+  ],
+  "notes": [
+    "Values for `units`: `p` = paragraphs, `s` = sentences, `w` = words."
+  ],
+  "commands": [
+    "/lorem"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

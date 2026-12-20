@@ -1,0 +1,39 @@
+{
+  "tags": [
+    "games",
+    "wand-menu",
+    "own-requests"
+  ],
+  "icon": "fa-chess",
+  "keywords": [
+    "board game",
+    "opponent"
+  ],
+  "about": "Adds a chess game against the character. The model receives the board and selects its moves.",
+  "steps": [
+    "Open a chat and select **Play Chess** in the wand menu.",
+    "Select a color and make a move."
+  ],
+  "notes": [
+    "Models can attempt illegal moves."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "Sends the board to the connected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Each move of the model is a request."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Adds the game and its result to the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "tags": [
+    "scenes",
+    "interface-only"
+  ],
+  "icon": "fa-film",
+  "keywords": [
+    "video",
+    "animated",
+    "wallpaper",
+    "mp4",
+    "webm",
+    "ffmpeg",
+    "webp"
+  ],
+  "about": "Converts uploaded videos to animated images, so they can be used as backgrounds. The conversion runs in the browser.",
+  "steps": [
+    "Open the **Backgrounds** panel, select **Add Background** and choose a video."
+  ],
+  "notes": [
+    "The download is about 30 MB, because it contains FFmpeg.",
+    "Converting long or large videos can take several minutes.",
+    "Backgrounds have no sound."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

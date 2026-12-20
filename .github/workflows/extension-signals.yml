@@ -1,0 +1,62 @@
+name: 📈 Update Extension Signals
+
+# Saves stars, last changes and releases of all listed extensions once a day.
+# The result goes to the separate branch "signals", so this branch has no daily commits.
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: extension-signals
+
+jobs:
+  collect:
+    name: 📈 Collect and Publish
+    runs-on: ubuntu-latest
+    if: github.repository == 'SillyTavern/SillyTavern-Content'
+
+    steps:
+      - name: Mint App Token
+        id: app
+        # https://github.com/marketplace/actions/create-github-app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2
+        with:
+          app-id: ${{ vars.SIGNALS_APP_ID }}
+          private-key: ${{ secrets.SIGNALS_APP_PRIVATE_KEY }}
+          permission-contents: write
+
+      - name: Checkout List
+        # https://github.com/marketplace/actions/checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            extensions.json
+            signals
+          sparse-checkout-cone-mode: false
+
+      - name: Checkout Published Signals
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: signals
+          path: published
+          token: ${{ steps.app.outputs.token }}
+
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 signals/collect.py published
+
+      - name: Publish
+        working-directory: published
+        env:
+          BOT: ${{ steps.app.outputs.app-slug }}[bot]
+        run: |
+          git add history.json signals.json
+          git -c user.name="$BOT" -c user.email="$BOT@users.noreply.github.com" commit -m "Update extension signals"
+          git push origin HEAD:signals

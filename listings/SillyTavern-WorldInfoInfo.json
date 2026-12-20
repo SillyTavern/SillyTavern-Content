@@ -1,0 +1,19 @@
+{
+  "tags": [
+    "memory",
+    "prompt",
+    "commands",
+    "world-info"
+  ],
+  "icon": "fa-list-check",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.7.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

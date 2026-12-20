@@ -798,5 +798,12 @@
     "former_urls": [
       "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
     ]
+  },
+  {
+    "id": "SillyTavern-Openference",
+    "type": "extension",
+    "name": "Openference",
+    "description": "Adds Openference as a named Chat Completion source, with a button that signs you in and saves an API key for you.",
+    "url": "https://github.com/Openference/SillyTavern-Openference"
   }
 ]

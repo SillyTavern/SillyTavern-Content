@@ -1,0 +1,48 @@
+{
+  "tags": [
+    "chats"
+  ],
+  "icon": "fa-pen",
+  "cover": "covers/redpen.webp",
+  "cover_fit": "contain",
+  "keywords": [
+    "slop",
+    "gptisms",
+    "cliche",
+    "prose",
+    "classifier",
+    "filter"
+  ],
+  "about": "Removes slop from model replies before they are shown, such as `Her breath hitches.` or a trailing `, jaw tight`. A small classifier marks the words and the extension cuts them. It never rewrites a word and sends no requests to a model.",
+  "steps": [
+    "Install it. Replies are cut from then on.",
+    "To change how much is cut, expand **Redpen** in the Extensions panel and set **Confidence needed to cut**.",
+    "To undo a cut, select **Restore the last cut message**."
+  ],
+  "notes": [
+    "English only. Trained on fiction and roleplay prose.",
+    "Downloads a 15 MB model on the first reply. The browser caches it.",
+    "The extension is AGPL-3.0. The model weights are CC BY-NC 4.0, free for non-commercial use.",
+    "Greetings and user messages are never changed.",
+    "Text inside quotation marks is left alone by default."
+  ],
+  "touches": {
+    "stated_by": "author",
+    "version": "0.2.0",
+    "network": {
+      "answer": "yes",
+      "note": "Downloads the model's files from Hugging Face. Replies are scored in the browser. With the optional server plugin they are sent to the SillyTavern server and scored there."
+    },
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Removes text from model replies. The original is kept with the message by default."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": {
+      "answer": "no",
+      "note": "An optional server plugin runs the model on the server."
+    }
+  }
+}

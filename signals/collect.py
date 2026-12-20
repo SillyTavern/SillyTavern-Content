@@ -4,6 +4,9 @@ GitHub does not say how many stars a repository had last month. So the stars of 
 history.json, and signals.json has the numbers that SillyTavern shows. Both files are written into the
 folder given as argument. Nothing is written if GitHub could not answer.
 
+Nobody reviews what an author changes in a repository. So only numbers, dates and version numbers are
+taken over, and never a text or an address.
+
 Needs a GitHub token that can read public repositories in GITHUB_TOKEN.
 Usage: python signals/collect.py <folder> [--import <folder with daily files>]
 """
@@ -20,9 +23,11 @@ BATCH_SIZE = 50
 TREND_DAYS = 30
 # A missed day is fine. If no day close to a month ago is known, there is no trend.
 TREND_TOLERANCE = 7
+# For example 1.2.0 or 2.0.0-beta.1
+VERSION = re.compile(r"\d{1,8}(\.\d{1,8}){0,3}(-(alpha|beta|rc|pre|dev)(\.?\d{1,8})?)?", re.ASCII)
 FIELDS = """databaseId stargazerCount isArchived
-    defaultBranchRef { name target { oid ... on Commit { committedDate } } }
-    latestRelease { tagName publishedAt url }
+    defaultBranchRef { target { ... on Commit { committedDate } } }
+    latestRelease { publishedAt }
     manifest: object(expression: "HEAD:manifest.json") { ... on Blob { text } }"""
 
 
@@ -72,12 +77,12 @@ def get_trend(stars_by_day, today):
 
 
 def get_version(manifest):
-    """Returns the version in the text of a manifest.json, or None if there is none."""
+    """Returns the version in the text of a manifest.json, or None if there is none, or if it is not a version number."""
     try:
         version = json.loads(manifest["text"].removeprefix("\ufeff"))["version"]
     except (TypeError, KeyError, AttributeError, ValueError):
         return None
-    return version if isinstance(version, str) and 0 < len(version) <= 50 else None
+    return version if isinstance(version, str) and VERSION.fullmatch(version) else None
 
 
 def update(answers, history, today, now):
@@ -95,13 +100,14 @@ def update(answers, history, today, now):
         if trend is not None:
             signal["trend"] = trend
         branch, release = answer["defaultBranchRef"], answer["latestRelease"]
-        if branch:
-            signal |= {"branch": branch["name"], "commit": branch["target"]["oid"], "changed": branch["target"]["committedDate"]}
+        # The author sets the date of a commit. One in the future would stay at the top
+        if branch and branch["target"]["committedDate"] <= now:
+            signal["changed"] = branch["target"]["committedDate"]
         version = get_version(answer["manifest"])
         if version:
             signal["version"] = version
         if release:
-            signal["release"] = {"tag": release["tagName"], "date": release["publishedAt"], "url": release["url"]}
+            signal["release"] = {"date": release["publishedAt"]}
         signals[f"github.com/{owner}/{name}".lower()] = signal
     return {"updated": now, "repositories": signals}
 

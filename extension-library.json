@@ -2800,7 +2800,10 @@
         "version": "1.0.1",
         "network": "no",
         "cost": "no",
-        "data": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Can rename, create and delete chats."
+        },
         "tools": "no",
         "code": "no",
         "plugin": "no"

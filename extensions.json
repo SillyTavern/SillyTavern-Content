@@ -558,5 +558,12 @@
         "former_urls": [
             "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
         ]
+    },
+    {
+        "id": "yantai-bookshelf",
+        "type": "extension",
+        "name": "Bookshelf — Character Gallery",
+        "description": "Visual 3:4 and 1:1 character gallery for the home screen with custom folders, tag filters, chat archive previews, alternate covers, and batch organizing.",
+        "url": "https://github.com/ayan-atelier/yantai-bookshelf"
     }
 ]

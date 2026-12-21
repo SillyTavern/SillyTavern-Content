@@ -3079,6 +3079,61 @@
         "code": "no",
         "plugin": "no"
       }
+    },
+    {
+      "id": "yantai-bookshelf",
+      "type": "extension",
+      "name": "Bookshelf — Character Gallery",
+      "description": "Visual 3:4 and 1:1 character gallery for the home screen with custom folders, tag filters, chat archive previews, alternate covers, and batch organizing.",
+      "url": "https://github.com/ayan-atelier/yantai-bookshelf",
+      "tags": [
+        "characters",
+        "appearance",
+        "chats",
+        "wand-menu",
+        "world-info"
+      ],
+      "icon": "fa-book-open",
+      "cover": "listings/covers/yantai-bookshelf.webp",
+      "keywords": [
+        "gallery",
+        "character cards",
+        "home screen",
+        "folders",
+        "archives",
+        "covers",
+        "avatars",
+        "grid",
+        "portrait",
+        "bookshelf"
+      ],
+      "about": "Replaces the welcome screen with a paginated 3:4 or 1:1 character card gallery and opens as a modal switcher mid-chat. Supports display-only folders, native tag filters, per-card chat archive previews with aliases, focal-point framing, alternate cover galleries, and batch organizing. Inherits the active SillyTavern theme and switches between English and Simplified Chinese.",
+      "steps": [
+        "Return to the welcome screen to browse the character gallery, or open **Bookshelf** from the wand menu mid-chat.",
+        "Click a character card to view its chat archives and start a **+ New Chat**, or select **Settings** in the toolbar to adjust columns, cover ratio, and layout.",
+        "Select **Organize** (or long-press a card on touchscreens) to move or delete multiple characters, and select **ST Home** anytime to return to the default welcome screen."
+      ],
+      "notes": [
+        "Requires SillyTavern 1.14.0 or newer.",
+        "Folders and renamed chat labels are stored in extension settings and do not modify character or chat files.",
+        "Caches WebP cover thumbnails locally in IndexedDB to keep large character libraries responsive."
+      ],
+      "touches": {
+        "stated_by": "author",
+        "version": "1.6.0",
+        "network": {
+          "answer": "depends",
+          "note": "Manual update checks in the Extensions panel fetch versions.json from raw.githubusercontent.com with no credentials or user data. Nothing is requested automatically."
+        },
+        "cost": "no",
+        "data": {
+          "answer": "depends",
+          "note": "Can import or delete characters, replace avatars, upload or delete alternate cover images, create or delete chats, and optionally delete a character's exclusive primary lorebook when confirmed."
+        },
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
     }
   ]
 }

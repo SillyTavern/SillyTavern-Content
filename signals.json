@@ -1,628 +1,481 @@
 {
- "updated": "2026-12-20T10:14:52Z",
+ "updated": "2026-12-21T11:59:27Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
    "archived": false,
-   "branch": "master",
-   "commit": "6d77fc2d79b1d0f87c21c92fea13a7f2bd12ab42",
-   "changed": "2026-11-27T22:27:14Z",
-   "version": "2.0.0",
+   "changed": "2026-12-20T16:05:31Z",
+   "version": "2.0.1",
    "release": {
-    "tag": "1.2.4",
-    "date": "2026-11-27T21:20:07Z",
-    "url": "https://github.com/Bronya-Rand/Prome-VN-Extension/releases/tag/1.2.4"
+    "date": "2026-11-27T21:20:07Z"
    }
   },
   "github.com/bronya-rand/guinevere-ui-extension": {
    "stars": 74,
    "archived": false,
-   "branch": "master",
-   "commit": "617542b94cc4cf858b47a61d0b288d6ade80f150",
    "changed": "2026-12-15T08:40:20Z",
    "version": "2.0.1"
   },
   "github.com/icefog72/sillytavern-probablytoomanytabs": {
    "stars": 65,
    "archived": false,
-   "branch": "main",
-   "commit": "f550d5fb473239eaf54ac0942b45586f8f6a3b20",
    "changed": "2026-11-23T06:43:14Z",
    "version": "0.14.1"
   },
   "github.com/sillytavern/extension-groupgreetings": {
-   "stars": 13,
+   "stars": 14,
    "archived": false,
-   "branch": "main",
-   "commit": "f402048058d6ff18b123a3960aef91180fa724f2",
    "changed": "2026-12-20T04:47:21Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-dupefinder": {
-   "stars": 13,
+   "stars": 14,
    "archived": false,
-   "branch": "main",
-   "commit": "08a771afb3b1ae1f7d68a79e074be4ac15112ebd",
    "changed": "2026-12-20T04:47:35Z",
    "version": "1.0.1"
   },
   "github.com/sillytavern/sillytavern-groupsendas": {
    "stars": 15,
    "archived": false,
-   "branch": "main",
-   "commit": "e76380dbb2f2a8b40edd1e0aa9920b7bee177932",
    "changed": "2024-03-09T23:43:48Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-audio": {
    "stars": 25,
    "archived": false,
-   "branch": "main",
-   "commit": "48fec79339cdcc541c9dc01e76d9075f141329d8",
    "changed": "2025-06-14T13:11:47Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-blip": {
    "stars": 13,
    "archived": false,
-   "branch": "main",
-   "commit": "c6e13160cef75bd7e3cd0644529427ff5113f176",
    "changed": "2025-08-26T19:22:52Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-idle": {
    "stars": 37,
    "archived": false,
-   "branch": "main",
-   "commit": "4225ff5d5078e4fc583d3e92d3cf78f487da715c",
-   "changed": "2025-03-08T20:16:36Z",
+   "changed": "2026-12-20T17:45:07Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-speech-recognition": {
-   "stars": 12,
+   "stars": 13,
    "archived": false,
-   "branch": "main",
-   "commit": "7812b1df5304634571237e91bd69be2c357fad95",
    "changed": "2026-12-20T03:52:02Z",
    "version": "1.1.0"
   },
   "github.com/sillytavern/sillytavern-timelines": {
-   "stars": 129,
+   "stars": 130,
    "archived": false,
-   "branch": "master",
-   "commit": "a33ce33de871b02491f68128f6f86abaee5d099d",
-   "changed": "2026-12-20T03:14:22Z",
+   "changed": "2026-12-20T17:57:58Z",
    "version": "1.2.0",
    "release": {
-    "tag": "1.2",
-    "date": "2023-09-22T18:27:25Z",
-    "url": "https://github.com/SillyTavern/SillyTavern-Timelines/releases/tag/1.2"
+    "date": "2023-09-22T18:27:25Z"
    }
   },
   "github.com/sillytavern/extension-rvc": {
    "stars": 13,
    "archived": false,
-   "branch": "main",
-   "commit": "95be574059a1a0281ea0f3b729798184e971b79d",
    "changed": "2024-08-26T07:40:11Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-live2d": {
    "stars": 90,
    "archived": false,
-   "branch": "main",
-   "commit": "d1801d36a32ace9451cf6377c005a7a64292fc39",
-   "changed": "2024-06-28T19:42:39Z",
+   "changed": "2026-12-20T17:50:05Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-objective": {
    "stars": 42,
    "archived": false,
-   "branch": "main",
-   "commit": "8dab1f17d9a85d0bd44d9cfea0036329a4a7f207",
-   "changed": "2026-12-20T03:13:50Z",
+   "changed": "2026-12-20T17:46:03Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-dice": {
    "stars": 35,
    "archived": false,
-   "branch": "main",
-   "commit": "b4047508a1191ba3b32cb20f64ebc5f7877d689b",
-   "changed": "2025-08-01T20:16:17Z",
+   "changed": "2026-12-20T17:33:44Z",
    "version": "2.0.0"
   },
   "github.com/sillytavern/extension-hypebot": {
    "stars": 5,
    "archived": false,
-   "branch": "main",
-   "commit": "8896d70a7b28dc70fff811fb6e3024ed135b5be1",
    "changed": "2024-06-24T19:34:19Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-randomizer": {
    "stars": 7,
    "archived": false,
-   "branch": "main",
-   "commit": "ba8f4cb0029dc4d75e74e24f9e247b8e1decfedb",
    "changed": "2024-07-03T22:28:43Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-websearch": {
-   "stars": 61,
+   "stars": 62,
    "archived": false,
-   "branch": "main",
-   "commit": "379fb973bf14ed1a0c2c7aaafe44993a6dda9017",
    "changed": "2026-12-20T03:51:32Z",
    "version": "1.2.0"
   },
   "github.com/sillytavern/sillytavern-emulatorjs": {
    "stars": 37,
    "archived": false,
-   "branch": "main",
-   "commit": "5197f261656087e25f19b6bc76acd347ad3a63fd",
    "changed": "2025-06-14T22:07:49Z",
    "version": "4.2.2"
   },
   "github.com/lenanderson/sillytavern-variable-viewer": {
    "stars": 35,
    "archived": false,
-   "branch": "master",
-   "commit": "32582eeb21dc0796a0bab8679a05d806251c5d65",
    "changed": "2024-06-20T19:53:59Z",
    "version": "2.7.0"
   },
   "github.com/sillytavern/extension-vrm": {
-   "stars": 66,
+   "stars": 67,
    "archived": false,
-   "branch": "main",
-   "commit": "d19a966337b2bcc0445a20cf880d8f0fe1993bb0",
    "changed": "2026-12-20T03:52:24Z",
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-quickpersona": {
    "stars": 78,
    "archived": false,
-   "branch": "main",
-   "commit": "5509fb6bee903c833683cb860fbf437d4479b1cb",
-   "changed": "2025-10-12T19:44:41Z",
+   "changed": "2026-12-20T17:43:25Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-silence": {
    "stars": 36,
    "archived": false,
-   "branch": "main",
-   "commit": "d56a64c91d69f2ad990271a21b15b9a8a0e80c75",
    "changed": "2024-06-24T19:45:01Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-coderunner": {
-   "stars": 15,
+   "stars": 16,
    "archived": false,
-   "branch": "main",
-   "commit": "83be4724da7cc43281a53278af79b35adbf6f798",
-   "changed": "2026-12-20T04:47:31Z",
+   "changed": "2026-12-20T17:19:51Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/sillytavern-pushnotifications": {
    "stars": 26,
    "archived": false,
-   "branch": "main",
-   "commit": "49e5d246854dcca2b7ddf4460f002217548809fb",
    "changed": "2024-05-24T20:49:55Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-topinfobar": {
    "stars": 102,
    "archived": false,
-   "branch": "main",
-   "commit": "930be54913d90abd90ebd698ddd81affa924e2e1",
-   "changed": "2025-06-13T19:38:39Z",
+   "changed": "2026-12-20T17:49:52Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-emojipicker": {
-   "stars": 19,
+   "stars": 20,
    "archived": false,
-   "branch": "main",
-   "commit": "eee15e1598520747bd1ab382036f76910e043d1c",
    "changed": "2026-12-20T04:47:32Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-notebook": {
-   "stars": 35,
+   "stars": 36,
    "archived": false,
-   "branch": "main",
-   "commit": "d21bf8b38e411b77aac03804817e232b8bec2947",
-   "changed": "2026-12-20T04:47:27Z",
+   "changed": "2026-12-20T17:43:46Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/sillytavern-chess": {
    "stars": 15,
    "archived": false,
-   "branch": "main",
-   "commit": "dbb28a8585c65507f7d3f1b32848960e54e7d47a",
    "changed": "2026-12-20T04:47:37Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-screenshare": {
    "stars": 12,
    "archived": false,
-   "branch": "main",
-   "commit": "7cb28812dedb5d4bcad85e2cab86e09fa2b5b016",
    "changed": "2025-11-01T02:14:30Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-promptinspector": {
-   "stars": 57,
+   "stars": 58,
    "archived": false,
-   "branch": "main",
-   "commit": "97a9fd90afbc156db27478e9097b143dc27b9c7a",
-   "changed": "2026-01-09T10:08:42Z",
+   "changed": "2026-12-20T17:49:16Z",
    "version": "1.1.0"
   },
   "github.com/sillytavern/extension-imagemetadataviewer": {
-   "stars": 5,
+   "stars": 6,
    "archived": false,
-   "branch": "main",
-   "commit": "cb8d8ca668db7f74f7c77fa6ddb23d3dbdf96bd3",
    "changed": "2026-12-20T04:47:41Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-webllm": {
-   "stars": 27,
+   "stars": 28,
    "archived": false,
-   "branch": "main",
-   "commit": "bc8e444a32393164f5b9343b0a4215647bb62bdd",
    "changed": "2026-12-20T04:47:26Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-mermaid": {
-   "stars": 35,
+   "stars": 36,
    "archived": false,
-   "branch": "main",
-   "commit": "233b424d9f4db0d174e26757a52c1dce476d0d30",
    "changed": "2026-12-20T04:47:50Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-weather": {
    "stars": 5,
    "archived": false,
-   "branch": "main",
-   "commit": "c169a3cacaefd032d2857417564e0330b516a1b3",
    "changed": "2026-03-15T23:10:27Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-rss": {
    "stars": 7,
    "archived": false,
-   "branch": "main",
-   "commit": "9b74582d8cc267d4c3fedbafd7c90e17cdfbe463",
    "changed": "2025-01-02T20:16:28Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-latex": {
    "stars": 16,
    "archived": false,
-   "branch": "main",
-   "commit": "53c3af68cc16b414853bfe9387716edfd48ec6de",
    "changed": "2026-03-17T20:30:14Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-injectmanager": {
    "stars": 8,
    "archived": false,
-   "branch": "master",
-   "commit": "2f1324c3e804630874ebe99a1f33e54c78aee23c",
    "changed": "2025-07-11T09:57:34Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-codemirror": {
-   "stars": 15,
+   "stars": 16,
    "archived": false,
-   "branch": "main",
-   "commit": "663094c256d944dad2f4d8aee0643aa9b9570f82",
    "changed": "2026-12-20T04:47:21Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-samplercommands": {
    "stars": 3,
    "archived": false,
-   "branch": "main",
-   "commit": "16cf18f8e391aa0796bcbff1ba06ab531c9c8ff5",
-   "changed": "2025-12-24T21:53:38Z",
+   "changed": "2026-12-20T17:50:17Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-messagelimit": {
    "stars": 39,
    "archived": false,
-   "branch": "main",
-   "commit": "822cd1a0003246dce73a887e461d4f0050aa2258",
    "changed": "2025-01-02T23:39:28Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-loremipsum": {
    "stars": 4,
    "archived": false,
-   "branch": "main",
-   "commit": "d8e56d77f2f00969fe28a26a78156823565f46bf",
    "changed": "2024-06-30T18:23:47Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-typingindicator": {
    "stars": 47,
    "archived": false,
-   "branch": "main",
-   "commit": "3c5ef68e2c4bc4b152078965a153f12aa5aad513",
    "changed": "2025-06-13T18:03:26Z",
    "version": "1.0.0"
   },
   "github.com/bmen25124/sillytavern-custom-scenario": {
    "stars": 43,
    "archived": false,
-   "branch": "main",
-   "commit": "bf207fa1723bc39e19cc4aa530c30712c481b176",
    "changed": "2025-07-18T18:04:35Z",
    "version": "0.4.5",
    "release": {
-    "tag": "0.4.5",
-    "date": "2025-02-21T19:11:27Z",
-    "url": "https://github.com/bmen25124/SillyTavern-Custom-Scenario/releases/tag/0.4.5"
+    "date": "2025-02-21T19:11:27Z"
    }
   },
   "github.com/sillytavern/extension-scriptevents": {
    "stars": 8,
    "archived": false,
-   "branch": "main",
-   "commit": "49d2301db5b5199d60512ca157e959f2f2f25e8d",
    "changed": "2025-05-09T20:09:20Z",
    "version": "1.0.0"
   },
   "github.com/qvink/sillytavern-messagesummarize": {
    "stars": 172,
    "archived": false,
-   "branch": "master",
-   "commit": "1b591b1e6f2cf3630bac38c2b7f2eaacf1ff23d6",
-   "changed": "2026-11-16T00:53:07Z",
-   "version": "1.3.29"
+   "changed": "2026-12-21T07:43:43Z",
+   "version": "1.3.33"
   },
   "github.com/bmen25124/sillytavern-magic-translation": {
    "stars": 38,
    "archived": false,
-   "branch": "main",
-   "commit": "a2207bbf53413199444e4f15b9d614c3a3fc830d",
    "changed": "2026-07-08T10:02:42Z",
    "version": "0.1.1"
   },
   "github.com/bmen25124/sillytavern-character-creator": {
    "stars": 190,
    "archived": false,
-   "branch": "main",
-   "commit": "8ddf5ba08188fa8044469518d540c7dded4db701",
    "changed": "2026-06-09T02:36:29Z",
    "version": "0.3.0"
   },
   "github.com/bmen25124/sillytavern-worldinfo-recommender": {
-   "stars": 139,
+   "stars": 140,
    "archived": false,
-   "branch": "main",
-   "commit": "357e80f1dbd8b694f09910f01c5469b0899f2d02",
    "changed": "2026-06-09T01:03:27Z",
    "version": "0.2.0"
   },
   "github.com/bmen25124/sillytavern-roadway": {
    "stars": 84,
    "archived": false,
-   "branch": "main",
-   "commit": "8bd72bdbfecf707ebf2d15f0dd11d9fd886644ed",
    "changed": "2026-06-09T12:27:03Z",
    "version": "0.4.0"
   },
   "github.com/bmen25124/sillytavern-flowchart": {
    "stars": 43,
    "archived": false,
-   "branch": "main",
-   "commit": "b7c091b0ba227df5913453c311bdf264d7c454be",
    "changed": "2026-06-09T01:32:07Z",
    "version": "0.3.0"
   },
   "github.com/bmen25124/sillytavern-wtracker": {
    "stars": 48,
    "archived": false,
-   "branch": "main",
-   "commit": "8a5e42e6cbea0b63ca0fb92b5ce52ec4a399012c",
-   "changed": "2026-06-08T23:03:27Z",
+   "changed": "2026-12-20T17:59:10Z",
    "version": "0.1.1"
   },
   "github.com/sillytavern/extension-customsliders": {
-   "stars": 6,
+   "stars": 7,
    "archived": false,
-   "branch": "main",
-   "commit": "ca1eae2499ab905733ad1d1cbf5b880145a3bc97",
    "changed": "2026-12-20T04:47:40Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-quickcontextsize": {
    "stars": 9,
    "archived": false,
-   "branch": "main",
-   "commit": "a343e9c6877328bd8f41e686a013ae2687995494",
    "changed": "2025-03-27T09:34:06Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-spotify": {
    "stars": 12,
    "archived": false,
-   "branch": "main",
-   "commit": "975297c9b108fcd23fee0a30222f36d8d8239ee5",
    "changed": "2026-12-20T04:47:37Z",
    "version": "1.0.0"
   },
   "github.com/samueras/guidedgenerations-extension": {
-   "stars": 241,
+   "stars": 243,
    "archived": false,
-   "branch": "main",
-   "commit": "64456d429bb67fd7a3f49e0bc4d88a7be53b51fb",
    "changed": "2026-07-21T18:04:43Z",
    "version": "1.7.8"
   },
   "github.com/leandrojofre/sillytavern-wi-bulk-mover": {
    "stars": 16,
    "archived": false,
-   "branch": "release",
-   "commit": "68ff2113d6183073f2848dc0e7318df32bf0b65f",
    "changed": "2026-05-05T21:32:08Z",
    "version": "1.4.0",
    "release": {
-    "tag": "1.4.0",
-    "date": "2026-05-05T21:32:27Z",
-    "url": "https://github.com/leandrojofre/SillyTavern-WI-Bulk-Mover/releases/tag/1.4.0"
+    "date": "2026-05-05T21:32:27Z"
    }
   },
   "github.com/sillytavern/sillytavern-pronouns": {
    "stars": 17,
    "archived": false,
-   "branch": "main",
-   "commit": "c0dca691da8d36e2e8b06565b8497ca775e8cfbe",
-   "changed": "2026-04-16T22:50:42Z",
+   "changed": "2026-12-20T17:50:00Z",
    "version": "2.1.0",
    "release": {
-    "tag": "v.2.1.0",
-    "date": "2026-04-16T22:55:39Z",
-    "url": "https://github.com/SillyTavern/SillyTavern-Pronouns/releases/tag/v.2.1.0"
+    "date": "2026-04-16T22:55:39Z"
    }
   },
   "github.com/crystaria/sillytavern-messagecollapser": {
    "stars": 1,
    "archived": false,
-   "branch": "main",
-   "commit": "edcd695b6a4aff24e8a185e8003c13d5e7f34f99",
    "changed": "2026-03-25T11:15:01Z",
    "version": "1.1.0"
   },
   "github.com/culpeo/sillytavern-wi-functioncall": {
    "stars": 3,
    "archived": false,
-   "branch": "main",
-   "commit": "7d2029e59de8933d5d665d47d1201bc6528efc19",
    "changed": "2026-04-18T21:21:59Z",
    "version": "1.0.0"
   },
   "github.com/aikohanasaki/sillytavern-memorybooks": {
-   "stars": 343,
+   "stars": 344,
    "archived": false,
-   "branch": "main",
-   "commit": "8971577102d1acfce7794139d0d036a341494a64",
    "changed": "2026-12-13T17:12:22Z",
    "version": "9.6.1"
   },
   "github.com/aikohanasaki/sillytavern-worldinfoinfo": {
    "stars": 42,
    "archived": false,
-   "branch": "master",
-   "commit": "13f53e0ccfe5e05d695caffb1f7a96de2eecd5a7",
    "changed": "2026-10-23T15:17:08Z",
    "version": "1.7.0"
   },
   "github.com/aikohanasaki/sillytavern-characterlocks": {
    "stars": 25,
    "archived": false,
-   "branch": "STCL",
-   "commit": "208ec33a8828decdd9d7459904baabfc79e3084a",
    "changed": "2026-05-03T16:50:48Z",
    "version": "4.0.0"
   },
   "github.com/aikohanasaki/sillytavern-worldinfolocks": {
    "stars": 33,
    "archived": false,
-   "branch": "master",
-   "commit": "91cb6afba44748d5ddb5e633f56583db8c7c9adc",
    "changed": "2026-01-13T17:44:18Z",
    "version": "1.10.5"
   },
   "github.com/aikohanasaki/sillytavern-lorebookordering": {
    "stars": 34,
    "archived": false,
-   "branch": "main",
-   "commit": "c593986c315c60292f8f4b888d1fdda65517ba6c",
    "changed": "2026-09-25T04:50:17Z",
    "version": "2.2.4"
   },
   "github.com/aikohanasaki/sillytavern-modelinjection": {
    "stars": 8,
    "archived": false,
-   "branch": "main",
-   "commit": "4e4c3d0c6cf1bf2f4f5a3fa2c805221ddeccf197",
    "changed": "2026-05-03T16:52:52Z",
    "version": "1.0.0"
   },
   "github.com/starcore42/sillytavern-chat-collections": {
    "stars": 1,
    "archived": false,
-   "branch": "main",
-   "commit": "ced8ff9efc70b7b2f14934af5a5dea786ac9989d",
    "changed": "2026-08-26T06:44:27Z",
    "version": "1.0.1"
   },
   "github.com/dwage/st-scenecast": {
    "stars": 6,
    "archived": false,
-   "branch": "main",
-   "commit": "89f5db32a583cdbf439c4ebda27ce67447c2d744",
    "changed": "2026-10-19T15:00:17Z",
    "version": "1.0.0"
   },
   "github.com/fyne4247/sillytavern-chatfolders": {
    "stars": 0,
    "archived": false,
-   "branch": "main",
-   "commit": "91a968fb4cc37716e3c585f81787b749c4a61977",
-   "changed": "2026-12-16T23:29:53Z",
-   "version": "1.8.3",
+   "changed": "2026-12-21T10:46:53Z",
+   "version": "1.9.0",
    "release": {
-    "tag": "v1.7.0",
-    "date": "2026-10-24T08:41:05Z",
-    "url": "https://github.com/fyne4247/SillyTavern-ChatFolders/releases/tag/v1.7.0"
+    "date": "2026-10-24T08:41:05Z"
    }
   },
   "github.com/sillytavern/sillytavern-nicknames": {
    "stars": 24,
    "archived": false,
-   "branch": "main",
-   "commit": "d32e19a58ce834c9ae3ad9727544a9c1f83c6ac5",
-   "changed": "2026-12-19T00:35:02Z",
+   "changed": "2026-12-20T17:48:36Z",
    "version": "1.1.1",
    "release": {
-    "tag": "v1.1.1",
-    "date": "2026-12-19T00:36:16Z",
-    "url": "https://github.com/SillyTavern/SillyTavern-Nicknames/releases/tag/v1.1.1"
+    "date": "2026-12-19T00:36:16Z"
    }
   },
   "github.com/enclave0775/intiface_central-sillytavern-plugin": {
-   "stars": 45,
+   "stars": 46,
    "archived": false,
-   "branch": "main",
-   "commit": "e607595ea22b20bb9b0b6d33041c2dca94641de1",
    "changed": "2026-12-19T02:13:45Z",
    "version": "3.0.6"
   },
   "github.com/ayan-atelier/yantai-echoes": {
-   "stars": 1,
+   "stars": 2,
    "archived": false,
-   "branch": "main",
-   "commit": "a4ea33ae2595d02e1c7198f501acc0ead85f1b12",
    "changed": "2026-12-19T19:00:18Z",
    "version": "1.3.4"
   },
   "github.com/blooshoo/myturn": {
    "stars": 0,
    "archived": false,
-   "branch": "main",
-   "commit": "dac3054218ec3bd58337d586eb61db240c6e7be3",
    "changed": "2026-12-18T21:40:12Z",
    "version": "1.1.1",
    "release": {
-    "tag": "v1.1.0",
-    "date": "2026-06-14T17:46:06Z",
-    "url": "https://github.com/Blooshoo/MYTURN/releases/tag/v1.1.0"
+    "date": "2026-06-14T17:46:06Z"
+   }
+  },
+  "github.com/sillytavern/extension-videobackgroundloader": {
+   "stars": 7,
+   "archived": false,
+   "changed": "2026-12-20T19:12:23Z",
+   "version": "1.0.0"
+  },
+  "github.com/sillytavern/sillytavern-greetingtools": {
+   "stars": 12,
+   "archived": false,
+   "changed": "2026-12-20T19:39:45Z",
+   "version": "1.1.0",
+   "release": {
+    "date": "2026-03-26T21:50:28Z"
    }
   }
  }

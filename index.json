@@ -731,6 +731,13 @@
     "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
   },
   {
+    "id": "SillyTavern-VideoAvatar",
+    "type": "extension",
+    "name": "Animated Character Images",
+    "description": "Upload a video to animate your character and persona images. Requires the Video Background Loader extension.",
+    "url": "https://github.com/Vibecoder9000/SillyTavern-VideoAvatar"
+  },
+  {
     "id": "SillyTavern-Chat-Collections",
     "type": "extension",
     "name": "Chat Collections",
@@ -771,7 +778,7 @@
   {
     "id": "yantai-echoes",
     "type": "extension",
-    "name": "Echoes \u2014 Swipe Manager",
+    "name": "Echoes — Swipe Manager",
     "description": "Invisible-until-needed swipe manager: preview and reroll earlier messages non-destructively, star/note favorites chat-wide, soft-hide or purge unwanted swipes, branch from any swipe, and optionally auto-retry empty or truncated replies.",
     "url": "https://github.com/ayan-atelier/yantai-echoes"
   },

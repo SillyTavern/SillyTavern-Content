@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:47:50Z",
+ "updated": "2026-12-23T11:38:46Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
@@ -377,7 +377,7 @@
    "version": "1.0.0"
   },
   "github.com/aikohanasaki/sillytavern-memorybooks": {
-   "stars": 344,
+   "stars": 345,
    "archived": false,
    "changed": "2026-12-13T17:12:22Z",
    "version": "9.6.1"
@@ -443,7 +443,7 @@
    }
   },
   "github.com/enclave0775/intiface_central-sillytavern-plugin": {
-   "stars": 46,
+   "stars": 47,
    "archived": false,
    "changed": "2026-12-19T02:13:45Z",
    "version": "3.0.6"

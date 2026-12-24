@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "prompt",
+    "interface-only"
+  ],
+  "icon": "fa-thumbtack",
+  "cover": "covers/model-pins.webp",
+  "keywords": [
+    "model",
+    "switch",
+    "connection profile",
+    "favorite",
+    "provider"
+  ],
+  "about": "Keeps a menu of pinned models next to the message field. Each pin remembers the connection profile it was made on, and selecting one switches to that model.",
+  "steps": [
+    "Click the thumbtack next to the wand and select **Pin current model**.",
+    "Select a pin in the same menu to switch to its model.",
+    "Drag a pin by its grip to reorder the list."
+  ],
+  "notes": [
+    "A pin on another connection profile loads that profile first, with its preset and other settings."
+  ],
+  "touches": {
+    "stated_by": "author",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

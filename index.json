@@ -798,5 +798,12 @@
     "former_urls": [
       "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
     ]
+  },
+  {
+    "id": "model-pins",
+    "type": "extension",
+    "name": "Model Pins",
+    "description": "Pin models with their connection profiles and switch between them from the message field.",
+    "url": "https://github.com/sebyval93/model-pins"
   }
 ]

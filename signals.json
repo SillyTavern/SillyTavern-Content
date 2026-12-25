@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:42:16Z",
+ "updated": "2026-12-25T11:39:08Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
@@ -170,7 +170,7 @@
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-notebook": {
-   "stars": 36,
+   "stars": 37,
    "archived": false,
    "changed": "2026-12-20T17:43:46Z",
    "version": "1.0.0"
@@ -377,13 +377,13 @@
    "version": "1.0.0"
   },
   "github.com/aikohanasaki/sillytavern-memorybooks": {
-   "stars": 346,
+   "stars": 348,
    "archived": false,
    "changed": "2026-12-13T17:12:22Z",
    "version": "9.6.1"
   },
   "github.com/aikohanasaki/sillytavern-worldinfoinfo": {
-   "stars": 43,
+   "stars": 44,
    "archived": false,
    "changed": "2026-10-23T15:17:08Z",
    "version": "1.7.0"

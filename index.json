@@ -798,5 +798,13 @@
     "former_urls": [
       "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
     ]
+  },
+  {
+    "id": "SillyTavern-Storyline",
+    "type": "extension",
+    "name": "Storyline",
+    "description": "Adds a story mode in which the model narrates the world around the player, with milestones and endings whose secrets stay out of the prompt until they are reached.",
+    "url": "https://github.com/khangdh0202/SillyTavern-Storyline",
+    "tool": true
   }
 ]

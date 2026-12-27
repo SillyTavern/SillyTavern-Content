@@ -3079,6 +3079,88 @@
         "code": "no",
         "plugin": "no"
       }
+    },
+    {
+      "id": "SillyTavern-Storyline",
+      "type": "extension",
+      "name": "Storyline",
+      "description": "Adds a story mode in which the model narrates the world around the player, with milestones and endings whose secrets stay out of the prompt until they are reached.",
+      "url": "https://github.com/khangdh0202/SillyTavern-Storyline",
+      "tool": true,
+      "tags": [
+        "guidance",
+        "games",
+        "commands",
+        "function-tools",
+        "wand-menu",
+        "changes-prompt",
+        "own-requests",
+        "world-info"
+      ],
+      "icon": "fa-book-open",
+      "cover": "listings/covers/SillyTavern-Storyline.webp",
+      "images": [
+        {
+          "src": "listings/images/SillyTavern-Storyline-start.webp",
+          "caption": "Start of a session: the player, the opening, and the number of secrets and endings."
+        },
+        {
+          "src": "listings/images/SillyTavern-Storyline-hub.webp",
+          "caption": "Story Hub with the milestones and the ending of the current session."
+        },
+        {
+          "src": "listings/images/SillyTavern-Storyline-ending.webp",
+          "caption": "Card at the end of a story."
+        }
+      ],
+      "keywords": [
+        "narrator",
+        "storyteller",
+        "story",
+        "adventure",
+        "interactive fiction",
+        "milestone",
+        "ending",
+        "secret"
+      ],
+      "about": "Turns the assistant into the narrator of a story instead of a character. Stories are kept in a library with a plot, openings, cast, milestones and endings. The truth behind a milestone or an ending is added to the prompt only when it is reached.",
+      "steps": [
+        "Open the **Story Library** with the book button in the top bar.",
+        "Click **Play the example story**, or **New** to write a story.",
+        "Choose the player and an opening, then click **Start session**.",
+        "Open the **Story Hub** with the button next to the message field to see the milestones, change the perspective or turn add-ons on."
+      ],
+      "notes": [
+        "Group chats are not supported.",
+        "A chat completion API with function calling is recommended. Without it, the truth behind a milestone reaches the model one reply later.",
+        "The add-ons **World State**, **Dice Roller** and **Memory Keeper** need the extensions Character State, Dice Weaver and Memory Weaver by the same author. Stories work without them."
+      ],
+      "commands": [
+        "/storyline"
+      ],
+      "touches": {
+        "stated_by": "author",
+        "version": "0.5.2",
+        "network": {
+          "answer": "depends",
+          "note": "The name generator sends a short request to the connected model if the model asks for a name without suggesting one. The extensions for the add-ons can be installed and updated from GitHub."
+        },
+        "cost": {
+          "answer": "depends",
+          "note": "When the model uses a tool of a story, SillyTavern sends another request to continue the reply."
+        },
+        "data": {
+          "answer": "yes",
+          "note": "Creates a character card for each story to hold its chats, and saves the progress in the chat."
+        },
+        "tools": {
+          "answer": "yes",
+          "note": "One tool for reaching a milestone and one for naming new characters. Only in chats with a story."
+        },
+        "code": "no",
+        "plugin": "no"
+      },
+      "docs": "https://github.com/khangdh0202/SillyTavern-Storyline/blob/main/USER_GUIDE.md"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:06:11Z",
+ "updated": "2026-12-27T11:16:30Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
@@ -293,7 +293,7 @@
    "version": "0.1.1"
   },
   "github.com/bmen25124/sillytavern-character-creator": {
-   "stars": 190,
+   "stars": 191,
    "archived": false,
    "changed": "2026-06-09T02:36:29Z",
    "version": "0.3.0"
@@ -377,7 +377,7 @@
    "version": "1.0.0"
   },
   "github.com/aikohanasaki/sillytavern-memorybooks": {
-   "stars": 348,
+   "stars": 349,
    "archived": false,
    "changed": "2026-12-13T17:12:22Z",
    "version": "9.6.1"
@@ -451,8 +451,8 @@
   "github.com/ayan-atelier/yantai-echoes": {
    "stars": 2,
    "archived": false,
-   "changed": "2026-12-25T11:44:44Z",
-   "version": "1.3.5"
+   "changed": "2026-12-26T13:57:11Z",
+   "version": "1.3.6"
   },
   "github.com/blooshoo/myturn": {
    "stars": 0,

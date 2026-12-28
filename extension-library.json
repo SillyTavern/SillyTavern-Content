@@ -3079,6 +3079,46 @@
         "code": "no",
         "plugin": "no"
       }
+    },
+    {
+      "id": "ST-TagSearch",
+      "type": "extension",
+      "name": "Tag Search",
+      "description": "Search characters by exact tags and whole words, and combine or exclude them.",
+      "url": "https://github.com/CttCJim/ST-TagSearch",
+      "tags": [
+        "characters",
+        "interface-only"
+      ],
+      "icon": "fa-tags",
+      "cover": "listings/covers/ST-TagSearch.webp",
+      "keywords": [
+        "tag",
+        "search",
+        "filter",
+        "exact",
+        "exclude"
+      ],
+      "about": "Adds a second search box to the character list and the group member lists. It finds exact tags and whole words, and can combine or exclude them.",
+      "steps": [
+        "Type a tag in **Tag search...** above the character list, for example `#elf -#wizard`.",
+        "Turn on **Exact tags** to match plain words only with whole tags.",
+        "Click the question mark next to the box to see the search syntax."
+      ],
+      "notes": [
+        "The built-in search and tag filters are not changed and can be used at the same time.",
+        "**Clear all filters** does not clear this box."
+      ],
+      "touches": {
+        "stated_by": "author",
+        "version": "1.1.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
     }
   ]
 }

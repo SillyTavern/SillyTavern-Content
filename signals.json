@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:16:30Z",
+ "updated": "2026-12-28T13:23:53Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 67,
@@ -377,7 +377,7 @@
    "version": "1.0.0"
   },
   "github.com/aikohanasaki/sillytavern-memorybooks": {
-   "stars": 349,
+   "stars": 350,
    "archived": false,
    "changed": "2026-12-13T17:12:22Z",
    "version": "9.6.1"
@@ -389,7 +389,7 @@
    "version": "1.7.0"
   },
   "github.com/aikohanasaki/sillytavern-characterlocks": {
-   "stars": 25,
+   "stars": 24,
    "archived": false,
    "changed": "2026-05-03T16:50:48Z",
    "version": "4.0.0"

@@ -558,5 +558,12 @@
         "former_urls": [
             "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
         ]
+    },
+    {
+        "id": "ST-TagSearch",
+        "type": "extension",
+        "name": "Tag Search",
+        "description": "Search characters by exact tags and whole words, and combine or exclude them.",
+        "url": "https://github.com/CttCJim/ST-TagSearch"
     }
 ]

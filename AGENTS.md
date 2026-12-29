@@ -57,4 +57,4 @@ For characters, music, sounds or other assets, check for the contributor's permi
 
 ### Contributor-facing feedback
 
-Use concise, constructive English. Lead with the actual eligibility or listing issue, explain the corresponding README requirement, and give the concrete change or evidence needed to move the submission forward. Group related issues instead of repeating the same policy for each field. Distinguish confirmed noncompliance from what cannot be checked. Do not treat the absence of findings as proof that the extension is safe, tested or accepted; acceptance remains with maintainers.
+Use concise, constructive English. Lead with the actual eligibility or listing issue, cite the numbered rule from [What an extension needs](README.md#what-an-extension-needs) where one applies (for example "rule 5"), and give the concrete change or evidence needed to move the submission forward. Group related issues instead of repeating the same policy for each field. Distinguish confirmed noncompliance from what cannot be checked. Do not treat the absence of findings as proof that the extension is safe, tested or accepted; acceptance remains with maintainers.

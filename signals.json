@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T13:23:53Z",
+ "updated": "2026-12-29T12:48:17Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
-   "stars": 67,
+   "stars": 68,
    "archived": false,
    "changed": "2026-12-20T16:05:31Z",
    "version": "2.0.1",
@@ -41,7 +41,7 @@
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-audio": {
-   "stars": 25,
+   "stars": 26,
    "archived": false,
    "changed": "2025-06-14T13:11:47Z",
    "version": "0.1.0"
@@ -80,7 +80,7 @@
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-live2d": {
-   "stars": 90,
+   "stars": 91,
    "archived": false,
    "changed": "2026-12-20T17:50:05Z",
    "version": "0.1.0"
@@ -152,19 +152,19 @@
    "version": "1.0.0"
   },
   "github.com/sillytavern/sillytavern-pushnotifications": {
-   "stars": 26,
+   "stars": 27,
    "archived": false,
    "changed": "2024-05-24T20:49:55Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-topinfobar": {
-   "stars": 102,
+   "stars": 103,
    "archived": false,
    "changed": "2026-12-20T17:49:52Z",
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-emojipicker": {
-   "stars": 20,
+   "stars": 21,
    "archived": false,
    "changed": "2026-12-20T04:47:32Z",
    "version": "1.0.0"
@@ -260,13 +260,13 @@
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-typingindicator": {
-   "stars": 47,
+   "stars": 48,
    "archived": false,
    "changed": "2025-06-13T18:03:26Z",
    "version": "1.0.0"
   },
   "github.com/bmen25124/sillytavern-custom-scenario": {
-   "stars": 43,
+   "stars": 44,
    "archived": false,
    "changed": "2025-07-18T18:04:35Z",
    "version": "0.4.5",
@@ -299,7 +299,7 @@
    "version": "0.3.0"
   },
   "github.com/bmen25124/sillytavern-worldinfo-recommender": {
-   "stars": 140,
+   "stars": 141,
    "archived": false,
    "changed": "2026-06-09T01:03:27Z",
    "version": "0.2.0"
@@ -356,7 +356,7 @@
    }
   },
   "github.com/sillytavern/sillytavern-pronouns": {
-   "stars": 17,
+   "stars": 18,
    "archived": false,
    "changed": "2026-12-20T17:50:00Z",
    "version": "2.1.0",
@@ -451,8 +451,8 @@
   "github.com/ayan-atelier/yantai-echoes": {
    "stars": 2,
    "archived": false,
-   "changed": "2026-12-26T13:57:11Z",
-   "version": "1.3.6"
+   "changed": "2026-12-29T11:20:37Z",
+   "version": "1.3.7"
   },
   "github.com/blooshoo/myturn": {
    "stars": 0,

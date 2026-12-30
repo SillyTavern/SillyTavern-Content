@@ -468,7 +468,7 @@
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
     },
     {
-        "id": "SillyTavern-GroupCompactPanel",
+        "id": "sillytavern-group-compact-panel",
         "type": "extension",
         "name": "Group Compact Panel",
         "description": "Adds a compact floating panel for quickly managing members in group chats.",

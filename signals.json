@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T12:48:17Z",
+ "updated": "2026-12-30T11:59:43Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
-   "stars": 68,
+   "stars": 69,
    "archived": false,
    "changed": "2026-12-20T16:05:31Z",
    "version": "2.0.1",
@@ -128,7 +128,7 @@
    "version": "2.7.0"
   },
   "github.com/sillytavern/extension-vrm": {
-   "stars": 67,
+   "stars": 66,
    "archived": false,
    "changed": "2026-12-20T03:52:24Z",
    "version": "0.1.0"
@@ -248,7 +248,7 @@
    "version": "1.0.0"
   },
   "github.com/sillytavern/extension-messagelimit": {
-   "stars": 39,
+   "stars": 40,
    "archived": false,
    "changed": "2025-01-02T23:39:28Z",
    "version": "1.0.0"
@@ -449,7 +449,7 @@
    "version": "3.0.6"
   },
   "github.com/ayan-atelier/yantai-echoes": {
-   "stars": 2,
+   "stars": 3,
    "archived": false,
    "changed": "2026-12-29T11:20:37Z",
    "version": "1.3.7"

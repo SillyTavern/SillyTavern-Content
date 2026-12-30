@@ -493,6 +493,13 @@
         "url": "https://github.com/aikohanasaki/SillyTavern-ModelInjection"
     },
     {
+        "id": "sillytavern-group-compact-panel",
+        "type": "extension",
+        "name": "Group Compact Panel",
+        "description": "Adds a compact floating panel for quickly managing members in group chats.",
+        "url": "https://github.com/cloudmel/sillytavern-group-compact-panel"
+    },
+    {
         "id": "SillyTavern-Chat-Collections",
         "type": "extension",
         "name": "Chat Collections",

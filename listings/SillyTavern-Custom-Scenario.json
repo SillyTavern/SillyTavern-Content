@@ -1,0 +1,25 @@
+{
+  "tags": [
+    "characters",
+    "games",
+    "world-info"
+  ],
+  "icon": "fa-scroll",
+  "cover": "covers/SillyTavern-Custom-Scenario.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.4.5",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Creates characters and lorebooks."
+    },
+    "tools": "no",
+    "code": {
+      "answer": "depends",
+      "note": "Scenarios can contain scripts that run when the scenario is played."
+    },
+    "plugin": "no"
+  }
+}

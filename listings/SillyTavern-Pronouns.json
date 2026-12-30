@@ -1,0 +1,42 @@
+{
+  "tags": [
+    "characters",
+    "commands",
+    "macros"
+  ],
+  "icon": "fa-venus-mars",
+  "keywords": [
+    "gender",
+    "persona",
+    "she",
+    "he",
+    "they"
+  ],
+  "about": "Saves pronouns for each persona and adds macros for them, such as `{{pronounSubjective}}`.",
+  "steps": [
+    "Open Persona Management. The pronoun fields are below the description.",
+    "Click a preset, such as **They/Them**, or enter custom pronouns.",
+    "Use the macros in character cards and prompts.",
+    "To add macros to an existing text, open the replacer in the **Pronouns** settings."
+  ],
+  "notes": [
+    "Requires the experimental macro engine.",
+    "Short macros, such as `{{they}}`, can be enabled in the settings."
+  ],
+  "commands": [
+    "/pronouns-set",
+    "/pronouns-set-preset",
+    "/pronouns-replace",
+    "/pronouns-open-replacer"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "2.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

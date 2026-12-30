@@ -1,0 +1,43 @@
+{
+  "tags": [
+    "games",
+    "commands",
+    "function-tools",
+    "wand-menu"
+  ],
+  "icon": "fa-dice",
+  "keywords": [
+    "dnd",
+    "d20",
+    "random",
+    "rpg"
+  ],
+  "about": "Rolls standard dice or a custom formula, such as `2d6+3`. The model can also request rolls.",
+  "steps": [
+    "Select **Roll Dice** in the wand menu and choose a die, or send `/roll 1d20`.",
+    "To let the model roll, expand **D&D Dice** in the Extensions panel and check **Use function tool**."
+  ],
+  "notes": [
+    "Manual rolls are not sent to the model.",
+    "`/roll quiet=true 1d20` returns the result without adding a message."
+  ],
+  "commands": [
+    "/roll"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "2.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "yes",
+      "note": "Adds the result to the chat."
+    },
+    "tools": {
+      "answer": "depends",
+      "note": "Optional tool for rolling dice."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

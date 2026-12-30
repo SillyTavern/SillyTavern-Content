@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "prompt",
+    "changes-prompt"
+  ],
+  "icon": "fa-sliders",
+  "keywords": [
+    "sampler",
+    "parameter",
+    "min p",
+    "openai-compatible"
+  ],
+  "about": "Adds custom sliders for API parameters without a built-in setting. Requires the **Custom (OpenAI-compatible)** source.",
+  "steps": [
+    "Select Chat Completion and the **Custom (OpenAI-compatible)** source.",
+    "Expand the Custom Sliders settings and add a slider.",
+    "Enter the name, the API property, such as `min_p`, and the minimum and maximum."
+  ],
+  "notes": [
+    "Slider collections can be bound to a preset and exported."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

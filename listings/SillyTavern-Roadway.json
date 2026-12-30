@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "guidance",
+    "changes-prompt",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-road",
+  "cover": "covers/SillyTavern-Roadway.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.4.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the chat to the selected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Adds suggestions to the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

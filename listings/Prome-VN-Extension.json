@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "appearance",
+    "scenes",
+    "commands",
+    "wand-menu",
+    "own-requests"
+  ],
+  "icon": "fa-masks-theater",
+  "cover": "covers/Prome-VN-Extension.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "2.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "Can send replies to the connected model to classify the emotion."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Classifying emotions with the model sends additional requests."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "Can upload and delete character sprites."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

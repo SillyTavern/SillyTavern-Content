@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "prompt",
+    "commands"
+  ],
+  "icon": "fa-ruler-horizontal",
+  "keywords": [
+    "context length",
+    "tokens",
+    "buttons"
+  ],
+  "about": "Adds buttons for common context sizes, such as 8k and 32k.",
+  "steps": [
+    "Open the AI settings and click a size next to the context slider."
+  ],
+  "notes": [
+    "`/qcs-toggle 8192` shows or hides a size."
+  ],
+  "commands": [
+    "/qcs-toggle"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

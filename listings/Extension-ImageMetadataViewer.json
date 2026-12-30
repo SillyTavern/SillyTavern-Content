@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "images",
+    "interface-only"
+  ],
+  "icon": "fa-image",
+  "keywords": [
+    "exif",
+    "png",
+    "prompt",
+    "info"
+  ],
+  "about": "Shows the metadata of images in the chat, such as the generation prompt or camera data.",
+  "steps": [
+    "Click an image in the chat to enlarge it. The metadata is shown next to it."
+  ],
+  "notes": [
+    "Images linked in the message text are not supported."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "audio",
+    "appearance"
+  ],
+  "icon": "fa-keyboard",
+  "keywords": [
+    "typewriter",
+    "animation",
+    "beep",
+    "game"
+  ],
+  "about": "Displays messages letter by letter and plays a sound for each one. Speed and sound can be set per character.",
+  "steps": [
+    "Expand **Blip** in the Extensions panel and check the first box to enable it.",
+    "Select a character and set the text speed.",
+    "Select a generated sound or a sound file from the assets."
+  ],
+  "notes": [
+    "Characters without settings are not animated unless a default is set.",
+    "The stop button shows the whole message."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/blip/"
+}

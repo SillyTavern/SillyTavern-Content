@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "chats",
+    "connected"
+  ],
+  "icon": "fa-bell",
+  "keywords": [
+    "alert",
+    "notify",
+    "background"
+  ],
+  "about": "Shows a browser notification when a reply arrives while SillyTavern is in the background.",
+  "steps": [
+    "Allow notifications in the browser and the operating system.",
+    "Send a message and switch to another window."
+  ],
+  "notes": [
+    "Requires `localhost` or HTTPS."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

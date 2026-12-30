@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "prompt",
+    "commands",
+    "changes-prompt"
+  ],
+  "icon": "fa-filter",
+  "keywords": [
+    "context",
+    "shorten",
+    "save tokens",
+    "cost"
+  ],
+  "about": "Limits the number of chat messages sent to the model.",
+  "steps": [
+    "Enable the message limit in the Extensions panel.",
+    "Set the number of messages. The default is 10."
+  ],
+  "notes": [
+    "The model has no access to older messages, except through extensions such as Summarize or Vector Storage.",
+    "Example messages and injected texts are not counted."
+  ],
+  "commands": [
+    "/ml-state",
+    "/ml-limit",
+    "/ml-quiet"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

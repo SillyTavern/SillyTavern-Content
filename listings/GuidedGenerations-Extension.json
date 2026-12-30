@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "guidance",
+    "changes-prompt",
+    "own-requests"
+  ],
+  "icon": "fa-compass",
+  "cover": "covers/GuidedGenerations-Extension.webp",
+  "cover_fit": "contain",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.7.8",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the chat to the model. Default prompts can be loaded from GitHub."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Changes and adds messages, and saves guides in the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "tags": [
+    "characters",
+    "own-requests"
+  ],
+  "icon": "fa-comment-dots",
+  "cover": "covers/SillyTavern-GreetingTools.webp",
+  "keywords": [
+    "alternate greetings",
+    "first message",
+    "swipe",
+    "title",
+    "opening"
+  ],
+  "about": "Replaces the window for alternate greetings with an editor for titles, descriptions and order. Can generate new greetings, titles and descriptions. A selector above the first message switches between greetings.",
+  "steps": [
+    "Open a character and select **Greeting Tools** above the first message field.",
+    "In a new chat, use the buttons above the first message to choose, generate or edit a greeting."
+  ],
+  "notes": [
+    "Requires the experimental macro engine, which is enabled by default.",
+    "The selector is not available in group chats.",
+    "Can use a separate Connection Profile for generation."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.1.0",
+    "network": {
+      "answer": "depends",
+      "note": "Generating sends the character and its greetings to the selected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Generating sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Changes greetings and saves their titles and descriptions in the character."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

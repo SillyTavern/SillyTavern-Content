@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "macros",
+    "wand-menu",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-book-bookmark",
+  "touches": {
+    "stated_by": "list",
+    "version": "9.6.1",
+    "network": {
+      "answer": "yes",
+      "note": "Sends parts of the chat to the model selected for memories."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Each memory is an additional request to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Creates lorebook entries and can hide messages that are part of a memory."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

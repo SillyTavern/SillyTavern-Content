@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "characters"
+  ],
+  "icon": "fa-clone",
+  "keywords": [
+    "duplicate",
+    "same",
+    "clean up",
+    "similar"
+  ],
+  "about": "Compares all characters and groups similar ones.",
+  "steps": [
+    "Click **Find similar characters** next to the search bar in the character list.",
+    "Set the similarity threshold. Higher values find fewer, closer matches.",
+    "Click **Calculate**, then **View** to open a character."
+  ],
+  "notes": [
+    "Sentence similarity is faster but less accurate. Levenshtein distance is accurate but very slow."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.1",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

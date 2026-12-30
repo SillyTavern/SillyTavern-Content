@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "prompt",
+    "changes-prompt",
+    "wand-menu"
+  ],
+  "icon": "fa-bug",
+  "keywords": [
+    "debug",
+    "context",
+    "edit",
+    "view"
+  ],
+  "about": "Shows the final prompt before it is sent and allows editing it.",
+  "steps": [
+    "Select **Inspect Prompts** in the wand menu.",
+    "Send a message. The prompt opens in a window.",
+    "Click **OK** to send the edited prompt, or **Cancel** to send the original."
+  ],
+  "notes": [
+    "Changes apply only to the current request.",
+    "With Chat Completion, the text must be valid JSON."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

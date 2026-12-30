@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "chats",
+    "commands",
+    "wand-menu",
+    "changes-prompt",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-language",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.1",
+    "network": {
+      "answer": "yes",
+      "note": "Sends messages to the model selected for translation."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Saves translations in the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

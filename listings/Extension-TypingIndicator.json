@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-ellipsis",
+  "keywords": [
+    "waiting",
+    "messenger",
+    "is typing"
+  ],
+  "about": "Shows a typing indicator while a reply is generated.",
+  "steps": [
+    "Expand **Typing Indicator** in the Extensions panel and check **Enabled**.",
+    "Check **Show if streaming** to show it during streaming."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

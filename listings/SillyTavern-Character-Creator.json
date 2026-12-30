@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "characters",
+    "own-requests",
+    "world-info"
+  ],
+  "icon": "fa-user-plus",
+  "cover": "covers/SillyTavern-Character-Creator.webp",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.3.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the input and the selected characters and lorebooks to the selected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Creates and changes characters."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

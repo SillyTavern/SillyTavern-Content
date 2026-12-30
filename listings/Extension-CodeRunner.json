@@ -1,0 +1,36 @@
+{
+  "tags": [
+    "scripting"
+  ],
+  "icon": "fa-code",
+  "keywords": [
+    "javascript",
+    "execute",
+    "code block"
+  ],
+  "about": "Adds a button to code blocks in chats that runs JavaScript or STscript. The result is shown below the code.",
+  "steps": [
+    "Send a message with a `js` or `stscript` code block.",
+    "Click the run button on the code block.",
+    "JavaScript code must end with `return` to show a result."
+  ],
+  "notes": [
+    "Check the code before running it."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "STscript can run all slash commands."
+    },
+    "tools": "no",
+    "code": {
+      "answer": "depends",
+      "note": "Runs code from messages after clicking the run button. JavaScript runs in a sandbox."
+    },
+    "plugin": "no"
+  }
+}

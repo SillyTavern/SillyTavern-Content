@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "guidance",
+    "characters"
+  ],
+  "icon": "fa-paper-plane",
+  "keywords": [
+    "sendas",
+    "group chat",
+    "write as"
+  ],
+  "about": "Adds a button to each group member that inserts a `/sendas` command for this character into the message field.",
+  "steps": [
+    "Open a group chat and its member list.",
+    "Click the quote button of a character.",
+    "Enter the message after the command and send it."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "tags": [
+    "connected",
+    "commands",
+    "function-tools"
+  ],
+  "icon": "fa-cloud-sun",
+  "keywords": [
+    "temperature",
+    "rain",
+    "forecast",
+    "accuweather"
+  ],
+  "about": "Gets the current weather or a forecast for a location. Available as a slash command and a function tool.",
+  "steps": [
+    "Expand **Weather** in the Extensions panel and select a provider. Open-Meteo, MET Norway and wttr.in need no key.",
+    "Send `/weather Berlin | /echo`.",
+    "To let the model request the weather, enable the function tool in the settings."
+  ],
+  "commands": [
+    "/weather",
+    "/forecast",
+    "/weather-provider",
+    "/weather-location",
+    "/weather-units"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends the location to the selected weather service."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "AccuWeather and OpenWeatherMap require a free key."
+    },
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Optional tool for requesting the weather."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

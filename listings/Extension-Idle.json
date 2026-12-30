@@ -1,0 +1,42 @@
+{
+  "tags": [
+    "guidance",
+    "commands",
+    "own-requests"
+  ],
+  "icon": "fa-hourglass-half",
+  "keywords": [
+    "afk",
+    "timer",
+    "automatic",
+    "wait"
+  ],
+  "about": "Generates a message from the character after a period of inactivity. The delay, number of messages and prompt can be configured.",
+  "steps": [
+    "Expand the Idle settings in the Extensions panel.",
+    "Set the **Idle Timer** and the **Idle Prompt Count**.",
+    "Check **Enabled**."
+  ],
+  "commands": [
+    "/idle"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "depends",
+      "note": "Sends the chat to the connected model."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Each idle message is an additional request to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Adds messages to the chat."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

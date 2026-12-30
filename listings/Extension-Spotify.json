@@ -1,0 +1,44 @@
+{
+  "tags": [
+    "audio",
+    "connected",
+    "function-tools",
+    "changes-prompt"
+  ],
+  "icon": "fa-headphones",
+  "keywords": [
+    "music",
+    "song",
+    "playlist",
+    "now playing"
+  ],
+  "about": "Adds the currently playing Spotify song to the prompt. Optional function tools let the model search, play songs and read playlists.",
+  "steps": [
+    "Create an app in the Spotify developer dashboard. The README lists the required redirect address.",
+    "Enter its **Client ID** in the Spotify settings in the Extensions panel.",
+    "Click **Authenticate** and sign in to Spotify.",
+    "Play a song and send a message."
+  ],
+  "notes": [
+    "Each function tool can be enabled separately."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Connects to your Spotify account. The current song is added to the prompt."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Requires a Spotify account and a Spotify app."
+    },
+    "data": "no",
+    "tools": {
+      "answer": "depends",
+      "note": "Optional tools for searching, playing songs and reading playlists."
+    },
+    "code": "no",
+    "plugin": "no"
+  }
+}

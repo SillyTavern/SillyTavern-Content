@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "audio",
+    "interface-only"
+  ],
+  "icon": "fa-volume-xmark",
+  "keywords": [
+    "background",
+    "phone",
+    "mobile",
+    "keep alive",
+    "sleep"
+  ],
+  "about": "Plays silent audio to keep the browser tab active in the background, for example during long replies.",
+  "steps": [
+    "Expand **Silence Player** in the Extensions panel and click play."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

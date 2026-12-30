@@ -2,6 +2,7 @@ import os
 import json
 import png
 import base64
+import generate_extension_library
 
 from argparse import ArgumentParser
 
@@ -87,3 +88,5 @@ if __name__ == "__main__":
     with open(OUTPUT_JSON, "w") as outfile:
         outfile.write(json.dumps(assets_json, indent=2))
     print("Done.")
+
+    generate_extension_library.main()

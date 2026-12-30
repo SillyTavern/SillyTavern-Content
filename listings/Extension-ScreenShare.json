@@ -1,0 +1,41 @@
+{
+  "tags": [
+    "images",
+    "connected",
+    "wand-menu",
+    "changes-prompt"
+  ],
+  "icon": "fa-desktop",
+  "keywords": [
+    "vision",
+    "screenshot",
+    "see"
+  ],
+  "about": "Adds a screenshot of the shared screen to each message. Requires a model with vision support.",
+  "steps": [
+    "Connect to a Chat Completion model with vision support and enable inline images.",
+    "Select **Screen Share** in the wand menu and choose what to share.",
+    "Send a message.",
+    "Select **Stop Screen Share** to stop."
+  ],
+  "notes": [
+    "Everything visible in the shared area is sent to the model.",
+    "Switching chats stops sharing."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.0.0",
+    "network": {
+      "answer": "yes",
+      "note": "Sends a screenshot to the connected model with each message."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Images can increase the cost of requests."
+    },
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "tags": [
+    "scenes",
+    "appearance",
+    "commands",
+    "own-requests"
+  ],
+  "icon": "fa-cube",
+  "keywords": [
+    "3d",
+    "avatar",
+    "vroid",
+    "animated"
+  ],
+  "about": "Shows characters as animated 3D models with expressions, eye tracking and lip sync.",
+  "steps": [
+    "Copy models to `assets/vrm/model` and animations to `assets/vrm/animation` in the user data folder.",
+    "Expand **VRM** in the Extensions panel and check **Enabled**.",
+    "Select a character and a model.",
+    "Assign expressions and motions to emotions."
+  ],
+  "notes": [
+    "Models are not included.",
+    "Lip sync requires a voice that is played by SillyTavern."
+  ],
+  "commands": [
+    "/vrmmodel",
+    "/vrmexpression",
+    "/vrmmotion",
+    "/vrmmotionlist",
+    "/vrmbackground",
+    "/vrmlightcolor",
+    "/vrmlightintensity",
+    "/vrmmodelsettings"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "0.1.0",
+    "network": {
+      "answer": "depends",
+      "note": "Can send replies to the connected model to classify the emotion."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Classifying emotions with the model sends additional requests."
+    },
+    "data": {
+      "answer": "depends",
+      "note": "Clicking the model can send a message if configured."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/vrm/"
+}

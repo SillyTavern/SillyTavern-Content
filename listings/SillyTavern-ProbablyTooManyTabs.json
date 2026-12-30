@@ -1,0 +1,17 @@
+{
+  "tags": [
+    "appearance",
+    "interface-only"
+  ],
+  "icon": "fa-table-columns",
+  "touches": {
+    "stated_by": "list",
+    "version": "0.14.1",
+    "network": "no",
+    "cost": "no",
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

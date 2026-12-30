@@ -1,0 +1,214 @@
+{
+  "memory": {
+    "name": "Memory",
+    "description": "Long-term memory and summaries",
+    "group": "purpose",
+    "color": "#285183",
+    "color2": "#ffffff",
+    "words": [
+      "summary",
+      "summarize",
+      "context",
+      "recall",
+      "lorebook",
+      "rag",
+      "vector"
+    ]
+  },
+  "appearance": {
+    "name": "Appearance",
+    "description": "Themes and layout",
+    "group": "purpose",
+    "color": "#73385c",
+    "color2": "#ffffff",
+    "words": [
+      "theme",
+      "layout",
+      "style",
+      "ui"
+    ]
+  },
+  "scenes": {
+    "name": "Scenes",
+    "description": "Sprites, models and backgrounds",
+    "group": "purpose",
+    "color": "#603f76",
+    "color2": "#ffffff",
+    "words": [
+      "visual novel",
+      "sprite",
+      "background",
+      "avatar",
+      "live2d",
+      "vrm"
+    ]
+  },
+  "characters": {
+    "name": "Characters",
+    "description": "Creating and managing characters",
+    "group": "purpose",
+    "color": "#7c373a",
+    "color2": "#ffffff",
+    "words": [
+      "card",
+      "persona",
+      "group"
+    ]
+  },
+  "audio": {
+    "name": "Audio",
+    "description": "Speech, music and sounds",
+    "group": "purpose",
+    "color": "#005f60",
+    "color2": "#ffffff",
+    "words": [
+      "voice",
+      "speech",
+      "sound",
+      "music",
+      "tts",
+      "stt"
+    ]
+  },
+  "images": {
+    "name": "Images",
+    "description": "Image generation and captions",
+    "group": "purpose",
+    "color": "#165f38",
+    "color2": "#ffffff",
+    "words": [
+      "picture",
+      "photo",
+      "caption",
+      "vision"
+    ]
+  },
+  "guidance": {
+    "name": "Guidance",
+    "description": "Guiding replies and the story",
+    "group": "purpose",
+    "color": "#704500",
+    "color2": "#ffffff",
+    "words": [
+      "steer",
+      "direct",
+      "objective",
+      "plot"
+    ]
+  },
+  "prompt": {
+    "name": "Prompt",
+    "description": "Prompt, tokens and API settings",
+    "group": "purpose",
+    "color": "#005879",
+    "color2": "#ffffff",
+    "words": [
+      "token",
+      "sampler",
+      "temperature",
+      "connection",
+      "debug"
+    ]
+  },
+  "scripting": {
+    "name": "Scripting",
+    "description": "Scripts and automation",
+    "group": "purpose",
+    "color": "#49570d",
+    "color2": "#ffffff",
+    "words": [
+      "script",
+      "automation",
+      "button",
+      "stscript"
+    ]
+  },
+  "chats": {
+    "name": "Chats",
+    "description": "Chat management and translation",
+    "group": "purpose",
+    "color": "#00604d",
+    "color2": "#ffffff",
+    "words": [
+      "message",
+      "translate",
+      "history",
+      "folder"
+    ]
+  },
+  "connected": {
+    "name": "Connected",
+    "description": "Web search, notifications and devices",
+    "group": "purpose",
+    "color": "#464883",
+    "color2": "#ffffff",
+    "words": [
+      "web",
+      "search",
+      "internet",
+      "notification",
+      "device"
+    ]
+  },
+  "games": {
+    "name": "Games",
+    "description": "Games and dice",
+    "group": "purpose",
+    "color": "#793c1f",
+    "color2": "#ffffff",
+    "words": [
+      "play",
+      "dice",
+      "roll"
+    ]
+  },
+  "commands": {
+    "name": "/Commands",
+    "description": "Adds slash commands",
+    "group": "uses",
+    "words": [
+      "stscript"
+    ]
+  },
+  "macros": {
+    "name": "Macros",
+    "description": "Adds macros",
+    "group": "uses"
+  },
+  "function-tools": {
+    "name": "Function tools",
+    "description": "Adds function tools for the model",
+    "group": "uses",
+    "words": [
+      "tool calling"
+    ]
+  },
+  "wand-menu": {
+    "name": "Wand menu",
+    "description": "Adds an entry to the wand menu",
+    "group": "uses"
+  },
+  "changes-prompt": {
+    "name": "Changes prompt",
+    "description": "Reads or changes the prompt",
+    "group": "uses"
+  },
+  "own-requests": {
+    "name": "Own requests",
+    "description": "Sends additional requests to a model",
+    "group": "uses"
+  },
+  "world-info": {
+    "name": "World Info",
+    "description": "Reads or changes World Info",
+    "group": "uses",
+    "words": [
+      "lorebook"
+    ]
+  },
+  "interface-only": {
+    "name": "Interface only",
+    "description": "Affects only the interface",
+    "group": "uses"
+  }
+}

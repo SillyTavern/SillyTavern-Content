@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "memory",
+    "commands",
+    "macros",
+    "wand-menu",
+    "changes-prompt",
+    "own-requests"
+  ],
+  "icon": "fa-align-left",
+  "touches": {
+    "stated_by": "list",
+    "version": "1.3.29",
+    "network": {
+      "answer": "depends",
+      "note": "Sends messages to the model selected for summaries."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Sends additional requests to the model."
+    },
+    "data": {
+      "answer": "yes",
+      "note": "Saves a summary with each message."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

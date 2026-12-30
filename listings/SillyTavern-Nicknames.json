@@ -1,0 +1,42 @@
+{
+  "tags": [
+    "characters",
+    "commands",
+    "macros",
+    "changes-prompt"
+  ],
+  "icon": "fa-id-badge",
+  "keywords": [
+    "alias",
+    "short name",
+    "rename",
+    "display name"
+  ],
+  "about": "Adds nicknames for characters and personas that replace their name in the chat and the prompt. Nicknames can apply globally or to a single chat.",
+  "steps": [
+    "Expand **Nicknames** in the Extensions panel and select where nicknames are used. All options are off by default.",
+    "Open a character or persona and enter a nickname.",
+    "To set a nickname for the current chat, send `/nickname-char for=chat Bob`."
+  ],
+  "notes": [
+    "Requires the experimental macro engine.",
+    "`{{charFull}}` and `{{userFull}}` return the original name."
+  ],
+  "commands": [
+    "/nickname-user",
+    "/nickname-char"
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.1.1",
+    "network": "no",
+    "cost": "no",
+    "data": {
+      "answer": "depends",
+      "note": "Saves chat nicknames in the chat. With V3 compatibility enabled, nicknames are also saved in the character card."
+    },
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  }
+}

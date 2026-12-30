@@ -1,0 +1,40 @@
+{
+  "tags": [
+    "audio"
+  ],
+  "icon": "fa-microphone",
+  "keywords": [
+    "voice",
+    "microphone",
+    "stt",
+    "dictate",
+    "whisper"
+  ],
+  "about": "Converts speech to text in the message field, and can send it automatically. Spoken phrases can run commands.",
+  "steps": [
+    "Expand **Speech Recognition** in the Extensions panel and select a source. **Browser** needs no setup.",
+    "Select the language and a **Message Mode**.",
+    "Click the microphone next to the send button and speak."
+  ],
+  "notes": [
+    "The **Browser** source is not supported by all browsers.",
+    "Other sources use the key from the API settings."
+  ],
+  "touches": {
+    "stated_by": "list",
+    "version": "1.1.0",
+    "network": {
+      "answer": "depends",
+      "note": "Sends recordings to the selected source. The **Browser** source can use a service of the browser vendor. KoboldCpp can run locally."
+    },
+    "cost": {
+      "answer": "depends",
+      "note": "Most services require a key. Browser and KoboldCpp do not."
+    },
+    "data": "no",
+    "tools": "no",
+    "code": "no",
+    "plugin": "no"
+  },
+  "docs": "https://docs.sillytavern.app/extensions/speech-recognition/"
+}

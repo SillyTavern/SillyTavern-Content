@@ -798,5 +798,12 @@
     "former_urls": [
       "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
     ]
+  },
+  {
+    "id": "SillyTavern-Kanti",
+    "type": "extension",
+    "name": "Kanti TTS",
+    "description": "Offline English text-to-speech that runs in the browser without a server, a key or a model download.",
+    "url": "https://github.com/kantiai/SillyTavern-Kanti"
   }
 ]

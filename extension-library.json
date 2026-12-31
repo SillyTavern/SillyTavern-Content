@@ -3079,6 +3079,43 @@
         "code": "no",
         "plugin": "no"
       }
+    },
+    {
+      "id": "SillyTavern-Kanti",
+      "type": "extension",
+      "name": "Kanti TTS",
+      "description": "Offline English text-to-speech that runs in the browser. No server, no key, no model download.",
+      "url": "https://github.com/kantiai/SillyTavern-Kanti",
+      "tags": [
+        "audio"
+      ],
+      "icon": "fa-volume-high",
+      "cover": "listings/covers/SillyTavern-Kanti.webp",
+      "keywords": [
+        "tts",
+        "text to speech",
+        "voice",
+        "offline",
+        "english"
+      ],
+      "about": "Adds an English voice to the TTS extension. The speech is made in the browser by a WebAssembly module of 254 KB that is part of the extension.",
+      "steps": [
+        "Open **TTS** in the Extensions panel and select **Kanti** as the TTS provider.",
+        "Check **Enabled** and select **Kanti** under **[Default Voice]**."
+      ],
+      "notes": [
+        "English only, one voice."
+      ],
+      "touches": {
+        "stated_by": "author",
+        "version": "1.0.0",
+        "network": "no",
+        "cost": "no",
+        "data": "no",
+        "tools": "no",
+        "code": "no",
+        "plugin": "no"
+      }
     }
   ]
 }

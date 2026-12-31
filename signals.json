@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:59:43Z",
+ "updated": "2026-12-31T12:29:41Z",
  "repositories": {
   "github.com/bronya-rand/prome-vn-extension": {
    "stars": 69,
@@ -11,7 +11,7 @@
    }
   },
   "github.com/bronya-rand/guinevere-ui-extension": {
-   "stars": 74,
+   "stars": 75,
    "archived": false,
    "changed": "2026-12-15T08:40:20Z",
    "version": "2.0.1"
@@ -41,7 +41,7 @@
    "version": "0.1.0"
   },
   "github.com/sillytavern/extension-audio": {
-   "stars": 26,
+   "stars": 27,
    "archived": false,
    "changed": "2025-06-14T13:11:47Z",
    "version": "0.1.0"
@@ -341,7 +341,7 @@
    "version": "1.0.0"
   },
   "github.com/samueras/guidedgenerations-extension": {
-   "stars": 243,
+   "stars": 244,
    "archived": false,
    "changed": "2026-07-21T18:04:43Z",
    "version": "1.7.8"
@@ -379,8 +379,8 @@
   "github.com/aikohanasaki/sillytavern-memorybooks": {
    "stars": 350,
    "archived": false,
-   "changed": "2026-12-13T17:12:22Z",
-   "version": "9.6.1"
+   "changed": "2026-12-30T16:56:04Z",
+   "version": "9.7.0"
   },
   "github.com/aikohanasaki/sillytavern-worldinfoinfo": {
    "stars": 44,

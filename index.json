@@ -798,5 +798,12 @@
     "former_urls": [
       "https://github.com/Wolfsblvt/SillyTavern-GreetingTools"
     ]
+  },
+  {
+    "id": "keepcore-sillytavern",
+    "type": "extension",
+    "name": "Keepcore Memory",
+    "description": "Local long-term memory with per-character isolation, evidence-gated recall and correction handling via the separately sold Keepcore Memory local bridge backend.",
+    "url": "https://github.com/yyc77974-ctrl/keepcore-sillytavern"
   }
 ]
